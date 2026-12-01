@@ -13,9 +13,9 @@ from pathlib import Path
 
 WINDOW_SIZE = 200
 WINDOW_SLIDE = 20
-MIN_SEQUENCES = 4
+MIN_SEQUENCES = 2
 MAX_SEQUENCES = 6
-OPT_IDENTITY = 60
+OPT_IDENTITY = 80
 
 
 @dataclass(frozen=True)
@@ -47,7 +47,7 @@ def tool(name: str) -> str:
     if executable is None:
         raise ToolError(
             f"Required tool '{name}' is not available. "
-            "Run this script inside the praktikum_bioinformatik Conda environment."
+            "Run this script inside the bioinf26 Conda environment."
         )
     return executable
 
@@ -187,21 +187,48 @@ def select_positive_window_winners(
 
 def parse_rscape_record(
     rscape_dir: Path,
-    candidate_name: str,
+    output_name: str,
 ) -> dict[str, str]:
     record = {
         "rscape_mode": "cacofold",
         "tested_pairs": "0",
-        "significant_pairs": "0",
-        "observed_covarying_pairs": "0",
+        "significant_pairs": "",
+        "observed_covarying_pairs": "",
         "expected_covarying_pairs": "",
+        "expected_covarying_pairs_sd": "",
         "mean_power": "",
         "target_evalue": "",
         "coding_flags": "rna,cacofold",
     }
 
+    power_candidates = sorted(
+        rscape_dir.glob(f"{output_name}*.cacofold.power")
+    )
+    if power_candidates:
+        power_file = power_candidates[0]
+        text = power_file.read_text()
+        powers = []
+        for line in text.splitlines():
+            fields = line.split()
+            if fields and fields[0] == "*":
+                fields = fields[1:]
+            if len(fields) < 4:
+                continue
+            try:
+                int(fields[0])
+                int(fields[1])
+                int(fields[2])
+                power = float(fields[-1])
+            except ValueError:
+                continue
+            if 0.0 <= power <= 1.0:
+                powers.append(power)
+        if powers:
+            record["tested_pairs"] = str(len(powers))
+            record["mean_power"] = f"{sum(powers) / len(powers):.6f}"
+
     sorted_cov_candidates = sorted(
-        rscape_dir.glob(f"{candidate_name}*.sorted.cacofold.cov")
+        rscape_dir.glob(f"{output_name}*.sorted.cacofold.cov")
     )
     if sorted_cov_candidates:
         sorted_cov = sorted_cov_candidates[0]
@@ -210,7 +237,6 @@ def parse_rscape_record(
             line for line in text.splitlines()
             if line.startswith("*") or line.startswith("~")
         ]
-        record["tested_pairs"] = str(len(lines))
         record["significant_pairs"] = str(
             sum(line.startswith("*") for line in lines)
         )
@@ -227,25 +253,11 @@ def parse_rscape_record(
         if target_match:
             record["target_evalue"] = target_match.group(1)
 
-        powers = []
-        for line in lines:
-            fields = line.split()
-            if len(fields) >= 9:
-                try:
-                    powers.append(float(fields[-1]))
-                except ValueError:
-                    pass
-        if powers:
-            record["mean_power"] = f"{sum(powers) / len(powers):.6f}"
-
-    power_candidates = sorted(
-        rscape_dir.glob(f"{candidate_name}*.cacofold.power")
-    )
     if power_candidates:
-        power_file = power_candidates[0]
-        text = power_file.read_text()
+        text = power_candidates[0].read_text()
         expected_match = re.search(
-            r"# BPAIRS expected to covary\s+([0-9.]+)",
+            r"# BPAIRS expected to covary\s+([0-9.]+)"
+            r"(?:\s+\+/-\s+([0-9.]+))?",
             text,
         )
         observed_match = re.search(
@@ -254,6 +266,8 @@ def parse_rscape_record(
         )
         if expected_match:
             record["expected_covarying_pairs"] = expected_match.group(1)
+            if expected_match.group(2):
+                record["expected_covarying_pairs_sd"] = expected_match.group(2)
         if observed_match:
             record["observed_covarying_pairs"] = observed_match.group(1)
 
@@ -262,27 +276,71 @@ def parse_rscape_record(
 
 def classify_rscape(
     status: str,
-    pair_count: str,
     record: dict[str, str],
 ) -> tuple[str, str]:
     if status != "completed":
         return "uninformative", "R-scape assessment missing or failed"
 
-    significant = int(record["significant_pairs"] or 0)
-    tested = int(record["tested_pairs"] or 0)
     try:
-        mean_power = float(record["mean_power"]) if record["mean_power"] else 0.0
+        observed_text = (
+            record["observed_covarying_pairs"]
+            or record["significant_pairs"]
+        )
+        observed = int(observed_text) if observed_text else None
     except ValueError:
-        mean_power = 0.0
+        return "uninformative", "R-scape observed pair count is invalid"
 
-    if significant > 0:
-        return "supported", f"{significant} significant covarying pair(s) reported"
-    if tested > 0 and mean_power >= 0.5:
+    if observed is None:
+        return "uninformative", "R-scape observed pair count is unavailable"
+
+    try:
+        expected = (
+            float(record["expected_covarying_pairs"])
+            if record["expected_covarying_pairs"]
+            else None
+        )
+        expected_sd = (
+            float(record["expected_covarying_pairs_sd"])
+            if record["expected_covarying_pairs_sd"]
+            else None
+        )
+    except ValueError:
+        return "uninformative", "R-scape expected pair count is invalid"
+
+    if expected is not None and expected < 0:
+        return "uninformative", "R-scape expected pair count is invalid"
+    if expected_sd is not None and expected_sd < 0:
+        return "uninformative", "R-scape expected pair-count SD is invalid"
+
+    if observed > 0:
+        reason = f"{observed} observed covarying base pair(s)"
+        if expected is not None and expected_sd is not None:
+            reason += (
+                f"; expected {expected:.1f} +/- {expected_sd:.1f} "
+                "covarying base pair(s)"
+            )
+        return "supported", reason
+
+    if expected is None or expected_sd is None:
+        return (
+            "uninformative",
+            "No observed covariation; expected pair count or its SD is unavailable",
+        )
+
+    lower_expected = expected - 2 * expected_sd
+    if lower_expected > observed:
         return (
             "not_supported_with_power",
-            f"No significant pairs; mean power across {tested} tested pair(s) is {mean_power:.2f}",
+            f"No observed covariation (0); expected {expected:.1f} +/- "
+            f"{expected_sd:.1f}; expected minus 2 SD ({lower_expected:.1f}) "
+            "exceeds observed",
         )
-    return "uninformative", "No significant pairs and power/coverage is insufficient or unavailable"
+    return (
+        "uninformative",
+        f"No observed covariation (0); expected {expected:.1f} +/- "
+        f"{expected_sd:.1f} does not exceed observed after subtracting 2 SD "
+        f"({lower_expected:.1f})",
+    )
 
 
 def write_tsv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> None:
@@ -302,6 +360,17 @@ def parse_window_coordinates(windows_alignment: Path) -> set[tuple[int, int]]:
     ):
         coordinates.add((int(match.group(1)), int(match.group(2))))
     return coordinates
+
+
+def parse_alignment_length(alistat_output: str) -> int:
+    match = re.search(
+        r"^\s*Alignment length:\s*(\d+)\s*$",
+        alistat_output,
+        re.MULTILINE,
+    )
+    if not match:
+        raise ToolError("Could not determine alignment length from esl-alistat output")
+    return int(match.group(1))
 
 
 def discover_targets(root: Path, names: list[str] | None) -> list[Path]:
@@ -334,7 +403,7 @@ def analyze_target(
     if not alignment.is_file():
         raise ToolError(f"Missing alignment: {alignment}")
 
-    output_dir = target_dir / "analysis_rm"
+    output_dir = target_dir / "analysis"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     source_stats = run_tool([tool("esl-alistat"), "--rna", str(alignment)])
@@ -412,6 +481,20 @@ def analyze_target(
         if stale_dir.is_dir() and stale_dir.name not in valid_candidate_dirs:
             shutil.rmtree(stale_dir)
 
+    reverse_alignment = output_dir / "v3_rm.revcomp.sto"
+    reverse_alignment_error: ToolError | None = None
+    if (
+        any(candidate.direction == "reverse" for candidate in rscape_candidates)
+        and not reverse_alignment.is_file()
+    ):
+        try:
+            write_text(
+                reverse_alignment,
+                run_tool([tool("esl-alirev"), str(alignment)]),
+            )
+        except ToolError as error:
+            reverse_alignment_error = error
+
     classification_rows: list[dict[str, str]] = []
     rscape_rows: list[dict[str, str]] = []
     machine_rows: list[dict[str, str]] = []
@@ -422,40 +505,52 @@ def analyze_target(
             if candidate.rna_probability >= rna_cutoff
             else "rnaz_negative"
         )
-        candidate_name = (
+        candidate_dir_name = (
             f"window_{candidate.start}-{candidate.end}_{candidate.direction}"
+        )
+        rscape_output_name = (
+            f"{candidate.transcript_id}_{candidate.start}-{candidate.end}"
         )
         candidate_dir: Path | None = None
         rscape_dir: Path | None = None
 
         rscape_status = "not_run"
         rscape_error = ""
-        rscape_pair_count = ""
         rscape_record = {
             "rscape_mode": "cacofold",
             "tested_pairs": "0",
-            "significant_pairs": "0",
-            "observed_covarying_pairs": "0",
+            "significant_pairs": "",
+            "observed_covarying_pairs": "",
             "expected_covarying_pairs": "",
+            "expected_covarying_pairs_sd": "",
             "mean_power": "",
             "target_evalue": "",
             "coding_flags": "rna,cacofold",
         }
 
         if screen_class == "rnaz_positive":
-            candidate_dir = output_dir / candidate_name
+            candidate_dir = output_dir / candidate_dir_name
             candidate_dir.mkdir(parents=True, exist_ok=True)
             rscape_dir = candidate_dir / "rscape_cacofold"
             rscape_dir.mkdir(parents=True, exist_ok=True)
             try:
-                # rnazWindow/RNAz report one-based inclusive alignment
-                # coordinates, matching R-scape's --tstart/--tend.
-                rscape_start = candidate.start
+                rscape_alignment = alignment
+                rscape_start = max(candidate.start, 1)
                 rscape_end = candidate.end
+                if candidate.direction == "reverse":
+                    if reverse_alignment_error is not None:
+                        raise reverse_alignment_error
+                    alignment_length = parse_alignment_length(source_stats)
+                    rscape_start, rscape_end = (
+                        alignment_length - rscape_end + 1,
+                        alignment_length - rscape_start + 1,
+                    )
+                    rscape_alignment = reverse_alignment
+
                 write_text(
                     candidate_dir / "coordinates.txt",
                     (
-                        f"RNAz/rnazWindow coordinates (1-based inclusive): "
+                        f"RNAz/rnazWindow coordinates: "
                         f"{candidate.start}-{candidate.end}\n"
                         f"R-scape coordinates (1-based inclusive): "
                         f"{rscape_start}-{rscape_end}\n"
@@ -465,7 +560,8 @@ def analyze_target(
                     [
                         tool("R-scape"),
                         "--cacofold",
-                        "--rna",
+                        "--decoding",
+                        # "--rna",
                         "-E",
                         str(rscape_evalue),
                         "--tstart",
@@ -474,14 +570,13 @@ def analyze_target(
                         str(rscape_end),
                         "--outdir",
                         str(rscape_dir),
-                        "--outname",
-                        candidate_name,
-                        str(alignment),
+                        # "--outname",
+                        # candidate_name,
+                        str(rscape_alignment),
                     ]
                 )
                 rscape_status = "completed"
-                rscape_record = parse_rscape_record(rscape_dir, candidate_name)
-                rscape_pair_count = rscape_record["observed_covarying_pairs"]
+                rscape_record = parse_rscape_record(rscape_dir, rscape_output_name)
             except ToolError as error:
                 rscape_status = "failed"
                 rscape_error = str(error)
@@ -489,7 +584,6 @@ def analyze_target(
 
             final_outcome, final_reason = classify_rscape(
                 rscape_status,
-                rscape_pair_count,
                 rscape_record,
             )
         else:
@@ -530,6 +624,9 @@ def analyze_target(
                 "significant_pairs": rscape_record["significant_pairs"],
                 "observed_covarying_pairs": rscape_record["observed_covarying_pairs"],
                 "expected_covarying_pairs": rscape_record["expected_covarying_pairs"],
+                "expected_covarying_pairs_sd": rscape_record[
+                    "expected_covarying_pairs_sd"
+                ],
                 "mean_power": rscape_record["mean_power"],
                 "target_evalue": rscape_record["target_evalue"],
                 "coding_flags": rscape_record["coding_flags"],
@@ -604,7 +701,7 @@ def main() -> int:
         "--min-seqs",
         type=int,
         default=MIN_SEQUENCES,
-        help="Minimum number of sequences per rnazWindow.pl window (default: 4)",
+        help="Minimum number of sequences per rnazWindow.pl window (default: 2)",
     )
     parser.add_argument(
         "--max-seqs",
@@ -616,7 +713,7 @@ def main() -> int:
         "--opt-id",
         type=float,
         default=OPT_IDENTITY,
-        help="Target mean pairwise identity percentage for rnazWindow.pl (0-100; default: 60)",
+        help="Target mean pairwise identity percentage for rnazWindow.pl (0-100; default: 80)",
     )
     parser.add_argument(
         "--jobs",
@@ -694,6 +791,7 @@ def main() -> int:
                         "significant_pairs": "",
                         "observed_covarying_pairs": "",
                         "expected_covarying_pairs": "",
+                        "expected_covarying_pairs_sd": "",
                         "mean_power": "",
                         "target_evalue": "",
                         "coding_flags": "rna,cacofold",
@@ -773,6 +871,7 @@ def main() -> int:
         "significant_pairs",
         "observed_covarying_pairs",
         "expected_covarying_pairs",
+        "expected_covarying_pairs_sd",
         "mean_power",
         "target_evalue",
         "coding_flags",
