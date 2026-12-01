@@ -16,6 +16,7 @@ WINDOW_SLIDE = 20
 MIN_SEQUENCES = 2
 MAX_SEQUENCES = 6
 OPT_IDENTITY = 80
+MIN_EXPECTED_POWER_FRACTION = 0.10
 
 
 @dataclass(frozen=True)
@@ -226,6 +227,9 @@ def parse_rscape_record(
         if powers:
             record["tested_pairs"] = str(len(powers))
             record["mean_power"] = f"{sum(powers) / len(powers):.6f}"
+        bpairs_match = re.search(r"^# BPAIRS\s+(\d+)\s*$", text, re.MULTILINE)
+        if bpairs_match:
+            record["tested_pairs"] = bpairs_match.group(1)
 
     sorted_cov_candidates = sorted(
         rscape_dir.glob(f"{output_name}*.sorted.cacofold.cov")
@@ -292,54 +296,37 @@ def classify_rscape(
 
     if observed is None:
         return "uninformative", "R-scape observed pair count is unavailable"
-
-    try:
-        expected = (
-            float(record["expected_covarying_pairs"])
-            if record["expected_covarying_pairs"]
-            else None
-        )
-        expected_sd = (
-            float(record["expected_covarying_pairs_sd"])
-            if record["expected_covarying_pairs_sd"]
-            else None
-        )
-    except ValueError:
-        return "uninformative", "R-scape expected pair count is invalid"
-
-    if expected is not None and expected < 0:
-        return "uninformative", "R-scape expected pair count is invalid"
-    if expected_sd is not None and expected_sd < 0:
-        return "uninformative", "R-scape expected pair-count SD is invalid"
+    if observed < 0:
+        return "uninformative", "R-scape observed pair count is invalid"
 
     if observed > 0:
-        reason = f"{observed} observed covarying base pair(s)"
-        if expected is not None and expected_sd is not None:
-            reason += (
-                f"; expected {expected:.1f} +/- {expected_sd:.1f} "
-                "covarying base pair(s)"
-            )
-        return "supported", reason
+        return "supported", f"{observed} observed covarying base pair(s)"
 
-    if expected is None or expected_sd is None:
+    try:
+        expected = float(record["expected_covarying_pairs"])
+        total_pairs = int(record["tested_pairs"])
+    except (KeyError, ValueError):
         return (
             "uninformative",
-            "No observed covariation; expected pair count or its SD is unavailable",
+            "No observed covariation; expected count or total base-pair count is unavailable",
         )
 
-    lower_expected = expected - 2 * expected_sd
-    if lower_expected > observed:
+    if expected < 0 or total_pairs <= 0 or expected > total_pairs:
+        return "uninformative", "R-scape expected or total base-pair count is invalid"
+
+    expected_power = expected / total_pairs
+    if expected_power > MIN_EXPECTED_POWER_FRACTION:
         return (
             "not_supported_with_power",
-            f"No observed covariation (0); expected {expected:.1f} +/- "
-            f"{expected_sd:.1f}; expected minus 2 SD ({lower_expected:.1f}) "
-            "exceeds observed",
+            f"No observed covariation; {expected:.1f} of {total_pairs} base "
+            f"pairs expected to covary ({expected_power:.1%} power), above "
+            f"the {MIN_EXPECTED_POWER_FRACTION:.0%} threshold",
         )
     return (
         "uninformative",
-        f"No observed covariation (0); expected {expected:.1f} +/- "
-        f"{expected_sd:.1f} does not exceed observed after subtracting 2 SD "
-        f"({lower_expected:.1f})",
+        f"No observed covariation; {expected:.1f} of {total_pairs} base pairs "
+        f"expected to covary ({expected_power:.1%} power), not above the "
+        f"{MIN_EXPECTED_POWER_FRACTION:.0%} threshold",
     )
 
 
