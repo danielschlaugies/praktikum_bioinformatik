@@ -495,9 +495,6 @@ def analyze_target(
         candidate_dir_name = (
             f"window_{candidate.start}-{candidate.end}_{candidate.direction}"
         )
-        rscape_output_name = (
-            f"{candidate.transcript_id}_{candidate.start}-{candidate.end}"
-        )
         candidate_dir: Path | None = None
         rscape_dir: Path | None = None
 
@@ -534,6 +531,9 @@ def analyze_target(
                     )
                     rscape_alignment = reverse_alignment
 
+                rscape_output_name = (
+                    f"{candidate.transcript_id}_{rscape_start}-{rscape_end}"
+                )
                 write_text(
                     candidate_dir / "coordinates.txt",
                     (
