@@ -220,7 +220,7 @@ def parse_rscape_record(
                 int(fields[0])
                 int(fields[1])
                 int(fields[2])
-                power_text = fields[-1]
+                power_text = fields[3]
                 has_percentage_suffix = power_text.endswith("%")
                 power = float(power_text.rstrip("%"))
             except ValueError:
