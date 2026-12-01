@@ -299,33 +299,49 @@ def classify_rscape(
     if observed < 0:
         return "uninformative", "R-scape observed pair count is invalid"
 
-    if observed > 0:
-        return "supported", f"{observed} observed covarying base pair(s)"
+    mean_power_text = record.get("mean_power", "")
+    mean_power: float | None = None
+    if mean_power_text:
+        try:
+            parsed_mean_power = float(mean_power_text)
+        except ValueError:
+            parsed_mean_power = None
+        if (
+            parsed_mean_power is not None
+            and 0.0 <= parsed_mean_power <= 1.0
+        ):
+            mean_power = parsed_mean_power
 
-    try:
-        expected = float(record["expected_covarying_pairs"])
-        total_pairs = int(record["tested_pairs"])
-    except (KeyError, ValueError):
-        return (
-            "uninformative",
-            "No observed covariation; expected count or total base-pair count is unavailable",
+    power_description = (
+        f"mean power {mean_power:.1%}"
+        if mean_power is not None
+        else (
+            f"mean power is invalid ({mean_power_text})"
+            if mean_power_text
+            else "mean power unavailable"
+        )
+    )
+
+    if observed > 0:
+        return "supported", (
+            f"{observed} observed covarying base pair(s); {power_description}"
         )
 
-    if expected < 0 or total_pairs <= 0 or expected > total_pairs:
-        return "uninformative", "R-scape expected or total base-pair count is invalid"
+    if mean_power is None:
+        return (
+            "uninformative",
+            f"No observed covariation; {power_description}",
+        )
 
-    expected_power = expected / total_pairs
-    if expected_power > MIN_EXPECTED_POWER_FRACTION:
+    if mean_power > MIN_EXPECTED_POWER_FRACTION:
         return (
             "not_supported_with_power",
-            f"No observed covariation; {expected:.1f} of {total_pairs} base "
-            f"pairs expected to covary ({expected_power:.1%} power), above "
-            f"the {MIN_EXPECTED_POWER_FRACTION:.0%} threshold",
+            f"No observed covariation; {power_description}, above the "
+            f"{MIN_EXPECTED_POWER_FRACTION:.0%} threshold",
         )
     return (
         "uninformative",
-        f"No observed covariation; {expected:.1f} of {total_pairs} base pairs "
-        f"expected to covary ({expected_power:.1%} power), not above the "
+        f"No observed covariation; {power_description}, not above the "
         f"{MIN_EXPECTED_POWER_FRACTION:.0%} threshold",
     )
 
