@@ -205,6 +205,8 @@ def parse_rscape_record(
     power_candidates = sorted(
         rscape_dir.glob(f"{output_name}*.cacofold.power")
     )
+    if not power_candidates:
+        power_candidates = sorted(rscape_dir.glob("*.cacofold.power"))
     if power_candidates:
         power_file = power_candidates[0]
         text = power_file.read_text()
@@ -243,6 +245,10 @@ def parse_rscape_record(
     sorted_cov_candidates = sorted(
         rscape_dir.glob(f"{output_name}*.sorted.cacofold.cov")
     )
+    if not sorted_cov_candidates:
+        sorted_cov_candidates = sorted(
+            rscape_dir.glob("*.sorted.cacofold.cov")
+        )
     if sorted_cov_candidates:
         sorted_cov = sorted_cov_candidates[0]
         text = sorted_cov.read_text()
