@@ -468,7 +468,7 @@ def analyze_target(
         if stale_dir.is_dir() and stale_dir.name not in valid_candidate_dirs:
             shutil.rmtree(stale_dir)
 
-    reverse_alignment = output_dir / "v3_rm.revcomp.sto"
+    reverse_alignment = target_dir / "v3_rm.revcomp.sto"
     reverse_alignment_error: ToolError | None = None
     if (
         any(candidate.direction == "reverse" for candidate in rscape_candidates)
