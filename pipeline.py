@@ -208,7 +208,8 @@ def parse_rscape_record(
     if power_candidates:
         power_file = power_candidates[0]
         text = power_file.read_text()
-        powers = []
+        parsed_powers = []
+        percentage_values = False
         for line in text.splitlines():
             fields = line.split()
             if fields and fields[0] == "*":
@@ -219,11 +220,19 @@ def parse_rscape_record(
                 int(fields[0])
                 int(fields[1])
                 int(fields[2])
-                power = float(fields[-1])
+                power_text = fields[-1]
+                has_percentage_suffix = power_text.endswith("%")
+                power = float(power_text.rstrip("%"))
             except ValueError:
                 continue
-            if 0.0 <= power <= 1.0:
-                powers.append(power)
+            if 0.0 <= power <= 100.0:
+                parsed_powers.append(power)
+                percentage_values |= has_percentage_suffix or power > 1.0
+        powers = [
+            power / 100.0 if percentage_values else power
+            for power in parsed_powers
+            if power <= (100.0 if percentage_values else 1.0)
+        ]
         if powers:
             record["tested_pairs"] = str(len(powers))
             record["mean_power"] = f"{sum(powers) / len(powers):.6f}"
