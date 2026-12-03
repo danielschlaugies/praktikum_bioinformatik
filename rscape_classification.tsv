@@ -1,0 +1,31 @@
+Transcript ID	Window	Direction	RNAz screen class	Final outcome	Reason / interpretation
+AFUBlnc_5771.6	40-240	forward	rnaz_positive	supported	4 observed covarying base pair(s); mean power 74.3%
+AFUBlnc_5771.6	80-280	forward	rnaz_positive	supported	4 observed covarying base pair(s); mean power 77.0%
+AFUBlnc_2158.A	260-460	forward	rnaz_positive	not_supported_with_power	No observed covariation; mean power 15.8%, above the 10% threshold
+AFUBlnc_2158.A	280-480	reverse	rnaz_positive	not_supported_with_power	No observed covariation; mean power 17.2%, above the 10% threshold
+AFUBlnc_2389.2	200-400	forward	rnaz_positive	uninformative	No observed covariation; mean power 0.1%, not above the 10% threshold
+AFUBlnc_2389.2	220-420	forward	rnaz_positive	uninformative	No observed covariation; mean power 0.2%, not above the 10% threshold
+AFUBlnc_2389.2	240-440	forward	rnaz_positive	uninformative	No observed covariation; mean power 0.0%, not above the 10% threshold
+AFUBlnc_2389.2	780-980	forward	rnaz_positive	supported	1 observed covarying base pair(s); mean power 3.4%
+AFUBlnc_2389.2	800-1000	forward	rnaz_positive	uninformative	No observed covariation; mean power 3.6%, not above the 10% threshold
+AFUBlnc_2389.2	1480-1680	reverse	rnaz_positive	uninformative	No observed covariation; mean power 1.8%, not above the 10% threshold
+AFUBlnc_2389.2	2300-2500	reverse	rnaz_positive	uninformative	No observed covariation; mean power 1.6%, not above the 10% threshold
+AFUBlnc_5356.2	0-200	reverse	rnaz_positive	supported	8 observed covarying base pair(s); mean power 66.9%
+AFUBlnc_5356.2	40-240	forward	rnaz_positive	supported	6 observed covarying base pair(s); mean power 91.2%
+AFUBlnc_5356.2	120-320	reverse	rnaz_positive	supported	5 observed covarying base pair(s); mean power 90.6%
+AFUBlnc_5356.2	140-340	reverse	rnaz_positive	supported	4 observed covarying base pair(s); mean power 86.8%
+AFUBlnc_5356.2	160-360	forward	rnaz_positive	supported	1 observed covarying base pair(s); mean power 100.0%
+AFUBlnc_5356.2	320-520	forward	rnaz_positive	uninformative	No observed covariation; mean power 0.6%, not above the 10% threshold
+AFUBlnc_5356.2	340-540	forward	rnaz_positive	supported	1 observed covarying base pair(s); mean power 0.7%
+AFUBlnc_5356.2	360-560	forward	rnaz_positive	supported	1 observed covarying base pair(s); mean power 0.8%
+AFUBlnc_5356.2	440-640	forward	rnaz_positive	uninformative	No observed covariation; mean power 1.2%, not above the 10% threshold
+AFUBlnc_5356.2	480-680	reverse	rnaz_positive	uninformative	No observed covariation; mean power 1.3%, not above the 10% threshold
+AFUBlnc_4160.4	880-1080	forward	rnaz_positive	uninformative	No observed covariation; mean power 1.2%, not above the 10% threshold
+AFUBlnc_4160.4	900-1100	forward	rnaz_positive	uninformative	No observed covariation; mean power 1.4%, not above the 10% threshold
+AFUBlnc_4160.4	920-1120	forward	rnaz_positive	uninformative	No observed covariation; mean power 1.5%, not above the 10% threshold
+AFUBlnc_4160.4	940-1140	forward	rnaz_positive	uninformative	No observed covariation; mean power 1.7%, not above the 10% threshold
+AFUBlnc_4160.4	1000-1200	forward	rnaz_positive	uninformative	No observed covariation; mean power 1.5%, not above the 10% threshold
+AFUBlnc_4160.4	1020-1220	forward	rnaz_positive	uninformative	No observed covariation; mean power 0.6%, not above the 10% threshold
+AFUBlnc_4160.4	1040-1240	forward	rnaz_positive	uninformative	No observed covariation; mean power 0.0%, not above the 10% threshold
+AFUBlnc_4160.4	1420-1620	reverse	rnaz_positive	uninformative	No observed covariation; mean power 0.5%, not above the 10% threshold
+AFUBlnc_4160.4	1440-1640	reverse	rnaz_positive	uninformative	No observed covariation; mean power 0.5%, not above the 10% threshold
