@@ -1,0 +1,17 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=windows-1252"></head><body>RID: H8DNSUD1014	
+Job Title:AFUBlnc_2389.2				
+Program:  
+Database: refseq_protein NCBI Protein Reference Sequences
+Query #1: AFUBlnc_2389.2 Query ID: lcl|Query_2201492 Length: 1783
+
+No significant similarity found.
+
+
+
+
+
+		
+
+
+</body></html>

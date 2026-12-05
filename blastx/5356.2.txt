@@ -1,0 +1,1629 @@
+RID: H8DK0R59014	
+Job Title:AFUBlnc_5356.2				
+Program: BLASTX 
+Database: refseq_protein NCBI Protein Reference Sequences
+Query #1: AFUBlnc_5356.2 Query ID: lcl|Query_10706735 Length: 549
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+putative nucleolar protein Jip5 [Aspergillus fumigatus Af293]     Aspergillus ... NA              330879     110    110   28%   8e-25 100.00 416        XP_750601.1      
+WD40 repeat domain-containing protein [Aspergillus novofumigat... Aspergillus ... NA              1392255    108    108   28%   5e-24 98.04  414        XP_024684263.1   
+WD40 repeat domain-containing protein [Aspergillus fischeri NR... Aspergillus ... NA              331117     108    108   28%   6e-24 98.04  414        XP_001257824.1   
+WD40 repeat domain-containing protein [Aspergillus viridinutans]  Aspergillus ... NA              75553      107    107   28%   1e-23 96.08  413        XP_043130067.1   
+WD40 repeat domain-containing protein [Aspergillus...             Aspergillus ... NA              1517512    107    107   28%   1e-23 96.08  414        XP_043160532.1   
+WD40 repeat domain-containing protein [Aspergillus lentulus]      Aspergillus ... NA              293939     105    105   28%   5e-23 96.08  415        XP_033412108.2   
+WD40 repeat domain-containing protein [Aspergillus udagawae]      Aspergillus ... NA              91492      104    104   28%   1e-22 94.12  414        XP_043145664.1   
+F-box/WD repeat-containing protein [Aspergillus thermomutatus]    Aspergillus ... NA              41047      105    105   28%   2e-22 92.31  694        XP_026610601.1   
+WD40 repeat domain-containing protein [Aspergillus...             Aspergillus ... NA              1450539    101    101   28%   1e-21 86.27  418        XP_025428632.1   
+WD40 repeat domain-containing protein [Aspergillus fijiensis C... Aspergillus ... NA              1448319    101    101   28%   2e-21 86.27  419        XP_040797971.1   
+WD40 repeat domain-containing protein [Aspergillus japonicus C... Aspergillus ... NA              1448312    101    101   28%   2e-21 86.27  418        XP_025527917.1   
+WD40 repeat domain-containing protein [Aspergillus aculeatinus... Aspergillus ... NA              1448322    101    101   28%   2e-21 86.27  422        XP_025498703.1   
+WD40 repeat domain-containing protein [Aspergillus...             Aspergillus ... NA              1450534    101    101   28%   2e-21 86.27  419        XP_025436235.1   
+WD40 repeat domain-containing protein [Aspergillus aculeatus...   Aspergillus ... NA              690307     101    101   28%   2e-21 86.27  418        XP_020059321.1   
+WD40 repeat domain-containing protein [Aspergillus homomorphus... Aspergillus ... NA              1450537    101    101   28%   2e-21 86.27  417        XP_025550538.1   
+uncharacterized protein ATEG_03726 [Aspergillus terreus NIH2624]  Aspergillus ... NA              341663     100    100   28%   3e-21 88.24  420        XP_001212904.1   
+WD40 repeat domain-containing protein [Aspergillus clavatus NR... Aspergillus ... NA              344612     99.8   99.8  28%   7e-21 88.24  414        XP_001272623.1   
+WD repeat-containing protein jip5 [Aspergillus chevalieri]        Aspergillus ... NA              182096     99.4   99.4  27%   1e-20 88.00  417        XP_043132457.1   
+putative nucleolar protein Jip5 [Aspergillus steynii IBT 23096]   Aspergillus ... NA              1392250    99.0   99.0  28%   1e-20 84.31  412        XP_024700746.1   
+WD40 repeat domain-containing protein [Aspergillus brasiliensi... Aspergillus ... NA              767769     99.0   99.0  27%   1e-20 88.00  417        XP_067480199.1   
+WD repeat-containing protein jip5 [Aspergillus melleus]           Aspergillus ... NA              138277     99.0   99.0  28%   2e-20 84.31  413        XP_045938408.1   
+WD40 repeat domain-containing protein [Penicillium cinerascens]   Penicillium ... NA              70096      99.0   99.0  27%   2e-20 88.00  410        XP_058307980.1   
+WD repeat-containing protein jip5 [Aspergillus tanneri]           Aspergillus ... NA              1220188    98.6   98.6  28%   2e-20 84.31  409        XP_033426811.1   
+putative nucleolar protein Jip5 [Aspergillus affinis]             Aspergillus ... NA              1070780    98.6   98.6  28%   2e-20 84.31  413        XP_052954026.1   
+WD40 repeat domain-containing protein [Aspergillus wentii DTO...  Aspergillus ... NA              1073089    98.6   98.6  28%   2e-20 84.31  409        XP_040689329.1   
+WD40 repeat domain-containing protein [Aspergillus bombycis]      Aspergillus ... NA              109264     98.6   98.6  27%   2e-20 86.00  417        XP_022387918.1   
+WD40 repeat domain-containing protein [Aspergillus uvarum CBS...  Aspergillus ... NA              1448315    98.2   98.2  28%   3e-20 84.31  417        XP_025486697.1   
+WD repeat-containing protein jip5 [Aspergillus alliaceus]         Aspergillus ... NA              209559     97.8   97.8  27%   4e-20 86.00  410        XP_031894614.1   
+WD40 repeat domain-containing protein [Aspergillus nomiae NRRL... Aspergillus ... NA              1509407    97.1   97.1  27%   9e-20 84.00  416        XP_015409024.1   
+uncharacterized protein ASPGLDRAFT_115330 [Aspergillus glaucus... Aspergillus ... NA              1160497    96.3   96.3  27%   1e-19 84.00  411        XP_022406040.1   
+WD repeat-containing protein jip5 [Aspergillus ruber CBS 135680]  Aspergillus ... NA              1388766    96.3   96.3  27%   1e-19 84.00  411        XP_040643329.1   
+WD40 repeat domain-containing protein [Aspergillus welwitschiae]  Aspergillus ... NA              1341132    96.3   96.3  27%   1e-19 84.00  416        XP_026632072.1   
+WD40 repeat domain-containing protein [Aspergillus luchuensis]    Aspergillus ... NA              1069201    96.3   96.3  27%   2e-19 84.00  417        XP_041538078.1   
+WD40 repeat domain-containing protein [Aspergillus piperis CBS... Aspergillus ... NA              1448313    96.3   96.3  27%   2e-19 84.00  417        XP_025513393.1   
+WD repeat protein [Aspergillus vadensis CBS 113365]               Aspergillus ... NA              1448311    96.3   96.3  27%   2e-19 84.00  417        XP_025560121.1   
+uncharacterized protein An07g09340 [Aspergillus niger]            Aspergillus ... NA              5061       96.3   96.3  27%   2e-19 84.00  425        XP_001392009.1   
+WD repeat protein [Aspergillus neoniger CBS 115656]               Aspergillus ... NA              1448310    95.9   95.9  27%   2e-19 84.00  417        XP_025478766.1   
+WD40 repeat domain-containing protein [Aspergillus niger CBS...   Aspergillus ... NA              1450533    95.9   95.9  27%   2e-19 84.00  417        XP_025451553.1   
+WD repeat protein [Aspergillus eucalypticola CBS 122712]          Aspergillus ... NA              1448314    95.9   95.9  27%   2e-19 84.00  417        XP_025391004.1   
+WD40 repeat domain-containing protein [Aspergillus candidus]      Aspergillus ... NA              41067      95.9   95.9  27%   2e-19 84.00  420        XP_024671358.1   
+WD40 repeat domain-containing protein [Aspergillus campestris...  Aspergillus ... NA              1392248    95.5   95.5  27%   2e-19 84.00  408        XP_024694528.1   
+WD40 repeat domain-containing protein [Penicillium canariense]    Penicillium ... NA              189055     95.5   95.5  28%   3e-19 78.43  413        XP_056546636.1   
+WD repeat-containing protein jip5 [Aspergillus caelatus]          Aspergillus ... NA              61420      95.5   95.5  27%   3e-19 82.00  417        XP_031921765.1   
+uncharacterized protein AO090012000940 [Aspergillus oryzae RIB40] Aspergillus ... NA              510516     95.1   95.1  27%   3e-19 82.00  417        XP_001727880.1   
+WD repeat-containing protein jip5 [Aspergillus pseudotamarii]     Aspergillus ... NA              132259     95.1   95.1  27%   3e-19 82.00  417        XP_031914387.1   
+WD40 repeat domain-containing protein [Penicillium...             Penicillium ... NA              1132637    95.1   95.1  27%   4e-19 82.00  411        XP_056741602.1   
+WD40 repeat domain-containing protein [Aspergillus heteromorph... Aspergillus ... NA              1448321    94.4   94.4  27%   7e-19 82.00  415        XP_025403699.1   
+WD40 repeat domain-containing protein [Penicillium...             Penicillium ... NA              303699     94.4   94.4  28%   8e-19 78.43  409        XP_056928967.1   
+uncharacterized protein N7477_001952 [Penicillium maclennaniae]   Penicillium ... NA              1343394    94.0   94.0  27%   8e-19 82.00  397        XP_056826534.1   
+WD40 repeat domain-containing protein [Aspergillus...             Aspergillus ... NA              1450535    93.6   93.6  27%   1e-18 82.00  416        XP_025464796.1   
+hypothetical protein ASPZODRAFT_131788 [Penicilliopsis zonata...  Penicilliops... NA              1073090    93.2   93.2  28%   2e-18 78.43  419        XP_022581395.1   
+WD40 repeat domain-containing protein [Aspergillus ibericus CB... Aspergillus ... NA              1448316    93.2   93.2  27%   2e-18 82.00  417        XP_025579251.1   
+WD40 repeat domain-containing protein [Aspergillus...             Aspergillus ... NA              1392256    92.8   92.8  27%   3e-18 81.63  419        XP_040752261.1   
+WD40 repeat domain-containing protein [Penicillium riverlandense] Penicillium ... NA              1903569    92.0   92.0  27%   5e-18 77.55  410        XP_057050271.1   
+WD repeat-containing protein jip5 [Aspergillus karnatakaensis]    Aspergillus ... NA              1810916    91.7   91.7  28%   6e-18 76.92  413        XP_073575707.1   
+WD40 repeat domain-containing protein [Penicillium antarcticum]   Penicillium ... NA              416450     91.3   91.3  27%   8e-18 78.00  408        XP_058315027.1   
+WD40 repeat domain-containing protein [Penicillium nucicola]      Penicillium ... NA              1850975    91.3   91.3  27%   9e-18 78.00  410        XP_056980737.1   
+WD40 repeat domain-containing protein [Penicillium concentricum]  Penicillium ... NA              293559     90.9   90.9  27%   1e-17 78.00  406        XP_056584778.1   
+WD40 repeat domain-containing protein [Penicillium alfredii]      Penicillium ... NA              1506179    90.9   90.9  25%   1e-17 86.67  410        XP_056511437.1   
+WD40 repeat domain-containing protein [Penicillium lagena]        Penicillium ... NA              94218      90.5   90.5  27%   2e-17 77.55  409        XP_056832436.1   
+WD40 repeat domain-containing protein [Penicillium arizonense]    Penicillium ... NA              1835702    90.1   90.1  27%   2e-17 78.00  409        XP_022493059.1   
+WD40 repeat domain-containing protein [Penicillium canescens]     Penicillium ... NA              5083       90.1   90.1  27%   2e-17 78.00  401        XP_058376485.1   
+WD40 repeat domain-containing protein [Penicillium chermesinum]   Penicillium ... NA              63820      90.5   90.5  27%   2e-17 74.00  436        XP_058328961.1   
+WD40 repeat domain-containing protein [Penicillium rubens]        Penicillium ... NA              1108849    90.1   90.1  27%   3e-17 78.00  407        XP_002562377.1   
+uncharacterized protein N7519_002210 [Penicillium mononematosum]  Penicillium ... NA              268346     89.7   89.7  27%   3e-17 78.00  398        XP_057150190.1   
+WD40 repeat domain-containing protein [Penicillium soppii]        Penicillium ... NA              69789      89.7   89.7  27%   3e-17 76.00  408        XP_057096655.1   
+WD repeat-containing protein jip5 [Penicillium citrinum]          Penicillium ... NA              5077       89.7   89.7  27%   3e-17 76.00  409        XP_056497207.1   
+WD40 repeat domain-containing protein [Penicillium...             Penicillium ... NA              1131564    89.7   89.7  28%   4e-17 72.55  411        XP_056481999.1   
+WD40 repeat domain-containing protein [Penicillium griseofulvum]  Penicillium ... NA              5078       89.4   89.4  27%   4e-17 76.00  406        XP_040644005.1   
+WD40 repeat domain-containing protein [Penicillium verrucosum]    Penicillium ... NA              60171      89.0   89.0  27%   5e-17 76.00  386        XP_057079326.1   
+WD40 repeat domain-containing protein [Penicillium roqueforti]    Penicillium ... NA              5082       89.0   89.0  27%   6e-17 76.00  405        XP_038931059.1   
+WD40 repeat domain-containing protein [Penicillium expansum]      Penicillium ... NA              27334      89.0   89.0  27%   6e-17 76.00  406        XP_016593735.1   
+WD40 repeat domain-containing protein [Penicillium hispanicum]    Penicillium ... NA              1080232    89.0   89.0  27%   6e-17 74.00  413        XP_056799173.1   
+WD40 repeat domain-containing protein [Penicillium crustosum]     Penicillium ... NA              36656      89.0   89.0  27%   6e-17 76.00  407        XP_056729963.1   
+WD40 repeat domain-containing protein [Penicillium...             Penicillium ... NA              1002107    89.0   89.0  27%   7e-17 76.00  406        XP_057039287.1   
+WD repeat-containing protein jip5 [Penicillium waksmanii]         Penicillium ... NA              69791      88.6   88.6  28%   7e-17 70.59  401        XP_057116641.1   
+WD40 repeat domain-containing protein [Penicillium hordei]        Penicillium ... NA              40994      88.6   88.6  27%   7e-17 76.00  406        XP_056756902.1   
+WD40 repeat domain-containing protein [Penicillium solitum]       Penicillium ... NA              60172      88.6   88.6  27%   8e-17 76.00  407        XP_040816267.2   
+WD40 repeat domain-containing protein [Penicillium taxi]          Penicillium ... NA              168475     88.6   88.6  27%   8e-17 75.51  408        XP_057063165.1   
+WD repeat-containing protein jip5 [Aspergillus ambiguus]          Aspergillus ... NA              176160     88.6   88.6  24%   1e-16 88.64  418        XP_073546487.1   
+WD40 repeat domain-containing protein [Penicillium coprophilum]   Penicillium ... NA              36646      88.2   88.2  27%   1e-16 74.00  405        XP_056531128.1   
+WD40 repeat domain-containing protein [Penicillium pulvis]        Penicillium ... NA              1562058    88.2   88.2  27%   1e-16 72.00  412        XP_056915905.1   
+WD40 repeat domain-containing protein [Penicillium samsonianum]   Penicillium ... NA              1882272    87.8   87.8  27%   1e-16 76.00  407        XP_057136794.1   
+WD40 repeat domain-containing protein [Penicillium...             Penicillium ... NA              3158075    87.8   87.8  27%   1e-16 73.47  410        XP_073641835.1   
+WD repeat-containing protein jip5 [Rasamsonia emersonii CBS...    Rasamsonia e... NA              1408163    87.4   87.4  28%   2e-16 76.47  410        XP_013331752.1   
+WD40 repeat domain-containing protein [Penicillium paradoxum]     Penicillium ... NA              176176     87.0   87.0  28%   3e-16 72.55  407        XP_057028500.1   
+WD40 repeat domain-containing protein [Penicillium digitatum]     Penicillium ... NA              36651      87.0   87.0  27%   3e-16 74.00  407        XP_014531256.1   
+WD40 repeat domain-containing protein [Penicillium odoratum]      Penicillium ... NA              1167516    87.0   87.0  27%   3e-16 70.00  409        XP_056994133.1   
+WD40 repeat domain-containing protein [Aspergillus multicolor]    Aspergillus ... NA              41759      86.7   86.7  27%   4e-16 78.00  405        XP_073584079.1   
+WD40 repeat domain-containing protein [Penicillium subrubescens]  Penicillium ... NA              1316194    86.7   86.7  24%   4e-16 81.82  407        XP_057007984.1   
+protein jip5 [Aspergillus nidulans FGSC A4]                       Aspergillus ... NA              227321     86.3   86.3  23%   6e-16 88.10  410        XP_662781.1      
+WD40 repeat domain-containing protein [Penicillium robsamsonii]   Penicillium ... NA              1792511    85.9   85.9  27%   6e-16 74.00  406        XP_057088911.1   
+WD40 repeat domain-containing protein [Aspergillus stella-maris]  Aspergillus ... NA              1810926    85.9   85.9  23%   7e-16 88.10  422        XP_073626273.1   
+WD40 repeat domain-containing protein [Penicillium diatomitis]    Penicillium ... NA              2819901    85.9   85.9  27%   7e-16 73.47  407        XP_056792909.1   
+WD40 repeat domain-containing protein [Penicillium bovifimosum]   Penicillium ... NA              126998     85.9   85.9  27%   8e-16 72.00  405        XP_056520635.1   
+WD40 repeat domain-containing protein [Aspergillus mulundensis]   Aspergillus ... NA              1810919    85.9   85.9  23%   9e-16 85.71  405        XP_026600869.1   
+WD40 repeat domain-containing protein [Aspergillus foveolatus]    Aspergillus ... NA              210207     85.5   85.5  22%   9e-16 90.24  410        XP_073596291.1   
+uncharacterized protein TRUGW13939_00655 [Talaromyces rugulosus]  Talaromyces ... NA              121627     85.5   85.5  27%   1e-15 74.00  420        XP_035339755.1   
+WD40 repeat domain-containing protein [Penicillium vulpinum]      Penicillium ... NA              29845      85.1   85.1  27%   1e-15 73.47  406        XP_057108663.1   
+WD40 repeat domain-containing protein [Aspergillus sydowii CBS... Aspergillus ... NA              1036612    84.7   84.7  22%   2e-15 85.37  416        XP_040700190.1   
+
+
+Alignments:
+
+>putative nucleolar protein Jip5 [Aspergillus fumigatus Af293]
+Sequence ID: XP_750601.1 Length: 416
+Range 1: 1 to 51
+
+Score:110 bits(275), Expect:8e-25, 
+Method:Compositional matrix adjust., 
+Identities:51/51(100%), Positives:51/51(100%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus novofumigatus IBT 16806]
+Sequence ID: XP_024684263.1 Length: 414
+Range 1: 1 to 51
+
+Score:108 bits(269), Expect:5e-24, 
+Method:Compositional matrix adjust., 
+Identities:50/51(98%), Positives:51/51(100%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTD+DG
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus fischeri NRRL 181]
+Sequence ID: XP_001257824.1 Length: 414
+Range 1: 1 to 51
+
+Score:108 bits(269), Expect:6e-24, 
+Method:Compositional matrix adjust., 
+Identities:50/51(98%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTD DG
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDGDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus viridinutans]
+Sequence ID: XP_043130067.1 Length: 413
+Range 1: 1 to 51
+
+Score:107 bits(267), Expect:1e-23, 
+Method:Compositional matrix adjust., 
+Identities:49/51(96%), Positives:51/51(100%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HPKEPIVSVGLSTGHVQTFRLPSEESDTD+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPKEPIVSVGLSTGHVQTFRLPSEESDTDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus pseudoviridinutans]
+Sequence ID: XP_043160532.1 Length: 414
+Range 1: 1 to 51
+
+Score:107 bits(267), Expect:1e-23, 
+Method:Compositional matrix adjust., 
+Identities:49/51(96%), Positives:51/51(100%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HPKEPIVSVGLSTGHVQTFRLPSEESDTD+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPKEPIVSVGLSTGHVQTFRLPSEESDTDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus lentulus]
+Sequence ID: XP_033412108.2 Length: 415
+Range 1: 1 to 51
+
+Score:105 bits(263), Expect:5e-23, 
+Method:Compositional matrix adjust., 
+Identities:49/51(96%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEES TD+DG
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESGTDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus udagawae]
+Sequence ID: XP_043145664.1 Length: 414
+Range 1: 1 to 51
+
+Score:104 bits(260), Expect:1e-22, 
+Method:Compositional matrix adjust., 
+Identities:48/51(94%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HPKEPIVSVGLSTGHVQTFRLP EESDTD+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPKEPIVSVGLSTGHVQTFRLPLEESDTDDDG  51
+
+
+
+
+>F-box/WD repeat-containing protein [Aspergillus thermomutatus]
+Sequence ID: XP_026610601.1 Length: 694
+Range 1: 280 to 331
+
+Score:105 bits(261), Expect:2e-22, 
+Method:Compositional matrix adjust., 
+Identities:48/52(92%), Positives:52/52(100%), Gaps:0/52(0%)
+
+Query  156  AMFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            AMFDTVCTLPLSADLFSQA+HP+EPIVSVGLSTGHVQTFRLPSEESD+D+DG
+Sbjct  280  AMFDTVCTLPLSADLFSQAIHPREPIVSVGLSTGHVQTFRLPSEESDSDDDG  331
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus saccharolyticus JOP 1030-1]
+Sequence ID: XP_025428632.1 Length: 418
+Range 1: 1 to 51
+
+Score:101 bits(252), Expect:1e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEETDSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus fijiensis CBS 313.89]
+Sequence ID: XP_040797971.1 Length: 419
+Range 1: 1 to 51
+
+Score:101 bits(252), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEEADSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus japonicus CBS 114.51]
+Sequence ID: XP_025527917.1 Length: 418
+Range 1: 1 to 51
+
+Score:101 bits(252), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEEADSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus aculeatinus CBS 121060]
+Sequence ID: XP_025498703.1 Length: 422
+Range 1: 1 to 51
+
+Score:101 bits(252), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEEADSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus brunneoviolaceus CBS 621.78]
+Sequence ID: XP_025436235.1 Length: 419
+Range 1: 1 to 51
+
+Score:101 bits(252), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEEADSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus aculeatus ATCC 16872]
+Sequence ID: XP_020059321.1 Length: 418
+Range 1: 1 to 51
+
+Score:101 bits(252), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEEADSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus homomorphus CBS 101889]
+Sequence ID: XP_025550538.1 Length: 417
+Range 1: 1 to 51
+
+Score:101 bits(251), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:44/51(86%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPSEE+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSEEADSDDDG  51
+
+
+
+
+>uncharacterized protein ATEG_03726 [Aspergillus terreus NIH2624]
+Sequence ID: XP_001212904.1 Length: 420
+Range 1: 1 to 51
+
+Score:100 bits(250), Expect:3e-21, 
+Method:Compositional matrix adjust., 
+Identities:45/51(88%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLPS+E D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPSDEVDSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus clavatus NRRL 1]
+Sequence ID: XP_001272623.1 Length: 414
+Range 1: 1 to 51
+
+Score:99.8 bits(247), Expect:7e-21, 
+Method:Compositional matrix adjust., 
+Identities:45/51(88%), Positives:48/51(94%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EP+VSVGLSTGHVQTFRLPSEES  D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPVVSVGLSTGHVQTFRLPSEESSDDDDG  51
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus chevalieri]
+Sequence ID: XP_043132457.1 Length: 417
+Range 1: 1 to 50
+
+Score:99.4 bits(246), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:44/50(88%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QALHPKEP+VSVGLSTGHVQTFRLPSEE D+D++
+Sbjct  1    MFDTVCTLPLSADLFAQALHPKEPVVSVGLSTGHVQTFRLPSEEVDSDDN  50
+
+
+
+
+>putative nucleolar protein Jip5 [Aspergillus steynii IBT 23096]
+Sequence ID: XP_024700746.1 Length: 412
+Range 1: 1 to 51
+
+Score:99.0 bits(245), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/51(84%), Positives:49/51(96%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EP+VSVGLS+GHVQTFRLPS+E D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAVHPNEPVVSVGLSSGHVQTFRLPSDEGDSDSDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus brasiliensis CBS 101740]
+Sequence ID: XP_067480199.1 Length: 417
+Range 1: 1 to 50
+
+Score:99.0 bits(245), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:44/50(88%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEPIVSVGL+TGHVQTFRLP+EE+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPIVSVGLATGHVQTFRLPTEEAASDDD  50
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus melleus]
+Sequence ID: XP_045938408.1 Length: 413
+Range 1: 1 to 51
+
+Score:99.0 bits(245), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/51(84%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP+EP+VSVGLS+GHVQTFRLPS+E D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAVHPEEPVVSVGLSSGHVQTFRLPSDEGDSDSDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium cinerascens]
+Sequence ID: XP_058307980.1 Length: 410
+Range 1: 1 to 50
+
+Score:99.0 bits(245), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:44/50(88%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGL+TGHVQTFRLP EESD + D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLATGHVQTFRLPVEESDNEGD  50
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus tanneri]
+Sequence ID: XP_033426811.1 Length: 409
+Range 1: 1 to 51
+
+Score:98.6 bits(244), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/51(84%), Positives:50/51(98%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP +PIVSVGLS+GHVQTFRLPS+E+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNQPIVSVGLSSGHVQTFRLPSDEADSDDDG  51
+
+
+
+
+>putative nucleolar protein Jip5 [Aspergillus affinis]
+Sequence ID: XP_052954026.1 Length: 413
+Range 1: 1 to 51
+
+Score:98.6 bits(244), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/51(84%), Positives:49/51(96%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EP+VSVGLS+GHVQTFRLPS+E D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAVHPNEPVVSVGLSSGHVQTFRLPSDEGDSDSDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus wentii DTO 134E9]
+Sequence ID: XP_040689329.1 Length: 409
+Range 1: 1 to 51
+
+Score:98.6 bits(244), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/51(84%), Positives:49/51(96%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCT+PLSADLF+QA+HP EPIVSVGLS+GHVQTFRLP EESD+D+DG
+Sbjct  1    MFDTVCTIPLSADLFTQAIHPNEPIVSVGLSSGHVQTFRLPLEESDSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus bombycis]
+Sequence ID: XP_022387918.1 Length: 417
+Range 1: 1 to 50
+
+Score:98.6 bits(244), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/50(86%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HPKEPIVSVGL+TGHV+TFRLPSEE D+D+D
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPKEPIVSVGLATGHVETFRLPSEEVDSDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus uvarum CBS 121591]
+Sequence ID: XP_025486697.1 Length: 417
+Range 1: 1 to 51
+
+Score:98.2 bits(243), Expect:3e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/51(84%), Positives:49/51(96%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLSADLFSQA+HP EPIVSVGL+TGHVQT+RLPS E+D+D+DG
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPNEPIVSVGLATGHVQTYRLPSVEADSDDDG  51
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus alliaceus]
+Sequence ID: XP_031894614.1 Length: 410
+Range 1: 1 to 50
+
+Score:97.8 bits(242), Expect:4e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/50(86%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HPKEPIVSVGLS+GHV+TFRLPSEE D+D+D
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPKEPIVSVGLSSGHVETFRLPSEEIDSDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus nomiae NRRL 13137]
+Sequence ID: XP_015409024.1 Length: 416
+>WD40 repeat domain-containing protein [Aspergillus pseudonomiae]
+Sequence ID: XP_031942624.1 Length: 416 
+Range 1: 1 to 50
+
+Score:97.1 bits(240), Expect:9e-20, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HPKEPIVSVGL+TGHV+TFRLPS+E D+D+D
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPKEPIVSVGLATGHVETFRLPSDEVDSDDD  50
+
+
+
+
+>uncharacterized protein ASPGLDRAFT_115330 [Aspergillus glaucus CBS 516.65]
+Sequence ID: XP_022406040.1 Length: 411
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:1e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QALHP+EP+VSVGLSTGHVQTFRLPS+E ++D+D
+Sbjct  1    MFDTVCTLPLSADLFAQALHPREPVVSVGLSTGHVQTFRLPSDEVNSDDD  50
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus ruber CBS 135680]
+Sequence ID: XP_040643329.1 Length: 411
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:1e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QALHP+EP+VSVGLSTGHVQTFRLPS+E D+D++
+Sbjct  1    MFDTVCTLPLSADLFAQALHPREPVVSVGLSTGHVQTFRLPSDEVDSDDN  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus welwitschiae]
+Sequence ID: XP_026632072.1 Length: 416
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:1e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus luchuensis]
+Sequence ID: XP_041538078.1 Length: 417
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus piperis CBS 112811]
+Sequence ID: XP_025513393.1 Length: 417
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD repeat protein [Aspergillus vadensis CBS 113365]
+Sequence ID: XP_025560121.1 Length: 417
+>WD repeat protein [Aspergillus tubingensis]
+Sequence ID: XP_035358394.1 Length: 417 
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>uncharacterized protein An07g09340 [Aspergillus niger]
+Sequence ID: XP_001392009.1 Length: 425
+Range 1: 1 to 50
+
+Score:96.3 bits(238), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD repeat protein [Aspergillus neoniger CBS 115656]
+Sequence ID: XP_025478766.1 Length: 417
+>WD repeat protein [Aspergillus costaricaensis CBS 115574]
+Sequence ID: XP_025543034.1 Length: 417 
+Range 1: 1 to 50
+
+Score:95.9 bits(237), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus niger CBS 101883]
+Sequence ID: XP_025451553.1 Length: 417
+Range 1: 1 to 50
+
+Score:95.9 bits(237), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD repeat protein [Aspergillus eucalypticola CBS 122712]
+Sequence ID: XP_025391004.1 Length: 417
+Range 1: 1 to 50
+
+Score:95.9 bits(237), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKEP+VSVGLS+GHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKEPVVSVGLSSGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus candidus]
+Sequence ID: XP_024671358.1 Length: 420
+Range 1: 1 to 50
+
+Score:95.9 bits(237), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQ +HP+EPIVSVGLSTGHVQTFRLP+EE D+++D
+Sbjct  1    MFDTVCTLPLSADLFSQVVHPREPIVSVGLSTGHVQTFRLPTEELDSEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus campestris IBT 28561]
+Sequence ID: XP_024694528.1 Length: 408
+Range 1: 1 to 50
+
+Score:95.5 bits(236), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/50(84%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQ +HP+EPIVSVGLSTGHVQTFRLP+EE D+++D
+Sbjct  1    MFDTVCTLPLSADLFSQVVHPREPIVSVGLSTGHVQTFRLPTEELDSEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium canariense]
+Sequence ID: XP_056546636.1 Length: 413
+Range 1: 1 to 51
+
+Score:95.5 bits(236), Expect:3e-19, 
+Method:Compositional matrix adjust., 
+Identities:40/51(78%), Positives:48/51(94%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLS+DLF+QA+HP EP+VSVGL+ GHVQTFRLP+EE+D D+DG
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPNEPVVSVGLAAGHVQTFRLPAEETDIDDDG  51
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus caelatus]
+Sequence ID: XP_031921765.1 Length: 417
+Range 1: 1 to 50
+
+Score:95.5 bits(236), Expect:3e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HPKEPIVSVGL++GHV+TFRLPS+E D+D+D
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPKEPIVSVGLASGHVETFRLPSDEVDSDDD  50
+
+
+
+
+>uncharacterized protein AO090012000940 [Aspergillus oryzae RIB40]
+Sequence ID: XP_001727880.1 Length: 417
+>WD40-repeat-containing domain protein [Aspergillus flavus]
+Sequence ID: XP_041146330.1 Length: 417 
+Range 1: 1 to 50
+
+Score:95.1 bits(235), Expect:3e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HPKEPIVSVGL++GHV+TFRLPS+E D+D+D
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPKEPIVSVGLASGHVETFRLPSDEVDSDDD  50
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus pseudotamarii]
+Sequence ID: XP_031914387.1 Length: 417
+Range 1: 1 to 50
+
+Score:95.1 bits(235), Expect:3e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HPKEPIVSVGL++GHV+TFRLPS+E D+D+D
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPKEPIVSVGLASGHVETFRLPSDEVDSDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium atrosanguineum]
+Sequence ID: XP_056741602.1 Length: 411
+Range 1: 1 to 50
+
+Score:95.1 bits(235), Expect:4e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCT+PLS+DLFSQALHP EP+VSVGL+TGHVQTFRLP EESD ++D
+Sbjct  1    MFDTVCTIPLSSDLFSQALHPNEPVVSVGLATGHVQTFRLPVEESDNEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus heteromorphus CBS 117.55]
+Sequence ID: XP_025403699.1 Length: 415
+Range 1: 1 to 50
+
+Score:94.4 bits(233), Expect:7e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MF+TVCTLPLSADLFSQA+HPKE IVSVGLS+GHVQTFRLP+EE+D+++D
+Sbjct  1    MFETVCTLPLSADLFSQAIHPKESIVSVGLSSGHVQTFRLPTEEADSEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium macrosclerotiorum]
+Sequence ID: XP_056928967.1 Length: 409
+Range 1: 1 to 51
+
+Score:94.4 bits(233), Expect:8e-19, 
+Method:Compositional matrix adjust., 
+Identities:40/51(78%), Positives:48/51(94%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCTLPLS+DLF+QA+HP +P+VSVGL+ GHVQTFRLP EESD+D+DG
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPNQPVVSVGLAAGHVQTFRLPLEESDSDDDG  51
+
+
+
+
+>uncharacterized protein N7477_001952 [Penicillium maclennaniae]
+Sequence ID: XP_056826534.1 Length: 397
+Range 1: 1 to 50
+
+Score:94.0 bits(232), Expect:8e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCT+PLS+DLFSQALHP EP+VSVGL+TGHVQTFRLP EESD  +D
+Sbjct  1    MFDTVCTIPLSSDLFSQALHPNEPVVSVGLATGHVQTFRLPVEESDNGDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus sclerotioniger CBS 115572]
+Sequence ID: XP_025464796.1 Length: 416
+Range 1: 1 to 50
+
+Score:93.6 bits(231), Expect:1e-18, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKE +VSVGL+TGHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKESVVSVGLATGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>hypothetical protein ASPZODRAFT_131788 [Penicilliopsis zonata CBS 506.65]
+Sequence ID: XP_022581395.1 Length: 419
+Range 1: 1 to 51
+
+Score:93.2 bits(230), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/51(78%), Positives:48/51(94%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVC+LPLSADLF+QA+HPK P+VSVGL++GHVQTFRLPSEE  +D+DG
+Sbjct  1    MFDTVCSLPLSADLFAQAIHPKAPVVSVGLASGHVQTFRLPSEEEASDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus ibericus CBS 121593]
+Sequence ID: XP_025579251.1 Length: 417
+Range 1: 1 to 50
+
+Score:93.2 bits(230), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:41/50(82%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLFSQALHPKE +VSVGL+TGHVQTFRLP++E+ +D+D
+Sbjct  1    MFDTVCTLPLSADLFSQALHPKESVVSVGLATGHVQTFRLPTDEAASDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus ochraceoroseus IBT 24754]
+Sequence ID: XP_040752261.1 Length: 419
+Range 1: 1 to 49
+
+Score:92.8 bits(229), Expect:3e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/49(82%), Positives:46/49(93%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            MFDTVCTLPLSADLF+QA+HPKEP++SVGLSTGHVQTFRLPS E D+ +
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPKEPVISVGLSTGHVQTFRLPSAEEDSGD  49
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium riverlandense]
+Sequence ID: XP_057050271.1 Length: 410
+Range 1: 1 to 49
+
+Score:92.0 bits(227), Expect:5e-18, 
+Method:Compositional matrix adjust., 
+Identities:38/49(78%), Positives:48/49(97%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            MFDTVCTLPLSADLF+Q++HP+EP+VSVGL++GHVQTFRLPSE+ D+D+
+Sbjct  1    MFDTVCTLPLSADLFAQSIHPQEPVVSVGLASGHVQTFRLPSEDGDSDD  49
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus karnatakaensis]
+Sequence ID: XP_073575707.1 Length: 413
+Range 1: 1 to 52
+
+Score:91.7 bits(226), Expect:6e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/52(77%), Positives:49/52(94%), Gaps:1/52(1%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEES-DTDNDG  1
+            MFDTVCTLPLSADLF+QA+HP EP++SVGL++GHVQ FRLPSEES ++D+DG
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPNEPVISVGLASGHVQAFRLPSEESGESDDDG  52
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium antarcticum]
+Sequence ID: XP_058315027.1 Length: 408
+Range 1: 1 to 50
+
+Score:91.3 bits(225), Expect:8e-18, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPL +DLFSQA+HP+EP+VSVGL++GHVQTFRLPSE+SD ++D
+Sbjct  1    MFDTVCTLPLPSDLFSQAIHPEEPVVSVGLASGHVQTFRLPSEDSDEEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium nucicola]
+Sequence ID: XP_056980737.1 Length: 410
+Range 1: 1 to 50
+
+Score:91.3 bits(225), Expect:9e-18, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPL +DLFSQA+HP+EP+VSVGL++GHVQTFRLPSE+SD ++D
+Sbjct  1    MFDTVCTLPLPSDLFSQAIHPEEPVVSVGLASGHVQTFRLPSEDSDEEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium concentricum]
+Sequence ID: XP_056584778.1 Length: 406
+Range 1: 1 to 50
+
+Score:90.9 bits(224), Expect:1e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E+D D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLETDDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium alfredii]
+Sequence ID: XP_056511437.1 Length: 410
+Range 1: 1 to 45
+
+Score:90.9 bits(224), Expect:1e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/45(87%), Positives:45/45(100%), Gaps:0/45(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEES  19
+            MFDTVCTLPLSADLF+QA+HPKEP+VSVGL++GHVQTFRLPSEE+
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPKEPVVSVGLASGHVQTFRLPSEEA  45
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium lagena]
+Sequence ID: XP_056832436.1 Length: 409
+Range 1: 1 to 49
+
+Score:90.5 bits(223), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/49(78%), Positives:47/49(95%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            MFDTVCTLPLSADLF+QA+HP+EP+VSVGL++GHVQTFRLPSE+ D+ +
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPQEPVVSVGLASGHVQTFRLPSEDGDSGD  49
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium arizonense]
+Sequence ID: XP_022493059.1 Length: 409
+Range 1: 1 to 50
+
+Score:90.1 bits(222), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPL +DLFSQA+HP+EP+VSVGL++GHVQTFRLP E+SD D+D
+Sbjct  1    MFDTVCTLPLPSDLFSQAIHPEEPVVSVGLASGHVQTFRLPFEDSDEDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium canescens]
+Sequence ID: XP_058376485.1 Length: 401
+Range 1: 1 to 50
+
+Score:90.1 bits(222), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPL +DLFSQA+HP+EP+VSVGL++GHVQTFRLP E+SD D+D
+Sbjct  1    MFDTVCTLPLPSDLFSQAIHPEEPVVSVGLASGHVQTFRLPFEDSDEDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium chermesinum]
+Sequence ID: XP_058328961.1 Length: 436
+Range 1: 1 to 50
+
+Score:90.5 bits(223), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:37/50(74%), Positives:49/50(98%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL+ GHVQTFRLPSE++++++D
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPREPVVSVGLAGGHVQTFRLPSEDAESNDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium rubens]
+Sequence ID: XP_002562377.1 Length: 407
+>WD40 repeat domain-containing protein [Penicillium chrysogenum]
+Sequence ID: XP_056565809.1 Length: 407 
+Range 1: 1 to 50
+
+Score:90.1 bits(222), Expect:3e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>uncharacterized protein N7519_002210 [Penicillium mononematosum]
+Sequence ID: XP_057150190.1 Length: 398
+Range 1: 1 to 50
+
+Score:89.7 bits(221), Expect:3e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium soppii]
+Sequence ID: XP_057096655.1 Length: 408
+Range 1: 1 to 50
+
+Score:89.7 bits(221), Expect:3e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E++ D+D
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPEEPVVSVGLASGHVQTFRLPSLETEEDDD  50
+
+
+
+
+>WD repeat-containing protein jip5 [Penicillium citrinum]
+Sequence ID: XP_056497207.1 Length: 409
+Range 1: 1 to 50
+
+Score:89.7 bits(221), Expect:3e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MF+TVC+LPLS+DLFSQA+HP+EP+VSVGL+ GHVQTFRLPSEE D ++D
+Sbjct  1    MFETVCSLPLSSDLFSQAIHPREPVVSVGLAAGHVQTFRLPSEEVDDEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium cosmopolitanum]
+Sequence ID: XP_056481999.1 Length: 411
+Range 1: 1 to 51
+
+Score:89.7 bits(221), Expect:4e-17, 
+Method:Compositional matrix adjust., 
+Identities:37/51(73%), Positives:47/51(92%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MF+++C+LPLS+DLFSQALHP+EP+V+VGL+ GHVQTFRLPSEE D D+ G
+Sbjct  1    MFESICSLPLSSDLFSQALHPREPVVAVGLAAGHVQTFRLPSEEEDEDDAG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium griseofulvum]
+Sequence ID: XP_040644005.1 Length: 406
+Range 1: 1 to 50
+
+Score:89.4 bits(220), Expect:4e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E++ D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEAEGDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium verrucosum]
+Sequence ID: XP_057079326.1 Length: 386
+Range 1: 1 to 50
+
+Score:89.0 bits(219), Expect:5e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium roqueforti]
+Sequence ID: XP_038931059.1 Length: 405
+Range 1: 1 to 50
+
+Score:89.0 bits(219), Expect:6e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEGDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium expansum]
+Sequence ID: XP_016593735.1 Length: 406
+Range 1: 1 to 50
+
+Score:89.0 bits(219), Expect:6e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium hispanicum]
+Sequence ID: XP_056799173.1 Length: 413
+Range 1: 1 to 50
+
+Score:89.0 bits(219), Expect:6e-17, 
+Method:Compositional matrix adjust., 
+Identities:37/50(74%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL+ GHVQTFRLP EE ++++D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPREPVVSVGLAAGHVQTFRLPPEEVNSEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium crustosum]
+Sequence ID: XP_056729963.1 Length: 407
+Range 1: 1 to 50
+
+Score:89.0 bits(219), Expect:6e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium psychrosexuale]
+Sequence ID: XP_057039287.1 Length: 406
+Range 1: 1 to 50
+
+Score:89.0 bits(219), Expect:7e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEGDED  50
+
+
+
+
+>WD repeat-containing protein jip5 [Penicillium waksmanii]
+Sequence ID: XP_057116641.1 Length: 401
+Range 1: 1 to 51
+
+Score:88.6 bits(218), Expect:7e-17, 
+Method:Compositional matrix adjust., 
+Identities:36/51(71%), Positives:47/51(92%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MF+++C+LPLS+DLFSQA+HP+EP+V+VGL+ GHVQTFRLPSEE D D+ G
+Sbjct  1    MFESICSLPLSSDLFSQAIHPREPVVAVGLAAGHVQTFRLPSEEEDEDHAG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium hordei]
+Sequence ID: XP_056756902.1 Length: 406
+Range 1: 1 to 50
+
+Score:88.6 bits(218), Expect:7e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium solitum]
+Sequence ID: XP_040816267.2 Length: 407
+Range 1: 1 to 50
+
+Score:88.6 bits(218), Expect:8e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium taxi]
+Sequence ID: XP_057063165.1 Length: 408
+Range 1: 1 to 49
+
+Score:88.6 bits(218), Expect:8e-17, 
+Method:Compositional matrix adjust., 
+Identities:37/49(76%), Positives:47/49(95%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            MFDTVCTLPLS+DLF+QA+H +EP+VSVGL++GHVQTFRLPSE++D D+
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHSREPVVSVGLASGHVQTFRLPSEDADEDD  49
+
+
+
+
+>WD repeat-containing protein jip5 [Aspergillus ambiguus]
+Sequence ID: XP_073546487.1 Length: 418
+Range 1: 1 to 44
+
+Score:88.6 bits(218), Expect:1e-16, 
+Method:Compositional matrix adjust., 
+Identities:39/44(89%), Positives:43/44(97%), Gaps:0/44(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEE  22
+            MFDTVCTLPLSADLFSQA+HPK+P+VSVGLS+GHVQTFRLPS E
+Sbjct  1    MFDTVCTLPLSADLFSQAIHPKQPVVSVGLSSGHVQTFRLPSAE  44
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium coprophilum]
+Sequence ID: XP_056531128.1 Length: 405
+Range 1: 1 to 50
+
+Score:88.2 bits(217), Expect:1e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/50(74%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+D+F+QA+HP+EP+VSVGL++GHVQTFRLPS E++ D+D
+Sbjct  1    MFDTVCTLPLSSDVFAQAIHPEEPVVSVGLASGHVQTFRLPSLEAEDDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium pulvis]
+Sequence ID: XP_056915905.1 Length: 412
+Range 1: 1 to 50
+
+Score:88.2 bits(217), Expect:1e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/50(72%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP +P+VSVGL++GHVQTFRLPSE++ +++D
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPGQPVVSVGLASGHVQTFRLPSEDASSEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium samsonianum]
+Sequence ID: XP_057136794.1 Length: 407
+Range 1: 1 to 50
+
+Score:87.8 bits(216), Expect:1e-16, 
+Method:Compositional matrix adjust., 
+Identities:38/50(76%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDDAD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium psychrofluorescens]
+Sequence ID: XP_073641835.1 Length: 410
+Range 1: 1 to 49
+
+Score:87.8 bits(216), Expect:1e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/49(73%), Positives:47/49(95%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            MFDTVCTLPLSADLF+Q++HP+EP+VSVGL++GHVQTFRLP E+ D+++
+Sbjct  1    MFDTVCTLPLSADLFTQSIHPQEPVVSVGLASGHVQTFRLPLEDGDSED  49
+
+
+
+
+>WD repeat-containing protein jip5 [Rasamsonia emersonii CBS 393.64]
+Sequence ID: XP_013331752.1 Length: 410
+Range 1: 1 to 51
+
+Score:87.4 bits(215), Expect:2e-16, 
+Method:Compositional matrix adjust., 
+Identities:39/51(76%), Positives:45/51(88%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            MFDTVCT PL +DLFSQA+HPKEPIVSVGLSTGHV+TFRLP    ++D+DG
+Sbjct  1    MFDTVCTFPLPSDLFSQAIHPKEPIVSVGLSTGHVKTFRLPFTAVNSDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium paradoxum]
+Sequence ID: XP_057028500.1 Length: 407
+Range 1: 1 to 51
+
+Score:87.0 bits(214), Expect:3e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/51(73%), Positives:47/51(92%), Gaps:0/51(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDNDG  1
+            M DTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLP  E++ D+DG
+Sbjct  1    MLDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPFVEAEDDDDG  51
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium digitatum]
+Sequence ID: XP_014531256.1 Length: 407
+Range 1: 1 to 50
+
+Score:87.0 bits(214), Expect:3e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/50(74%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + + D
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEGEDEED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium odoratum]
+Sequence ID: XP_056994133.1 Length: 409
+Range 1: 1 to 50
+
+Score:87.0 bits(214), Expect:3e-16, 
+Method:Compositional matrix adjust., 
+Identities:35/50(70%), Positives:48/50(96%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP +P+VSVGL++GHVQTFRLP+E++ +++D
+Sbjct  1    MFDTVCTLPLSSDLFTQAIHPDQPVVSVGLASGHVQTFRLPTEDASSEDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus multicolor]
+Sequence ID: XP_073584079.1 Length: 405
+Range 1: 1 to 50
+
+Score:86.7 bits(213), Expect:4e-16, 
+Method:Compositional matrix adjust., 
+Identities:39/50(78%), Positives:47/50(94%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLSADLF+QA+HP EP++SVGLSTGHVQTFRLP+EE + ++D
+Sbjct  1    MFDTVCTLPLSADLFTQAIHPSEPVISVGLSTGHVQTFRLPAEEEEENSD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium subrubescens]
+Sequence ID: XP_057007984.1 Length: 407
+Range 1: 1 to 44
+
+Score:86.7 bits(213), Expect:4e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/44(82%), Positives:43/44(97%), Gaps:0/44(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEE  22
+            MFDTVC+LPLS+DLF+QA+HPKEP+VSVGL+ GHVQTFRLP+EE
+Sbjct  1    MFDTVCSLPLSSDLFTQAIHPKEPVVSVGLAAGHVQTFRLPTEE  44
+
+
+
+
+>protein jip5 [Aspergillus nidulans FGSC A4]
+Sequence ID: XP_662781.1 Length: 410
+Range 1: 1 to 42
+
+Score:86.3 bits(212), Expect:6e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/42(88%), Positives:41/42(97%), Gaps:0/42(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPS  28
+            MFDTVCTLPLSADLF+QA+HP EPI+SVGLSTGHVQTFRLP+
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPSEPIISVGLSTGHVQTFRLPT  42
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium robsamsonii]
+Sequence ID: XP_057088911.1 Length: 406
+Range 1: 1 to 50
+
+Score:85.9 bits(211), Expect:6e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/50(74%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVCTLPLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E + D +
+Sbjct  1    MFDTVCTLPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEVEDDEN  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus stella-maris]
+Sequence ID: XP_073626273.1 Length: 422
+Range 1: 1 to 42
+
+Score:85.9 bits(211), Expect:7e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/42(88%), Positives:41/42(97%), Gaps:0/42(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPS  28
+            MFDTVCTLPLSADLF+QALHP EP++SVGLSTGHVQT+RLPS
+Sbjct  1    MFDTVCTLPLSADLFAQALHPSEPVLSVGLSTGHVQTYRLPS  42
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium diatomitis]
+Sequence ID: XP_056792909.1 Length: 407
+Range 1: 1 to 49
+
+Score:85.9 bits(211), Expect:7e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/49(73%), Positives:45/49(91%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            M DTVC+LPLS+DLFSQA+HP EP+VSVGL++GHVQTFRLP +E D+D+
+Sbjct  1    MLDTVCSLPLSSDLFSQAIHPNEPVVSVGLASGHVQTFRLPHDEIDSDD  49
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium bovifimosum]
+Sequence ID: XP_056520635.1 Length: 405
+Range 1: 1 to 50
+
+Score:85.9 bits(211), Expect:8e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/50(72%), Positives:46/50(92%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            M DTVCTLPLS+D+F+QA+HP+EP+VSVGL++GHVQTFRLPS E++ D D
+Sbjct  1    MLDTVCTLPLSSDVFAQAIHPEEPVVSVGLASGHVQTFRLPSLEAEDDED  50
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus mulundensis]
+Sequence ID: XP_026600869.1 Length: 405
+Range 1: 1 to 42
+
+Score:85.9 bits(211), Expect:9e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/42(86%), Positives:41/42(97%), Gaps:0/42(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPS  28
+            MFDTVCTLPLSADLF+QA+HP EP++SVGLSTGHVQTFRLP+
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPSEPVISVGLSTGHVQTFRLPA  42
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus foveolatus]
+Sequence ID: XP_073596291.1 Length: 410
+Range 1: 1 to 41
+
+Score:85.5 bits(210), Expect:9e-16, 
+Method:Compositional matrix adjust., 
+Identities:37/41(90%), Positives:40/41(97%), Gaps:0/41(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLP  31
+            MFDTVCTLPLSADLF+QA+HP EPI+SVGLSTGHVQTFRLP
+Sbjct  1    MFDTVCTLPLSADLFAQAIHPSEPIISVGLSTGHVQTFRLP  41
+
+
+
+
+>uncharacterized protein TRUGW13939_00655 [Talaromyces rugulosus]
+Sequence ID: XP_035339755.1 Length: 420
+Range 1: 1 to 50
+
+Score:85.5 bits(210), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:37/50(74%), Positives:44/50(88%), Gaps:0/50(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDND  4
+            MFDTVC+ PL ADLF+QA+HP EPIVSVGLS+G VQTFRLPS  +D+D+D
+Sbjct  1    MFDTVCSFPLKADLFTQAIHPNEPIVSVGLSSGDVQTFRLPSNSTDSDDD  50
+
+
+
+
+>WD40 repeat domain-containing protein [Penicillium vulpinum]
+Sequence ID: XP_057108663.1 Length: 406
+Range 1: 1 to 49
+
+Score:85.1 bits(209), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/49(73%), Positives:45/49(91%), Gaps:0/49(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLPSEESDTDN  7
+            MFDTVCT PLS+DLF+QA+HP+EP+VSVGL++GHVQTFRLPS E++ D 
+Sbjct  1    MFDTVCTFPLSSDLFAQAIHPEEPVVSVGLASGHVQTFRLPSLEAEDDE  49
+
+
+
+
+>WD40 repeat domain-containing protein [Aspergillus sydowii CBS 593.65]
+Sequence ID: XP_040700190.1 Length: 416
+Range 1: 1 to 41
+
+Score:84.7 bits(208), Expect:2e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/41(85%), Positives:39/41(95%), Gaps:0/41(0%)
+
+Query  153  MFDTVCTLPLSADLFSQALHPKEPIVSVGLSTGHVQTFRLP  31
+            MFDTVCTLPLS DLF+QA+HP EP++SVGLSTGHVQTFRLP
+Sbjct  1    MFDTVCTLPLSGDLFAQAIHPSEPVISVGLSTGHVQTFRLP  41
+
+
+
+
+
+
+
+		
+
+

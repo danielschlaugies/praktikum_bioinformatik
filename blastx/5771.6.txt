@@ -1,0 +1,2827 @@
+RID: H8DHU91K014	
+Job Title:AFUBlnc_5771.6				
+Program: BLASTX 
+Database: refseq_protein NCBI Protein Reference Sequences
+Query #1: AFUBlnc_5771.6 Query ID: lcl|Query_1824626 Length: 757
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+putative quinol monooxygenase [Aspergillus fumigatus Af293]       Aspergillus ... NA              330879     139    232   44%   3e-51 98.48  107        XP_751099.1      
+putative quinol monooxygenase [Aspergillus fischeri NRRL 181]     Aspergillus ... NA              331117     125    212   53%   5e-45 91.94  126        XP_001258362.1   
+putative quinol monooxygenase [Aspergillus novofumigatus IBT...   Aspergillus ... NA              1392255    119    209   55%   2e-44 87.10  119        XP_024683692.1   
+putative quinol monooxygenase [Aspergillus lentulus]              Aspergillus ... NA              293939     119    202   53%   2e-42 88.71  126        XP_033416161.1   
+putative quinol monooxygenase [Aspergillus udagawae]              Aspergillus ... NA              91492      121    202   54%   4e-42 88.71  115        XP_043145039.1   
+putative quinol monooxygenase [Aspergillus pseudoviridinutans]    Aspergillus ... NA              1517512    124    201   54%   5e-42 91.94  115        XP_043162917.1   
+putative quinol monooxygenase [Aspergillus brunneoviolaceus CB... Aspergillus ... NA              1450534    105    165   46%   4e-31 64.38  115        XP_025447110.1   
+putative quinol monooxygenase [Aspergillus fijiensis CBS 313.89]  Aspergillus ... NA              1448319    104    164   41%   1e-30 72.13  115        XP_040802932.1   
+putative quinol monooxygenase [Aspergillus aculeatus ATCC 16872]  Aspergillus ... NA              690307     103    163   46%   2e-30 63.01  115        XP_020055435.1   
+uncharacterized protein VTN77DRAFT_3723 [Rasamsonia...            Rasamsonia b... NA              89139      92.4   162   53%   4e-30 62.30  119        XP_069278294.1   
+uncharacterized protein T310_0156 [Rasamsonia emersonii CBS...    Rasamsonia e... NA              1408163    91.7   156   52%   2e-28 62.30  119        XP_013332382.1   
+putative quinol monooxygenase [Aspergillus wentii DTO 134E9]      Aspergillus ... NA              1073089    95.1   147   43%   1e-25 61.97  109        XP_040685871.1   
+ABM domain-containing protein [Fusarium keratoplasticum]          Fusarium ker... NA              1328300    99.4   147   44%   1e-25 61.97  111        XP_052916941.1   
+uncharacterized protein BGW36DRAFT_361003 [Talaromyces...         Talaromyces ... NA              1131652    93.2   147   52%   1e-25 67.21  121        XP_046070442.1   
+putative quinol monooxygenase [Aspergillus sclerotioniger CBS...  Aspergillus ... NA              1450535    98.6   146   51%   2e-25 71.93  114        XP_025463831.1   
+uncharacterized protein MRS44_011109 [Fusarium solani]            Fusarium solani NA              169388     97.4   145   44%   4e-25 61.97  109        XP_046135191.1   
+putative quinol monooxygenase [Penicillium cataractarum]          Penicillium ... NA              2100454    96.3   144   44%   7e-25 60.81  110        XP_056550503.1   
+putative quinol monooxygenase [Aspergillus pseudodeflectus]       Aspergillus ... NA              176178     97.1   144   44%   8e-25 60.29  117        XP_070905684.1   
+putative quinol monooxygenase [Aspergillus steynii IBT 23096]     Aspergillus ... NA              1392250    92.4   144   45%   1e-24 60.56  117        XP_024709195.1   
+putative quinol monooxygenase [Aspergillus aculeatinus CBS...     Aspergillus ... NA              1448322    105    164   40%   1e-24 77.59  115        XP_025509266.1   
+ABM domain-containing protein [Fusarium falciforme]               Fusarium fal... NA              195108     94.7   143   44%   2e-24 60.56  111        XP_053010925.1   
+uncharacterized protein NECHADRAFT_82990 [Fusarium vanettenii...  Fusarium van... NA              660122     97.8   142   44%   2e-24 63.38  109        XP_003044481.1   
+putative quinol monooxygenase [Aspergillus japonicus CBS 114.51]  Aspergillus ... NA              1448312    103    163   40%   4e-24 77.59  116        XP_025533219.1   
+uncharacterized protein TSTA_021320 [Talaromyces stipitatus AT... Talaromyces ... NA              441959     88.2   142   44%   4e-24 57.97  116        XP_002484305.1   
+putative quinol monooxygenase [Aspergillus uvarum CBS 121591]     Aspergillus ... NA              1448315    101    160   40%   4e-23 75.86  115        XP_025489201.1   
+putative quinol monooxygenase [Penicillium manginii]              Penicillium ... NA              203109     92.4   137   44%   6e-23 60.56  112        XP_056956045.1   
+putative quinol monooxygenase [Aspergillus homomorphus CBS...     Aspergillus ... NA              1450537    98.2   152   39%   6e-22 75.44  113        XP_025549400.1   
+putative quinol monooxygenase [Penicillium cosmopolitanum]        Penicillium ... NA              1131564    97.8   97.8  25%   9e-22 71.43  112        XP_056482445.1   
+putative quinol monooxygenase [Penicillium daleae]                Penicillium ... NA              63821      97.1   97.1  24%   1e-21 70.49  99         XP_056761238.1   
+putative quinol monooxygenase [Penicillium daleae]                Penicillium ... NA              63821      97.1   150   40%   2e-21 66.67  111        XP_056765836.1   
+putative quinol monooxygenase [Aspergillus stella-maris]          Aspergillus ... NA              1810926    80.9   131   54%   6e-21 59.68  116        XP_073634031.1   
+putative quinol monooxygenase [Penicillium atrosanguineum]        Penicillium ... NA              1132637    79.7   127   42%   7e-20 53.03  111        XP_056746831.1   
+putative quinol monooxygenase [Aspergillus melleus]               Aspergillus ... NA              138277     92.4   148   40%   1e-19 70.69  118        XP_045948288.1   
+putative quinol monooxygenase [Aspergillus bombycis]              Aspergillus ... NA              109264     91.7   91.7  24%   2e-19 65.57  104        XP_022393181.1   
+putative quinol monooxygenase [Penicillium riverlandense]         Penicillium ... NA              1903569    90.1   90.1  27%   3e-19 59.70  75         XP_057053560.1   
+uncharacterized protein F4807DRAFT_192653 [Annulohypoxylon...     Annulohypoxy... NA              327061     76.6   124   42%   5e-19 55.00  195        XP_047851774.1   
+putative quinol monooxygenase [Aspergillus sydowii CBS 593.65]    Aspergillus ... NA              1036612    83.2   124   42%   5e-19 58.33  119        XP_040698748.1   
+putative quinol monooxygenase [Penicillium odoratum]              Penicillium ... NA              1167516    90.1   135   40%   6e-19 66.67  109        XP_056996617.1   
+putative quinol monooxygenase [Penicillium pulvis]                Penicillium ... NA              1562058    87.4   124   43%   8e-19 56.52  127        XP_056918122.1   
+uncharacterized protein BGW36DRAFT_296760 [Talaromyces...         Talaromyces ... NA              1131652    89.7   147   42%   1e-18 63.33  116        XP_046071428.1   
+putative quinol monooxygenase [Penicillium lagena]                Penicillium ... NA              94218      89.4   89.4  25%   1e-18 61.90  111        XP_056838471.1   
+putative quinol monooxygenase [Penicillium macrosclerotiorum]     Penicillium ... NA              303699     89.4   89.4  22%   1e-18 69.64  114        XP_056933309.1   
+uncharacterized protein PG998_012341 [Apiospora kogelbergensis]   Apiospora ko... NA              1337665    90.1   90.1  24%   2e-18 65.57  133        XP_066725541.1   
+uncharacterized protein CKM354_001073900 [Cercospora kikuchii]    Cercospora k... NA              84275      80.9   122   44%   2e-18 52.17  119        XP_044662141.1   
+putative quinol monooxygenase [Aspergillus saccharolyticus JOP... Aspergillus ... NA              1450539    89.4   149   41%   2e-18 62.07  118        XP_025429893.1   
+putative quinol monooxygenase [Penicillium hispanicum]            Penicillium ... NA              1080232    87.8   87.8  34%   2e-18 48.28  81         XP_056798779.1   
+putative quinol monooxygenase [Aspergillus brasiliensis CBS...    Aspergillus ... NA              767769     89.0   147   42%   2e-18 62.50  118        XP_067483010.1   
+uncharacterized protein BGZ61DRAFT_533762 [Ilyonectria robusta]   Ilyonectria ... NA              1079257    88.6   88.6  25%   3e-18 61.90  108        XP_046102587.1   
+putative quinol monooxygenase [Cercospora beticola]               Cercospora b... NA              122368     80.5   122   44%   3e-18 50.72  119        XP_023451063.1   
+putative quinol monooxygenase [Aspergillus karnatakaensis]        Aspergillus ... NA              1810916    81.3   122   50%   3e-18 55.00  109        XP_073564305.1   
+putative quinol monooxygenase [Aspergillus welwitschiae]          Aspergillus ... NA              1341132    88.6   152   42%   4e-18 62.30  118        XP_026624026.1   
+putative quinol monooxygenase [Aspergillus undulatus]             Aspergillus ... NA              1810928    87.0   87.0  24%   4e-18 65.57  74         XP_073615801.1   
+putative quinol monooxygenase [Penicillium angulare]              Penicillium ... NA              116970     88.2   88.2  24%   5e-18 62.30  111        XP_056773118.1   
+putative quinol monooxygenase [Penicillium psychrofluorescens]    Penicillium ... NA              3158075    87.8   135   41%   6e-18 60.32  111        XP_073635244.1   
+putative quinol monooxygenase [Aspergillus niger CBS 101883]      Aspergillus ... NA              1450533    87.8   152   41%   8e-18 63.79  118        XP_025460554.1   
+uncharacterized protein TSTA_000770 [Talaromyces stipitatus AT... Talaromyces ... NA              441959     87.8   146   41%   8e-18 65.00  116        XP_002487659.1   
+putative quinol monooxygenase [Aspergillus pseudotamarii]         Aspergillus ... NA              132259     87.4   149   41%   1e-17 61.02  118        XP_031917932.1   
+putative quinol monooxygenase [Penicillium longicatenatum]        Penicillium ... NA              1561947    85.5   85.5  25%   1e-17 62.50  65         XP_056973289.1   
+putative quinol monooxygenase [Penicillium citrinum]              Penicillium ... NA              5077       86.7   86.7  23%   2e-17 65.52  112        XP_056504449.1   
+uncharacterized protein JN550_003004 [Neoarthrinium moseri]       Neoarthriniu... NA              1658444    86.7   86.7  24%   2e-17 59.02  110        XP_049174839.1   
+putative quinol monooxygenase [Penicillium alfredii]              Penicillium ... NA              1506179    78.2   118   41%   4e-17 53.03  110        XP_056509407.1   
+hypothetical protein An07g01450 [Aspergillus niger]               Aspergillus ... NA              5061       89.7   155   42%   6e-17 62.30  299        XP_001391232.3   
+putative quinol monooxygenase [Aspergillus luchuensis]            Aspergillus ... NA              1069201    84.0   147   42%   2e-16 59.02  118        XP_041538718.1   
+putative quinol monooxygenase [Aspergillus karnatakaensis]        Aspergillus ... NA              1810916    73.9   115   50%   2e-16 50.00  110        XP_073576651.1   
+putative quinol monooxygenase [Aspergillus neoniger CBS 115656]   Aspergillus ... NA              1448310    82.4   145   42%   7e-16 57.38  118        XP_025476430.1   
+putative quinol monooxygenase [Aspergillus karnatakaensis]        Aspergillus ... NA              1810916    82.8   138   41%   7e-16 56.90  122        XP_073566350.1   
+putative quinol monooxygenase [Aspergillus costaricaensis CBS...  Aspergillus ... NA              1448317    82.0   144   42%   1e-15 57.38  118        XP_025540647.1   
+putative quinol monooxygenase [Aspergillus piperis CBS 112811]    Aspergillus ... NA              1448313    82.0   145   42%   1e-15 57.38  120        XP_025521055.1   
+putative quinol monooxygenase [Aspergillus vadensis CBS 113365]   Aspergillus ... NA              1448311    82.0   146   42%   1e-15 57.38  118        XP_025561178.1   
+putative quinol monooxygenase [Aspergillus eucalypticola CBS...   Aspergillus ... NA              1448314    82.0   145   42%   1e-15 57.38  118        XP_025382242.1   
+uncharacterized protein F5B22DRAFT_660329 [Xylaria bambusicola]   Xylaria bamb... NA              326684     82.0   82.0  25%   1e-15 59.68  113        XP_047826648.1   
+uncharacterized protein PG985_010916 [Apiospora marii]            Apiospora marii NA              335849     82.4   82.4  23%   1e-15 62.71  136        XP_066681365.1   
+putative quinol monooxygenase [Aspergillus tubingensis]           Aspergillus ... NA              5068       82.0   145   42%   1e-15 57.38  118        XP_035358985.1   
+putative quinol monooxygenase [Aspergillus pseudodeflectus]       Aspergillus ... NA              176178     81.6   135   40%   1e-15 63.16  120        XP_070897510.1   
+uncharacterized protein TRUGW13939_08912 [Talaromyces rugulosus]  Talaromyces ... NA              121627     87.4   87.4  26%   2e-15 60.00  507        XP_035347930.1   
+putative quinol monooxygenase [Aspergillus karnatakaensis]        Aspergillus ... NA              1810916    59.7   109   51%   2e-14 43.86  158        XP_073574768.1   
+uncharacterized protein B0H65DRAFT_525811 [Neurospora tetraspora] Neurospora t... NA              94610      79.0   79.0  24%   2e-14 52.46  121        XP_062682316.1   
+putative quinol monooxygenase [Aspergillus versicolor CBS 583.65] Aspergillus ... NA              1036611    79.0   131   41%   2e-14 58.62  119        XP_040673015.1   
+putative quinol monooxygenase [Aspergillus lucknowensis]          Aspergillus ... NA              176173     78.6   127   40%   2e-14 57.89  118        XP_070881522.1   
+uncharacterized protein F5B22DRAFT_230195 [Xylaria bambusicola]   Xylaria bamb... NA              326684     79.3   79.3  28%   3e-14 52.86  150        XP_047829801.1   
+putative quinol monooxygenase [Aspergillus stella-maris]          Aspergillus ... NA              1810926    57.8   106   50%   2e-13 44.64  143        XP_073629265.1   
+uncharacterized protein BDR25DRAFT_303506 [Lindgomyces...         Lindgomyces ... NA              673940     73.2   106   43%   2e-13 53.85  118        XP_033547749.1   
+putative quinol monooxygenase [Aspergillus mulundensis]           Aspergillus ... NA              1810919    60.5   105   51%   2e-13 43.86  131        XP_026602967.1   
+putative quinol monooxygenase [Aspergillus multicolor]            Aspergillus ... NA              41759      76.3   76.3  26%   2e-13 45.45  130        XP_073578193.1   
+Dimeric alpha+beta barrel [Glarea lozoyensis ATCC 20868]          Glarea lozoy... NA              1116229    75.5   75.5  22%   3e-13 60.71  120        XP_008078675.1   
+putative quinol monooxygenase [Aspergillus mulundensis]           Aspergillus ... NA              1810919    75.5   75.5  23%   4e-13 51.72  119        XP_026604877.1   
+uncharacterized protein N0V89_002820 [Didymosphaeria variabile]   Didymosphaer... NA              1932322    73.9   104   38%   5e-13 50.77  120        XP_056075099.1   
+uncharacterized protein ALTATR162_LOCUS7272 [Alternaria atra]     Alternaria atra NA              119953     68.9   104   45%   5e-13 41.67  121        XP_043170835.1   
+uncharacterized protein JDV02_006580 [Purpureocillium...          Purpureocill... NA              2060973    74.7   74.7  26%   6e-13 47.69  110        XP_047843981.1   
+putative quinol monooxygenase [Aspergillus caelatus]              Aspergillus ... NA              61420      74.7   134   38%   7e-13 57.69  127        XP_031932132.1   
+uncharacterized protein F4812DRAFT_459144 [Daldinia caldariorum]  Daldinia cal... NA              326644     76.6   76.6  24%   1e-12 55.00  204        XP_047790175.1   
+uncharacterized protein LTR77_000477 [Saxophila tyrrhenica]       Saxophila ty... NA              1690608    73.9   73.9  24%   1e-12 45.90  121        XP_064663977.1   
+antibiotic biosynthesis monooxygenase domain-containing protei... Pochonia chl... NA              1380566    73.6   73.6  28%   2e-12 47.89  117        XP_018137254.1   
+uncharacterized protein GL218_05834 [Daldinia childiae]           Daldinia chi... NA              326645     73.9   73.9  29%   2e-12 47.95  135        XP_033434901.1   
+uncharacterized protein F5Y00DRAFT_219801 [Daldinia vernicosa]    Daldinia ver... NA              114800     75.1   75.1  23%   3e-12 53.45  190        XP_047859886.1   
+putative quinol monooxygenase [Aspergillus terreus NIH2624]       Aspergillus ... NA              341663     72.8   128   40%   3e-12 58.93  111        XP_001217617.1   
+uncharacterized protein BU26DRAFT_521331 [Trematosphaeria...      Trematosphae... NA              390896     72.4   72.4  28%   4e-12 49.32  117        XP_033681955.1   
+uncharacterized protein F4813DRAFT_394897 [Daldinia decipiens]    Daldinia dec... NA              326647     73.6   73.6  23%   5e-12 53.45  158        XP_049104720.1   
+uncharacterized protein TRIVIDRAFT_52840 [Trichoderma virens...   Trichoderma ... NA              413071     72.4   72.4  23%   5e-12 54.39  117        XP_013955831.1   
+uncharacterized protein GGS22DRAFT_171867 [Annulohypoxylon...     Annulohypoxy... NA              1927788    74.3   74.3  24%   5e-12 53.33  197        XP_047815617.1   
+
+
+Alignments:
+
+>putative quinol monooxygenase [Aspergillus fumigatus Af293]
+Sequence ID: XP_751099.1 Length: 107
+Range 1: 1 to 66
+
+Score:139 bits(351), Expect:3e-51, 
+Method:Compositional matrix adjust., 
+Identities:65/66(98%), Positives:65/66(98%), Gaps:0/66(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN
+Sbjct  1    MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  60
+
+Query  363  WCVVAN  346
+            WCV AN
+Sbjct  61   WCVQAN  66
+
+
+
+
+Range 2: 63 to 107
+
+Score:92.8 bits(229), Expect:3e-51, 
+Method:Compositional matrix adjust., 
+Identities:45/45(100%), Positives:45/45(100%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI
+Sbjct  63   VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  107
+
+
+
+
+>putative quinol monooxygenase [Aspergillus fischeri NRRL 181]
+Sequence ID: XP_001258362.1 Length: 126
+Range 1: 1 to 62
+
+Score:125 bits(313), Expect:5e-45, 
+Method:Compositional matrix adjust., 
+Identities:57/62(92%), Positives:58/62(93%), Gaps:0/62(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M  F+GISLHMTVYIDPA LPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN
+Sbjct  1    MTLFQGISLHMTVYIDPANLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  60
+
+Query  363  WC  358
+            W 
+Sbjct  61   WS  62
+
+
+
+
+Range 2: 60 to 114
+
+Score:87.0 bits(214), Expect:5e-45, 
+Method:Compositional matrix adjust., 
+Identities:47/72(65%), Positives:51/72(70%), Gaps:17/72(23%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKPK+WLVEV                 QANKPYY+EYFA TVPLYLKPRE KVL+RVG
+Sbjct  60   NWSKPKEWLVEV-----------------QANKPYYKEYFATTVPLYLKPREVKVLNRVG  102
+
+Query  133  APYVAVKPENGG  98
+            APYVAVK ENGG
+Sbjct  103  APYVAVKMENGG  114
+
+
+
+
+>putative quinol monooxygenase [Aspergillus novofumigatus IBT 16806]
+Sequence ID: XP_024683692.1 Length: 119
+Range 1: 1 to 62
+
+Score:119 bits(299), Expect:2e-44, 
+Method:Compositional matrix adjust., 
+Identities:54/62(87%), Positives:56/62(90%), Gaps:0/62(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M +F GISLHMTVYIDP  LP FW+AFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN
+Sbjct  1    MTNFHGISLHMTVYIDPTNLPAFWKAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  60
+
+Query  363  WC  358
+            W 
+Sbjct  61   WS  62
+
+
+
+
+Range 2: 60 to 119
+
+Score:89.7 bits(221), Expect:2e-44, 
+Method:Compositional matrix adjust., 
+Identities:49/77(64%), Positives:52/77(67%), Gaps:17/77(22%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKPK+WLVEV                 QANKPYY+EYFA TVPLYLKPRE KVLDRVG
+Sbjct  60   NWSKPKEWLVEV-----------------QANKPYYKEYFAATVPLYLKPREVKVLDRVG  102
+
+Query  133  APYVAVKPENGGI*QCT  83
+            APY AVK ENGG   CT
+Sbjct  103  APYAAVKMENGGYNVCT  119
+
+
+
+
+>putative quinol monooxygenase [Aspergillus lentulus]
+Sequence ID: XP_033416161.1 Length: 126
+Range 1: 1 to 62
+
+Score:119 bits(299), Expect:2e-42, 
+Method:Compositional matrix adjust., 
+Identities:55/62(89%), Positives:57/62(91%), Gaps:0/62(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MA F+GISLHMTVYIDPA LPTFW+AFKPVYE VIAEPECTFFEVYQDPENPG ITWVEN
+Sbjct  1    MALFQGISLHMTVYIDPANLPTFWKAFKPVYEAVIAEPECTFFEVYQDPENPGAITWVEN  60
+
+Query  363  WC  358
+            W 
+Sbjct  61   WS  62
+
+
+
+
+Range 2: 60 to 114
+
+Score:83.2 bits(204), Expect:2e-42, 
+Method:Compositional matrix adjust., 
+Identities:45/72(63%), Positives:49/72(68%), Gaps:17/72(23%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKP +WLVEV                 QANKPYY+EYFA T+PLYLKPRE KVLDRVG
+Sbjct  60   NWSKPMEWLVEV-----------------QANKPYYKEYFAATMPLYLKPREVKVLDRVG  102
+
+Query  133  APYVAVKPENGG  98
+             PYVAVK ENGG
+Sbjct  103  PPYVAVKMENGG  114
+
+
+
+
+>putative quinol monooxygenase [Aspergillus udagawae]
+Sequence ID: XP_043145039.1 Length: 115
+Range 1: 1 to 62
+
+Score:121 bits(303), Expect:4e-42, 
+Method:Compositional matrix adjust., 
+Identities:55/62(89%), Positives:57/62(91%), Gaps:0/62(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M  F+GISLHMTVYIDPA LP FW+AFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN
+Sbjct  1    MTIFQGISLHMTVYIDPANLPIFWKAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  60
+
+Query  363  WC  358
+            W 
+Sbjct  61   WS  62
+
+
+
+
+Range 2: 60 to 115
+
+Score:80.9 bits(198), Expect:4e-42, 
+Method:Compositional matrix adjust., 
+Identities:42/73(58%), Positives:50/73(68%), Gaps:17/73(23%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKPK+W++EV                 QANK YY++YFA T PLYLKPRE KVL+RVG
+Sbjct  60   NWSKPKEWIIEV-----------------QANKAYYKDYFAATAPLYLKPREVKVLNRVG  102
+
+Query  133  APYVAVKPENGGI  95
+            APYVAVK ENGG+
+Sbjct  103  APYVAVKTENGGL  115
+
+
+
+
+>putative quinol monooxygenase [Aspergillus pseudoviridinutans]
+Sequence ID: XP_043162917.1 Length: 115
+Range 1: 1 to 62
+
+Score:124 bits(311), Expect:5e-42, 
+Method:Compositional matrix adjust., 
+Identities:57/62(92%), Positives:59/62(95%), Gaps:0/62(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MA F+GISLHMTVYIDPA LPTFW+AFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN
+Sbjct  1    MAIFQGISLHMTVYIDPANLPTFWKAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  60
+
+Query  363  WC  358
+            W 
+Sbjct  61   WS  62
+
+
+
+
+Range 2: 60 to 115
+
+Score:77.4 bits(189), Expect:5e-42, 
+Method:Compositional matrix adjust., 
+Identities:41/73(56%), Positives:48/73(65%), Gaps:17/73(23%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKP +W+ EV                 QA KPYY++YFA T PLYLKPRE KVL+RVG
+Sbjct  60   NWSKPMEWIFEV-----------------QAKKPYYKDYFATTEPLYLKPREVKVLNRVG  102
+
+Query  133  APYVAVKPENGGI  95
+            APYVAVK ENGG+
+Sbjct  103  APYVAVKTENGGL  115
+
+
+
+
+>putative quinol monooxygenase [Aspergillus brunneoviolaceus CBS 621.78]
+Sequence ID: XP_025447110.1 Length: 115
+Range 1: 6 to 78
+
+Score:105 bits(263), Expect:4e-31, 
+Method:Compositional matrix adjust., 
+Identities:47/73(64%), Positives:57/73(78%), Gaps:0/73(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVV  352
+            RGISLH+T++IDPA LP FWEAF+PVYE+VI EPECTFFEVYQ PE PGT++WVENW   
+Sbjct  6    RGISLHITIHIDPANLPKFWEAFQPVYENVIGEPECTFFEVYQSPEEPGTVSWVENWSQT  65
+
+Query  351  ANMMKNLTDWSPW  313
+            A  +  +    P+
+Sbjct  66   AEWLFKVQIQKPY  78
+
+
+
+
+Range 2: 72 to 113
+
+Score:59.3 bits(142), Expect:4e-31, 
+Method:Compositional matrix adjust., 
+Identities:26/42(62%), Positives:34/42(80%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY++Y A T P+++KPREAK+L+RVGAPY+ VK  N
+Sbjct  72   VQIQKPYYKDYLAITEPMFIKPREAKILNRVGAPYLMVKSTN  113
+
+
+
+
+>putative quinol monooxygenase [Aspergillus fijiensis CBS 313.89]
+Sequence ID: XP_040802932.1 Length: 115
+Range 1: 6 to 66
+
+Score:104 bits(260), Expect:1e-30, 
+Method:Compositional matrix adjust., 
+Identities:44/61(72%), Positives:54/61(88%), Gaps:0/61(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVV  352
+            RG+SLH+T+++DPA LP FWEAF+PVY++VIAEPECTFFEVYQ PE PGT++WVENW   
+Sbjct  6    RGVSLHITIHLDPANLPKFWEAFQPVYDNVIAEPECTFFEVYQSPEEPGTVSWVENWSQT  65
+
+Query  351  A  349
+            A
+Sbjct  66   A  66
+
+
+
+
+Range 2: 72 to 113
+
+Score:59.3 bits(142), Expect:1e-30, 
+Method:Compositional matrix adjust., 
+Identities:26/42(62%), Positives:34/42(80%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY++Y A T P+++KPREAK+L+RVGAPY+ VK  N
+Sbjct  72   VQIQKPYYKDYLAITEPMFIKPREAKILNRVGAPYLMVKSTN  113
+
+
+
+
+>putative quinol monooxygenase [Aspergillus aculeatus ATCC 16872]
+Sequence ID: XP_020055435.1 Length: 115
+Range 1: 6 to 78
+
+Score:103 bits(257), Expect:2e-30, 
+Method:Compositional matrix adjust., 
+Identities:46/73(63%), Positives:56/73(76%), Gaps:0/73(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVV  352
+            RGISLH+T++IDP  LP FWEAF+PVY+ VIAEPECTFFEVYQ PE PGT++WVENW   
+Sbjct  6    RGISLHITIHIDPENLPKFWEAFQPVYDSVIAEPECTFFEVYQSPEEPGTLSWVENWSQT  65
+
+Query  351  ANMMKNLTDWSPW  313
+            A  +  +    P+
+Sbjct  66   AEWLFGVQIQKPY  78
+
+
+
+
+Range 2: 72 to 113
+
+Score:59.7 bits(143), Expect:2e-30, 
+Method:Compositional matrix adjust., 
+Identities:26/42(62%), Positives:34/42(80%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY++Y A T P+++KPREAK+L+RVGAPY+ VK  N
+Sbjct  72   VQIQKPYYKDYLAITEPMFIKPREAKILNRVGAPYLMVKSTN  113
+
+
+
+
+>uncharacterized protein VTN77DRAFT_3723 [Rasamsonia byssochlamydoides]
+Sequence ID: XP_069278294.1 Length: 119
+Range 1: 3 to 63
+
+Score:92.4 bits(228), Expect:4e-30, 
+Method:Compositional matrix adjust., 
+Identities:38/61(62%), Positives:49/61(80%), Gaps:0/61(0%)
+
+Query  540  ASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            +SF+G+SLH+T+ I P  +P F+EAFKP+Y  V AEPECTFFEVYQ P+ PG ++WVENW
+Sbjct  3    SSFKGVSLHVTITIAPENVPKFFEAFKPIYTKVTAEPECTFFEVYQSPDEPGVLSWVENW  62
+
+Query  360  C  358
+             
+Sbjct  63   S  63
+
+
+
+
+Range 2: 61 to 116
+
+Score:70.1 bits(170), Expect:4e-30, 
+Method:Compositional matrix adjust., 
+Identities:34/73(47%), Positives:45/73(61%), Gaps:17/73(23%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKPK+WL++                  Q  K YY+EYFA T P++LKPRE K+LDR+G
+Sbjct  61   NWSKPKEWLIQT-----------------QLTKEYYKEYFAITEPMFLKPREVKILDRLG  103
+
+Query  133  APYVAVKPENGGI  95
+            +PY  VK ENGG+
+Sbjct  104  SPYAVVKEENGGL  116
+
+
+
+
+>uncharacterized protein T310_0156 [Rasamsonia emersonii CBS 393.64]
+Sequence ID: XP_013332382.1 Length: 119
+Range 1: 3 to 63
+
+Score:91.7 bits(226), Expect:2e-28, 
+Method:Compositional matrix adjust., 
+Identities:38/61(62%), Positives:50/61(81%), Gaps:0/61(0%)
+
+Query  540  ASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            +SF G+SLH+++ I P  +P F+EAFKPVY+ VIAEPECTFFEV+Q P+ PG ++WVENW
+Sbjct  3    SSFNGVSLHVSITIAPENVPKFFEAFKPVYDKVIAEPECTFFEVHQSPDEPGVLSWVENW  62
+
+Query  360  C  358
+             
+Sbjct  63   S  63
+
+
+
+
+Range 2: 63 to 116
+
+Score:65.1 bits(157), Expect:2e-28, 
+Method:Compositional matrix adjust., 
+Identities:35/71(49%), Positives:45/71(63%), Gaps:17/71(23%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            SKPK+WL++        H         Q  K YY+EY A T P++LKPRE KVL+R+G+P
+Sbjct  63   SKPKEWLIQ--------H---------QLTKEYYKEYIAITEPMFLKPREIKVLNRLGSP  105
+
+Query  127  YVAVKPENGGI  95
+            YV VK +NGGI
+Sbjct  106  YVLVKEDNGGI  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus wentii DTO 134E9]
+Sequence ID: XP_040685871.1 Length: 109
+Range 1: 1 to 71
+
+Score:95.1 bits(235), Expect:1e-25, 
+Method:Compositional matrix adjust., 
+Identities:44/71(62%), Positives:52/71(73%), Gaps:1/71(1%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M S  GISL +T++I P  LP FWE+F PVY  VIAEPECTFFEVYQ PE PGT++WVEN
+Sbjct  1    MDSSHGISLQVTIFIKPEDLPKFWESFMPVYNKVIAEPECTFFEVYQSPEEPGTLSWVEN  60
+
+Query  363  WCVVAN-MMKN  334
+            W      ++KN
+Sbjct  61   WTESTEWLLKN  71
+
+
+
+
+Range 2: 72 to 109
+
+Score:52.0 bits(123), Expect:1e-25, 
+Method:Compositional matrix adjust., 
+Identities:22/38(58%), Positives:28/38(73%), Gaps:0/38(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            Q  KPYY++YFA T P+++KPRE KVL+RVG  Y   K
+Sbjct  72   QLTKPYYEDYFATTTPMFIKPREVKVLNRVGLQYTMGK  109
+
+
+
+
+>ABM domain-containing protein [Fusarium keratoplasticum]
+Sequence ID: XP_052916941.1 Length: 111
+Range 1: 1 to 71
+
+Score:99.4 bits(246), Expect:1e-25, 
+Method:Compositional matrix adjust., 
+Identities:44/71(62%), Positives:54/71(76%), Gaps:0/71(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M S RGISLH+TVY+DP  +  F E FKPVY+ V+AEPECTFFEVYQ PE+PGT+ WVEN
+Sbjct  1    MTSNRGISLHVTVYVDPENVSKFLEHFKPVYDKVVAEPECTFFEVYQSPEDPGTLHWVEN  60
+
+Query  363  WCVVANMMKNL  331
+            W    + + N+
+Sbjct  61   WSQTTDWLLNV  71
+
+
+
+
+Range 2: 71 to 109
+
+Score:48.1 bits(113), Expect:1e-25, 
+Method:Compositional matrix adjust., 
+Identities:22/39(56%), Positives:29/39(74%), Gaps:0/39(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            VQ  K YY+EYFA T P+++KPRE KV +R+G+PY   K
+Sbjct  71   VQIPKDYYKEYFAATEPMFVKPREFKVYNRLGSPYYTAK  109
+
+
+
+
+>uncharacterized protein BGW36DRAFT_361003 [Talaromyces proteolyticus]
+Sequence ID: XP_046070442.1 Length: 121
+Range 1: 5 to 65
+
+Score:93.2 bits(230), Expect:1e-25, 
+Method:Compositional matrix adjust., 
+Identities:41/61(67%), Positives:47/61(77%), Gaps:0/61(0%)
+
+Query  540  ASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            + F GISLH+TV I P  +P F EAFKP YE VIAEPECTFFEVYQ P+ PG ++WVENW
+Sbjct  5    SDFHGISLHVTVTIAPENVPKFLEAFKPAYESVIAEPECTFFEVYQSPDQPGVLSWVENW  64
+
+Query  360  C  358
+             
+Sbjct  65   S  65
+
+
+
+
+Range 2: 65 to 118
+
+Score:54.3 bits(129), Expect:1e-25, 
+Method:Compositional matrix adjust., 
+Identities:28/71(39%), Positives:38/71(53%), Gaps:17/71(23%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            SKP +WLV+                  Q  K YY++Y + T P++LKPRE KV+ R+G P
+Sbjct  65   SKPVEWLVQN-----------------QLTKDYYKDYLSTTEPMFLKPREFKVVKRLGVP  107
+
+Query  127  YVAVKPENGGI  95
+            +   K  NGGI
+Sbjct  108  FTMTKKNNGGI  118
+
+
+
+
+>putative quinol monooxygenase [Aspergillus sclerotioniger CBS 115572]
+Sequence ID: XP_025463831.1 Length: 114
+Range 1: 4 to 60
+
+Score:98.6 bits(244), Expect:2e-25, 
+Method:Compositional matrix adjust., 
+Identities:41/57(72%), Positives:49/57(85%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            G SLH+T++I+P+ LP FWEAF+PVYE VI EPECTFFEVYQ PE PGT++WVENW 
+Sbjct  4    GFSLHITIHINPSDLPKFWEAFRPVYEKVIGEPECTFFEVYQSPEEPGTLSWVENWS  60
+
+
+
+
+Range 2: 60 to 112
+
+Score:47.8 bits(112), Expect:2e-25, 
+Method:Compositional matrix adjust., 
+Identities:29/71(41%), Positives:37/71(52%), Gaps:18/71(25%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            SK K+WL+E                  Q  K YY++Y A T P+++KPRE K+L RV A 
+Sbjct  60   SKSKEWLLEN-----------------QITKDYYRDYLAVTTPMFVKPREVKLLSRV-AS  101
+
+Query  127  YVAVKPENGGI  95
+            Y  VK  NGG 
+Sbjct  102  YNMVKRSNGGF  112
+
+
+
+
+>uncharacterized protein MRS44_011109 [Fusarium solani]
+Sequence ID: XP_046135191.1 Length: 109
+Range 1: 1 to 71
+
+Score:97.4 bits(241), Expect:4e-25, 
+Method:Compositional matrix adjust., 
+Identities:44/71(62%), Positives:55/71(77%), Gaps:0/71(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS +GISLH+TVY+DP  +  F E FKPVY+ V+AEPECTFFEVYQ PE+PGT+ WVEN
+Sbjct  1    MASNQGISLHVTVYVDPENVSKFLEHFKPVYDKVVAEPECTFFEVYQSPEDPGTLHWVEN  60
+
+Query  363  WCVVANMMKNL  331
+            W    + + N+
+Sbjct  61   WNQTTDWLLNV  71
+
+
+
+
+Range 2: 71 to 109
+
+Score:47.8 bits(112), Expect:4e-25, 
+Method:Compositional matrix adjust., 
+Identities:21/39(54%), Positives:29/39(74%), Gaps:0/39(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            VQ  K YY+EYFA T P+++KPRE K+ +R+G+PY   K
+Sbjct  71   VQIPKEYYKEYFAATEPMFVKPREFKIYNRLGSPYYTAK  109
+
+
+
+
+>putative quinol monooxygenase [Penicillium cataractarum]
+Sequence ID: XP_056550503.1 Length: 110
+Range 1: 1 to 74
+
+Score:96.3 bits(238), Expect:7e-25, 
+Method:Compositional matrix adjust., 
+Identities:45/74(61%), Positives:56/74(75%), Gaps:2/74(2%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  G SLH+TVYIDPA +P F+E  KPVY+ VIAEPEC FFE+YQ PE+PGT++WVE+
+Sbjct  1    MASESGFSLHVTVYIDPANVPKFFEYLKPVYDAVIAEPECRFFELYQSPEDPGTLSWVED  60
+
+Query  363  WCVVAN--MMKNLT  328
+            W +     M K +T
+Sbjct  61   WTMSTQDFMEKQVT  74
+
+
+
+
+Range 2: 72 to 109
+
+Score:48.1 bits(113), Expect:7e-25, 
+Method:Compositional matrix adjust., 
+Identities:21/38(55%), Positives:27/38(71%), Gaps:0/38(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            Q  K YY+EYFA T P++LKPRE K+ +R+G PY   K
+Sbjct  72   QVTKEYYKEYFAATEPMFLKPREFKIYNRMGPPYFMAK  109
+
+
+
+
+>putative quinol monooxygenase [Aspergillus pseudodeflectus]
+Sequence ID: XP_070905684.1 Length: 117
+Range 1: 1 to 68
+
+Score:97.1 bits(240), Expect:8e-25, 
+Method:Compositional matrix adjust., 
+Identities:41/68(60%), Positives:50/68(73%), Gaps:0/68(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M  F GIS+ MT Y+DP  LP FWE F PV++ VIAEP CTFFEVYQ PE+PGTI+W+EN
+Sbjct  1    MPPFNGISVQMTAYMDPKDLPQFWELFGPVFDKVIAEPHCTFFEVYQSPEDPGTISWIEN  60
+
+Query  363  WCVVANMM  340
+            W     ++
+Sbjct  61   WSESKELL  68
+
+
+
+
+Range 2: 72 to 115
+
+Score:47.0 bits(110), Expect:8e-25, 
+Method:Compositional matrix adjust., 
+Identities:23/44(52%), Positives:28/44(63%), Gaps:0/44(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            Q NKPYY EY     P +LKP E KVL++VG  +   K ENGG+
+Sbjct  72   QINKPYYAEYREIMTPRFLKPLEIKVLEKVGPQFTYFKRENGGL  115
+
+
+
+
+>putative quinol monooxygenase [Aspergillus steynii IBT 23096]
+Sequence ID: XP_024709195.1 Length: 117
+Range 1: 1 to 71
+
+Score:92.4 bits(228), Expect:1e-24, 
+Method:Compositional matrix adjust., 
+Identities:43/71(61%), Positives:54/71(76%), Gaps:1/71(1%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS   ISL +TV+IDP+ +  F EAFKPVYE  IAEPECTFFE+YQDP++ GT++WVEN
+Sbjct  1    MASPNSISLQVTVHIDPSNVDRFLEAFKPVYEKTIAEPECTFFELYQDPQSLGTLSWVEN  60
+
+Query  363  WCVVAN-MMKN  334
+            W      ++KN
+Sbjct  61   WSETKEWLLKN  71
+
+
+
+
+Range 2: 72 to 115
+
+Score:51.6 bits(122), Expect:1e-24, 
+Method:Compositional matrix adjust., 
+Identities:23/44(52%), Positives:30/44(68%), Gaps:0/44(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            Q  K YY+EYFA T P+++KPRE K+L R+G P   VK  NG +
+Sbjct  72   QVTKEYYREYFAITEPMFVKPREIKLLHRLGEPLTMVKRANGRL  115
+
+
+
+
+>putative quinol monooxygenase [Aspergillus aculeatinus CBS 121060]
+Sequence ID: XP_025509266.1 Length: 115
+Range 1: 6 to 63
+
+Score:105 bits(262), Expect:1e-24, 
+Method:Compositional matrix adjust., 
+Identities:45/58(78%), Positives:53/58(91%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            RGISLH+T++IDPA LP FWEAF+PVY++VIAEPECTFFEVYQ PE PGT++WVENW 
+Sbjct  6    RGISLHITIHIDPANLPKFWEAFQPVYDNVIAEPECTFFEVYQSPEEPGTVSWVENWS  63
+
+
+
+
+Range 2: 72 to 113
+
+Score:59.3 bits(142), Expect:3e-07, 
+Method:Compositional matrix adjust., 
+Identities:26/42(62%), Positives:34/42(80%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY++Y A T P+++KPREAK+L+RVGAPY+ VK  N
+Sbjct  72   VQIQKPYYKDYLAITEPMFIKPREAKILNRVGAPYLMVKSTN  113
+
+
+
+
+>ABM domain-containing protein [Fusarium falciforme]
+Sequence ID: XP_053010925.1 Length: 111
+Range 1: 1 to 71
+
+Score:94.7 bits(234), Expect:2e-24, 
+Method:Compositional matrix adjust., 
+Identities:43/71(61%), Positives:53/71(74%), Gaps:0/71(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  GISLH+TVY+DP  +  F E FKPVY+ V+AEPECTFFEVYQ  E+PGT+ WVEN
+Sbjct  1    MASNHGISLHVTVYVDPENVSKFLEHFKPVYDKVVAEPECTFFEVYQSSEDPGTLHWVEN  60
+
+Query  363  WCVVANMMKNL  331
+            W    + + N+
+Sbjct  61   WNQTTDWLLNV  71
+
+
+
+
+Range 2: 71 to 109
+
+Score:48.5 bits(114), Expect:2e-24, 
+Method:Compositional matrix adjust., 
+Identities:22/39(56%), Positives:29/39(74%), Gaps:0/39(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            VQ  K YY+EYFA T P+++KPRE KV +R+G+PY   K
+Sbjct  71   VQILKDYYKEYFAATEPMFVKPREFKVYNRLGSPYYTAK  109
+
+
+
+
+>uncharacterized protein NECHADRAFT_82990 [Fusarium vanettenii 77-13-4]
+Sequence ID: XP_003044481.1 Length: 109
+Range 1: 1 to 71
+
+Score:97.8 bits(242), Expect:2e-24, 
+Method:Compositional matrix adjust., 
+Identities:45/71(63%), Positives:54/71(76%), Gaps:0/71(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  GISLH+TVYIDP  +  F E FKPVY+ V+AEPECTFFEVYQ PE+PGT+ WVEN
+Sbjct  1    MASNHGISLHVTVYIDPENVSKFLEYFKPVYDKVVAEPECTFFEVYQSPEDPGTLHWVEN  60
+
+Query  363  WCVVANMMKNL  331
+            W    + + N+
+Sbjct  61   WNQTTDWLLNV  71
+
+
+
+
+Range 2: 71 to 109
+
+Score:45.1 bits(105), Expect:2e-24, 
+Method:Compositional matrix adjust., 
+Identities:21/39(54%), Positives:28/39(71%), Gaps:0/39(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            VQ  K YY+EYFA T P+++KPRE KV +R+G+ Y   K
+Sbjct  71   VQIPKDYYKEYFAATEPMFVKPREFKVYNRLGSQYYTAK  109
+
+
+
+
+>putative quinol monooxygenase [Aspergillus japonicus CBS 114.51]
+Sequence ID: XP_025533219.1 Length: 116
+Range 1: 7 to 64
+
+Score:103 bits(258), Expect:4e-24, 
+Method:Compositional matrix adjust., 
+Identities:45/58(78%), Positives:52/58(89%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            RGISLH+T++IDP  LP FWEAF+PVYE+VIAEPECTFFEVYQ PE PGT++WVENW 
+Sbjct  7    RGISLHITIHIDPENLPKFWEAFQPVYENVIAEPECTFFEVYQSPEEPGTLSWVENWS  64
+
+
+
+
+Range 2: 73 to 114
+
+Score:59.3 bits(142), Expect:4e-07, 
+Method:Compositional matrix adjust., 
+Identities:25/42(60%), Positives:34/42(80%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY++Y A T P+++KPREAK+L+RVGAPY+ +K  N
+Sbjct  73   VQIQKPYYKDYLAITEPMFIKPREAKILNRVGAPYLMIKSTN  114
+
+
+
+
+>uncharacterized protein TSTA_021320 [Talaromyces stipitatus ATCC 10500]
+Sequence ID: XP_002484305.1 Length: 116
+Range 1: 2 to 70
+
+Score:88.2 bits(217), Expect:4e-24, 
+Method:Compositional matrix adjust., 
+Identities:40/69(58%), Positives:51/69(73%), Gaps:1/69(1%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S  GISL +T++I P  +P F EA +PV+E V AEPECTFFE+YQDPE PG I+WVENW 
+Sbjct  2    SAEGISLQVTIWISPENVPKFLEAMRPVFEKVTAEPECTFFEIYQDPEEPGRISWVENWT  61
+
+Query  357  VVAN-MMKN  334
+              A  +++N
+Sbjct  62   KSAEWLLQN  70
+
+
+
+
+Range 2: 71 to 114
+
+Score:53.9 bits(128), Expect:4e-24, 
+Method:Compositional matrix adjust., 
+Identities:24/44(55%), Positives:31/44(70%), Gaps:0/44(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            Q  K YY+EYFA T P+++KPRE K+L R G P+   K ENGG+
+Sbjct  71   QIPKEYYKEYFAITEPMFIKPREFKILKRFGPPFTMWKRENGGL  114
+
+
+
+
+>putative quinol monooxygenase [Aspergillus uvarum CBS 121591]
+Sequence ID: XP_025489201.1 Length: 115
+Range 1: 6 to 63
+
+Score:101 bits(251), Expect:4e-23, 
+Method:Compositional matrix adjust., 
+Identities:44/58(76%), Positives:51/58(87%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            RGISLH+T++IDP  LP FWEAF+ VYE+VIAEPECTFFEVYQ PE PGT++WVENW 
+Sbjct  6    RGISLHITIHIDPENLPKFWEAFQSVYENVIAEPECTFFEVYQSPEEPGTLSWVENWS  63
+
+
+
+
+Range 2: 72 to 113
+
+Score:59.3 bits(142), Expect:3e-07, 
+Method:Compositional matrix adjust., 
+Identities:25/42(60%), Positives:34/42(80%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY++Y A T P+++KPREAK+L+RVGAPY+ +K  N
+Sbjct  72   VQIQKPYYKDYLAITEPMFIKPREAKILNRVGAPYLMIKSTN  113
+
+
+
+
+>putative quinol monooxygenase [Penicillium manginii]
+Sequence ID: XP_056956045.1 Length: 112
+Range 1: 1 to 71
+
+Score:92.4 bits(228), Expect:6e-23, 
+Method:Compositional matrix adjust., 
+Identities:43/71(61%), Positives:51/71(71%), Gaps:0/71(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M S  G+SLH+TV+IDP+ +P F+E F  VYE VIAEPEC FFEVYQ P  PGTI WVEN
+Sbjct  1    MTSTLGLSLHITVHIDPSNVPRFFELFNIVYEAVIAEPECRFFEVYQSPTEPGTIRWVEN  60
+
+Query  363  WCVVANMMKNL  331
+            W V     +N+
+Sbjct  61   WAVSTEWFENV  71
+
+
+
+
+Range 2: 71 to 109
+
+Score:45.4 bits(106), Expect:6e-23, 
+Method:Compositional matrix adjust., 
+Identities:21/39(54%), Positives:25/39(64%), Gaps:0/39(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            VQ  K YY EY A T  +Y+KP E K  +R+GAPY  VK
+Sbjct  71   VQMTKEYYNEYLAETKAMYVKPSEFKFFNRLGAPYYMVK  109
+
+
+
+
+>putative quinol monooxygenase [Aspergillus homomorphus CBS 101889]
+Sequence ID: XP_025549400.1 Length: 113
+Range 1: 7 to 63
+
+Score:98.2 bits(243), Expect:6e-22, 
+Method:Compositional matrix adjust., 
+Identities:43/57(75%), Positives:48/57(84%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            GISLH+TV+I P  LP FWEA  PVYE VIAEPECTFFE+YQ PENPGT++WVENW 
+Sbjct  7    GISLHVTVHISPENLPKFWEAMHPVYEKVIAEPECTFFEIYQSPENPGTLSWVENWS  63
+
+
+
+
+Range 2: 72 to 113
+
+Score:53.9 bits(128), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:24/42(57%), Positives:30/42(71%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  KPYY +Y A T P+++KPRE K+ +RVGAPY  VK  N
+Sbjct  72   VQIKKPYYHDYLAVTEPMFIKPREVKIYNRVGAPYYMVKSTN  113
+
+
+
+
+>putative quinol monooxygenase [Penicillium cosmopolitanum]
+Sequence ID: XP_056482445.1 Length: 112
+Range 1: 1 to 63
+
+Score:97.8 bits(242), Expect:9e-22, 
+Method:Compositional matrix adjust., 
+Identities:45/63(71%), Positives:50/63(79%), Gaps:0/63(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  G+SLH+TV+IDPA LP F+E FKPVYE VIAEPEC FFEVYQ P  PGT+ WVEN
+Sbjct  1    MASTPGLSLHVTVHIDPANLPRFFELFKPVYEAVIAEPECRFFEVYQSPTEPGTVRWVEN  60
+
+Query  363  WCV  355
+            W  
+Sbjct  61   WAA  63
+
+
+
+
+>putative quinol monooxygenase [Penicillium daleae]
+Sequence ID: XP_056761238.1 Length: 99
+Range 1: 1 to 61
+
+Score:97.1 bits(240), Expect:1e-21, 
+Method:Compositional matrix adjust., 
+Identities:43/61(70%), Positives:50/61(81%), Gaps:0/61(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  G SLH+TVYIDPA LP F+E  KPVY+ VIAEPEC FFE+YQ PE+PGT+ WVE+
+Sbjct  1    MASESGFSLHVTVYIDPANLPKFFEYLKPVYDTVIAEPECRFFELYQSPEDPGTLRWVED  60
+
+Query  363  W  361
+            W
+Sbjct  61   W  61
+
+
+
+
+>putative quinol monooxygenase [Penicillium daleae]
+Sequence ID: XP_056765836.1 Length: 111
+Range 1: 1 to 63
+
+Score:97.1 bits(240), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:42/63(67%), Positives:52/63(82%), Gaps:0/63(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  G SLH+T+YIDPA +P F+E FKPVYE V AEPEC FFE+YQ PE+PGT++WVE+
+Sbjct  1    MASQSGFSLHVTIYIDPANVPKFFEHFKPVYEAVSAEPECRFFELYQSPEDPGTLSWVED  60
+
+Query  363  WCV  355
+            W +
+Sbjct  61   WTM  63
+
+
+
+
+Range 2: 72 to 109
+
+Score:53.9 bits(128), Expect:3e-05, 
+Method:Compositional matrix adjust., 
+Identities:24/38(63%), Positives:29/38(76%), Gaps:0/38(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            Q  K YY+EYFA T P++LKPRE K+L+RVGAPY   K
+Sbjct  72   QMTKEYYKEYFAATDPMFLKPREFKILNRVGAPYFMAK  109
+
+
+
+
+>putative quinol monooxygenase [Aspergillus stella-maris]
+Sequence ID: XP_073634031.1 Length: 116
+Range 1: 1 to 61
+
+Score:80.9 bits(198), Expect:6e-21, 
+Method:Compositional matrix adjust., 
+Identities:37/62(60%), Positives:44/62(70%), Gaps:1/62(1%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M  F G ++ MTV + P  +PTFW AFKPV+EHV AE ECTFFEVY+  E PG I+W EN
+Sbjct  1    MPFFHGTTIQMTVTLKPEDVPTFWAAFKPVFEHVTAEQECTFFEVYKS-EEPGVISWTEN  59
+
+Query  363  WC  358
+            W 
+Sbjct  60   WS  61
+
+
+
+
+Range 2: 59 to 114
+
+Score:50.4 bits(119), Expect:6e-21, 
+Method:Compositional matrix adjust., 
+Identities:29/73(40%), Positives:38/73(52%), Gaps:17/73(23%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SK K+W+V+V                 Q  KPYY  Y A T PL LKP E +V +R+G
+Sbjct  59   NWSKSKEWIVDV-----------------QIKKPYYDAYRAITTPLLLKPVEIRVYERLG  101
+
+Query  133  APYVAVKPENGGI  95
+              +  VK ENGG+
+Sbjct  102  PEFTVVKKENGGL  114
+
+
+
+
+>putative quinol monooxygenase [Penicillium atrosanguineum]
+Sequence ID: XP_056746831.1 Length: 111
+Range 1: 1 to 66
+
+Score:79.7 bits(195), Expect:7e-20, 
+Method:Compositional matrix adjust., 
+Identities:35/66(53%), Positives:46/66(69%), Gaps:0/66(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  G SLH+T++I+P+ LP ++E FKPVY+ V  E EC FFE+YQ P  PGT+ WVE+
+Sbjct  1    MASESGFSLHVTIHINPSDLPRWFELFKPVYDAVCQESECRFFELYQSPGEPGTLHWVED  60
+
+Query  363  WCVVAN  346
+            W     
+Sbjct  61   WTATTE  66
+
+
+
+
+Range 2: 71 to 109
+
+Score:48.1 bits(113), Expect:7e-20, 
+Method:Compositional matrix adjust., 
+Identities:22/39(56%), Positives:27/39(69%), Gaps:0/39(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+             Q  K YY+EY A T  +++KPRE K+L RVGAPY  VK
+Sbjct  71   TQMTKEYYKEYLAETEVMFVKPREFKILKRVGAPYYMVK  109
+
+
+
+
+>putative quinol monooxygenase [Aspergillus melleus]
+Sequence ID: XP_045948288.1 Length: 118
+Range 1: 6 to 63
+
+Score:92.4 bits(228), Expect:1e-19, 
+Method:Compositional matrix adjust., 
+Identities:41/58(71%), Positives:49/58(84%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+             GISL +TV+IDP+ +  F EAFKPVYE VIAEP+CTFFEVYQDPE+ GT++WVENW 
+Sbjct  6    HGISLQVTVHIDPSNVDKFLEAFKPVYEKVIAEPQCTFFEVYQDPESLGTLSWVENWT  63
+
+
+
+
+Range 2: 73 to 116
+
+Score:55.8 bits(133), Expect:6e-06, 
+Method:Compositional matrix adjust., 
+Identities:25/44(57%), Positives:29/44(65%), Gaps:0/44(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            Q  K YY EYFA T P+++KPRE KVL RVG P    K  NGG+
+Sbjct  73   QLTKDYYHEYFAITEPMFVKPREFKVLHRVGEPLTMTKKSNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus bombycis]
+Sequence ID: XP_022393181.1 Length: 104
+Range 1: 4 to 64
+
+Score:91.7 bits(226), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:40/61(66%), Positives:50/61(81%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            +   ISLH+T++++P  LPTFW A KPVYE VIAEPECTFFE+YQ P+ PGT++WVENW 
+Sbjct  4    TLESISLHVTIHLNPEDLPTFWAAMKPVYEAVIAEPECTFFEIYQVPDAPGTLSWVENWY  63
+
+Query  357  V  355
+            V
+Sbjct  64   V  64
+
+
+
+
+>putative quinol monooxygenase [Penicillium riverlandense]
+Sequence ID: XP_057053560.1 Length: 75
+Range 1: 6 to 72
+
+Score:90.1 bits(222), Expect:3e-19, 
+Method:Compositional matrix adjust., 
+Identities:40/67(60%), Positives:50/67(74%), Gaps:0/67(0%)
+
+Query  561  TLLICNMASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGT  382
+            T    NM S  G SLH+T+YIDP  +  F+E FKPVY+ V+AEPEC FFEVYQ P++PGT
+Sbjct  6    TSQFFNMGSEPGFSLHVTIYIDPLNVSKFFEHFKPVYDAVVAEPECRFFEVYQSPDDPGT  65
+
+Query  381  ITWVENW  361
+            + WVE+W
+Sbjct  66   LHWVEDW  72
+
+
+
+
+>uncharacterized protein F4807DRAFT_192653 [Annulohypoxylon truncatum]
+Sequence ID: XP_047851774.1 Length: 195
+Range 1: 85 to 144
+
+Score:76.6 bits(187), Expect:5e-19, 
+Method:Compositional matrix adjust., 
+Identities:33/60(55%), Positives:44/60(73%), Gaps:0/60(0%)
+
+Query  540  ASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            +SF+G SLH+TV++ P  +  F  AFK V++ V AEP+C FFEVY+  E PG I+WVENW
+Sbjct  85   SSFKGTSLHVTVHVAPENVEKFLAAFKEVFDVVAAEPDCLFFEVYKSAEEPGKISWVENW  144
+
+
+
+
+Range 2: 145 to 192
+
+Score:47.8 bits(112), Expect:5e-19, 
+Method:Compositional matrix adjust., 
+Identities:22/48(46%), Positives:32/48(66%), Gaps:3/48(6%)
+
+Query  247  GSDVG*VQAN---KPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            G D+  + AN   KPYY+EYF +T P++LKPRE ++L+ VG  +   K
+Sbjct  145  GKDIQWLMANQITKPYYKEYFEKTEPMFLKPREFQILEPVGPGFTMSK  192
+
+
+
+
+>putative quinol monooxygenase [Aspergillus sydowii CBS 593.65]
+Sequence ID: XP_040698748.1 Length: 119
+Range 1: 8 to 67
+
+Score:83.2 bits(204), Expect:5e-19, 
+Method:Compositional matrix adjust., 
+Identities:35/60(58%), Positives:46/60(76%), Gaps:0/60(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVVA  349
+            GISLH+ ++I    +  F+EA +PV++ +IAEPECTFFE+YQ PENPG I+WVENW   A
+Sbjct  8    GISLHVILFISEENVDKFFEACRPVFDKIIAEPECTFFEIYQSPENPGEISWVENWSASA  67
+
+
+
+
+Range 2: 73 to 117
+
+Score:41.6 bits(96), Expect:5e-19, 
+Method:Compositional matrix adjust., 
+Identities:20/45(44%), Positives:27/45(60%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  K YY  Y   T  +Y+KP   K+++RVG P+  VK +NGG 
+Sbjct  73   VQVKKDYYVPYRQATKSMYIKPDVMKLVNRVGPPFTMVKKDNGGF  117
+
+
+
+
+>putative quinol monooxygenase [Penicillium odoratum]
+Sequence ID: XP_056996617.1 Length: 109
+Range 1: 1 to 61
+
+Score:90.1 bits(222), Expect:6e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/63(67%), Positives:53/63(84%), Gaps:2/63(3%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS  G+SLH+TVYIDP+ + TF++ FK VY+ V+AEPEC FFEVYQDP +PGT++WVEN
+Sbjct  1    MAS--GLSLHVTVYIDPSNVETFFKHFKLVYDAVVAEPECRFFEVYQDPADPGTLSWVEN  58
+
+Query  363  WCV  355
+            W V
+Sbjct  59   WNV  61
+
+
+
+
+Range 2: 70 to 107
+
+Score:45.1 bits(105), Expect:0.044, 
+Method:Compositional matrix adjust., 
+Identities:20/38(53%), Positives:27/38(71%), Gaps:0/38(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            Q  K YY+ YFA T P+++KPRE K+ +R+GA Y  VK
+Sbjct  70   QVTKDYYKPYFAATEPMFVKPREFKIYNRLGADYFMVK  107
+
+
+
+
+>putative quinol monooxygenase [Penicillium pulvis]
+Sequence ID: XP_056918122.1 Length: 127
+Range 1: 1 to 67
+
+Score:87.4 bits(215), Expect:8e-19, 
+Method:Compositional matrix adjust., 
+Identities:39/69(57%), Positives:52/69(75%), Gaps:2/69(2%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS    SLH+ +YIDP+ +  F E FKPVY+ V+ EPEC FFE++QDP NPGT+TWVEN
+Sbjct  1    MAS--SFSLHVKIYIDPSNVEKFLEHFKPVYDAVVKEPECRFFELHQDPANPGTLTWVEN  58
+
+Query  363  WCVVANMMK  337
+            W V+++  +
+Sbjct  59   WHVLSSSFQ  67
+
+
+
+
+Range 2: 87 to 126
+
+Score:36.6 bits(83), Expect:8e-19, 
+Method:Compositional matrix adjust., 
+Identities:16/40(40%), Positives:24/40(60%), Gaps:0/40(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPE  107
+            Q  K YY+ Y A T P+++KPRE K+ +R+   Y   K +
+Sbjct  87   QMTKAYYEPYLAATEPMFVKPREFKIYNRLAPDYCMAKDQ  126
+
+
+
+
+>uncharacterized protein BGW36DRAFT_296760 [Talaromyces proteolyticus]
+Sequence ID: XP_046071428.1 Length: 116
+Range 1: 2 to 61
+
+Score:89.7 bits(221), Expect:1e-18, 
+Method:Compositional matrix adjust., 
+Identities:38/60(63%), Positives:46/60(76%), Gaps:0/60(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S  G+SL +T+YI P  +P F+EAF+P YE VI EPECTFFEVY+DP  PG I+WVENW 
+Sbjct  2    SSEGVSLQVTIYISPENVPKFFEAFRPTYEKVIQEPECTFFEVYEDPAEPGVISWVENWS  61
+
+
+
+
+Range 2: 70 to 114
+
+Score:57.8 bits(138), Expect:1e-06, 
+Method:Compositional matrix adjust., 
+Identities:26/45(58%), Positives:33/45(73%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+             QA K YY+EY A T P++LKPRE K+L R+G P+  VK ENGG+
+Sbjct  70   FQAPKEYYREYLAVTEPMFLKPREIKLLKRLGLPFTMVKKENGGL  114
+
+
+
+
+>putative quinol monooxygenase [Penicillium lagena]
+Sequence ID: XP_056838471.1 Length: 111
+Range 1: 1 to 63
+
+Score:89.4 bits(220), Expect:1e-18, 
+Method:Compositional matrix adjust., 
+Identities:39/63(62%), Positives:48/63(76%), Gaps:0/63(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M S  G SLH+T+YIDP  +  F+E FKPVY+ V+AEPEC FFEVYQ PE+PGT+ WVE+
+Sbjct  1    MGSEPGFSLHLTIYIDPQNVNKFFEHFKPVYDAVVAEPECRFFEVYQSPEDPGTLHWVED  60
+
+Query  363  WCV  355
+            W  
+Sbjct  61   WVA  63
+
+
+
+
+>putative quinol monooxygenase [Penicillium macrosclerotiorum]
+Sequence ID: XP_056933309.1 Length: 114
+Range 1: 6 to 61
+
+Score:89.4 bits(220), Expect:1e-18, 
+Method:Compositional matrix adjust., 
+Identities:39/56(70%), Positives:47/56(83%), Gaps:0/56(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            G SLH+T+YI P+ +PTF+E FKPVYE V+AEPEC FFEVYQ  E+PGT+ WVENW
+Sbjct  6    GFSLHVTIYIKPSDVPTFFEHFKPVYEKVVAEPECRFFEVYQSLEDPGTLRWVENW  61
+
+
+
+
+>uncharacterized protein PG998_012341 [Apiospora kogelbergensis]
+Sequence ID: XP_066725541.1 Length: 133
+Range 1: 19 to 79
+
+Score:90.1 bits(222), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/61(66%), Positives:47/61(77%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S  G SLH+TVYI P  +P F EA+KPV++ VI EPEC FFEVYQ PE+PGTI+WVENW 
+Sbjct  19   SANGFSLHVTVYIAPEDVPKFMEAYKPVFDMVIGEPECVFFEVYQSPEDPGTISWVENWT  78
+
+Query  357  V  355
+             
+Sbjct  79   A  79
+
+
+
+
+>uncharacterized protein CKM354_001073900 [Cercospora kikuchii]
+Sequence ID: XP_044662141.1 Length: 119
+Range 1: 8 to 76
+
+Score:80.9 bits(198), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:36/69(52%), Positives:46/69(66%), Gaps:0/69(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+               G SLH+TV+I P  L  F+ A  PV++ V AEPEC FFE+YQDP +PGTI+WVENW 
+Sbjct  8    DLNGFSLHVTVHIAPENLEAFYAAMTPVFDVVAAEPECLFFELYQDPTSPGTISWVENWD  67
+
+Query  357  VVANMMKNL  331
+                  K++
+Sbjct  68   ATTQWFKDV  76
+
+
+
+
+Range 2: 76 to 117
+
+Score:42.0 bits(97), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:19/42(45%), Positives:27/42(64%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  K YY+ YF  T+P+Y+K RE ++L R+G  Y+  K  N
+Sbjct  76   VQMQKDYYKPYFEATMPMYIKDREFRILKRLGPRYIVQKEAN  117
+
+
+
+
+>putative quinol monooxygenase [Aspergillus saccharolyticus JOP 1030-1]
+Sequence ID: XP_025429893.1 Length: 118
+Range 1: 7 to 64
+
+Score:89.4 bits(220), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:36/58(62%), Positives:48/58(82%), Gaps:0/58(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCV  355
+             +SL +T++++P  LPTFW AF+P YE VIAEPECTFFE+YQ P++PGT++WVENW  
+Sbjct  7    SLSLQVTIHLNPEDLPTFWTAFQPAYEAVIAEPECTFFELYQAPDSPGTVSWVENWSA  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:60.1 bits(144), Expect:2e-07, 
+Method:Compositional matrix adjust., 
+Identities:27/45(60%), Positives:34/45(75%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++Y A T PL++KPRE K+L RVGAP+  VK  NGG+
+Sbjct  72   VQMAKPYYRDYLAVTEPLFVKPREVKLLTRVGAPFTMVKKANGGL  116
+
+
+
+
+>putative quinol monooxygenase [Penicillium hispanicum]
+Sequence ID: XP_056798779.1 Length: 81
+Range 1: 1 to 76
+
+Score:87.8 bits(216), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:42/87(48%), Positives:55/87(63%), Gaps:11/87(12%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M+   G SLH+T++IDP+ +  F + FKPVY+ V+AEPEC FFEVYQ  + PGT+TWVEN
+Sbjct  1    MSQETGFSLHVTIHIDPSNVDKFLDHFKPVYDAVVAEPECRFFEVYQSLQEPGTLTWVEN  60
+
+Query  363  WCVVANMMKNLTDWSPWTGQNRRNGSL  283
+            W V           +P  G  R+N  L
+Sbjct  61   WYV-----------APTYGDRRKNDVL  76
+
+
+
+
+>putative quinol monooxygenase [Aspergillus brasiliensis CBS 101740]
+Sequence ID: XP_067483010.1 Length: 118
+Range 1: 1 to 64
+
+Score:89.0 bits(219), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/64(63%), Positives:50/64(78%), Gaps:1/64(1%)
+
+Query  543  MASFRG-ISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVE  367
+            M++  G ISLH+T+++ P  +PTFW AF P Y+ VIAEPECTFFEVYQ P+ PGTI+WVE
+Sbjct  1    MSTTSGSISLHVTIHLKPEDVPTFWAAFTPTYDAVIAEPECTFFEVYQAPDAPGTISWVE  60
+
+Query  366  NWCV  355
+            NW  
+Sbjct  61   NWSA  64
+
+
+
+
+Range 2: 72 to 114
+
+Score:58.2 bits(139), Expect:9e-07, 
+Method:Compositional matrix adjust., 
+Identities:27/43(63%), Positives:31/43(72%), Gaps:0/43(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENG  101
+            VQ  KPYY EY A T PL++KPREAK+L RVG P+V  K  NG
+Sbjct  72   VQLAKPYYHEYLAVTEPLFVKPREAKLLKRVGEPFVMTKKSNG  114
+
+
+
+
+>uncharacterized protein BGZ61DRAFT_533762 [Ilyonectria robusta]
+Sequence ID: XP_046102587.1 Length: 108
+Range 1: 1 to 63
+
+Score:88.6 bits(218), Expect:3e-18, 
+Method:Compositional matrix adjust., 
+Identities:39/63(62%), Positives:48/63(76%), Gaps:0/63(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MA+  G SLH+T++IDP  +  F++ FK  YE+VIAEPECTFFEVYQ PENPG + WVEN
+Sbjct  1    MAAKSGFSLHVTIFIDPLNVAEFFKHFKLAYENVIAEPECTFFEVYQSPENPGELRWVEN  60
+
+Query  363  WCV  355
+            W  
+Sbjct  61   WSA  63
+
+
+
+
+>putative quinol monooxygenase [Cercospora beticola]
+Sequence ID: XP_023451063.1 Length: 119
+Range 1: 8 to 76
+
+Score:80.5 bits(197), Expect:3e-18, 
+Method:Compositional matrix adjust., 
+Identities:35/69(51%), Positives:46/69(66%), Gaps:0/69(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+               G SLH+TV+I P  L  F+ A  PV++ V AEPEC +FE+YQDP +PGTI+WVENW 
+Sbjct  8    DLNGFSLHVTVHIAPENLEAFYAAMTPVFDAVAAEPECLYFELYQDPTSPGTISWVENWD  67
+
+Query  357  VVANMMKNL  331
+                  K++
+Sbjct  68   ATTQWFKDV  76
+
+
+
+
+Range 2: 76 to 117
+
+Score:41.6 bits(96), Expect:3e-18, 
+Method:Compositional matrix adjust., 
+Identities:19/42(45%), Positives:27/42(64%), Gaps:0/42(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPEN  104
+            VQ  K YY+ YF  T+P+Y+K R+ ++L R+G  YV  K  N
+Sbjct  76   VQMQKDYYKPYFEATIPMYIKDRQFRILKRLGPRYVVQKEAN  117
+
+
+
+
+>putative quinol monooxygenase [Aspergillus karnatakaensis]
+Sequence ID: XP_073564305.1 Length: 109
+Range 1: 2 to 61
+
+Score:81.3 bits(199), Expect:3e-18, 
+Method:Compositional matrix adjust., 
+Identities:33/60(55%), Positives:44/60(73%), Gaps:0/60(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            +F G S HMTV+I P  +P F E F+PV+E V  EPEC F +++Q P++PGTI+WVENW 
+Sbjct  2    TFHGASAHMTVHISPENVPRFLELFRPVFEKVTQEPECIFLQLFQSPDDPGTISWVENWS  61
+
+
+
+
+Range 2: 61 to 108
+
+Score:40.8 bits(94), Expect:3e-18, 
+Method:Compositional matrix adjust., 
+Identities:24/65(37%), Positives:31/65(47%), Gaps:17/65(26%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            SKPK+W +E                  Q +K YY EY A T  +YLKP E +V D +G  
+Sbjct  61   SKPKEWFMEH-----------------QMSKSYYDEYRAETSKMYLKPIEVRVFDLMGPE  103
+
+Query  127  YVAVK  113
+            Y  V+
+Sbjct  104  YTFVR  108
+
+
+
+
+>putative quinol monooxygenase [Aspergillus welwitschiae]
+Sequence ID: XP_026624026.1 Length: 118
+Range 1: 4 to 64
+
+Score:88.6 bits(218), Expect:4e-18, 
+Method:Compositional matrix adjust., 
+Identities:38/61(62%), Positives:47/61(77%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  LP FWEAF+P Y+ V AEPECTFFE+YQ P++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDLPKFWEAFEPTYKAVTAEPECTFFELYQAPDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:63.5 bits(153), Expect:9e-09, 
+Method:Compositional matrix adjust., 
+Identities:29/45(64%), Positives:35/45(77%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY +YFA T PL++KPREAK+L RVGAP+  VK  NGG+
+Sbjct  72   VQLVKPYYLDYFAATEPLFIKPREAKLLKRVGAPFTMVKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus undulatus]
+Sequence ID: XP_073615801.1 Length: 74
+Range 1: 1 to 60
+
+Score:87.0 bits(214), Expect:4e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/61(66%), Positives:48/61(78%), Gaps:1/61(1%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MA+F GIS+ MTV + P  + TFW+AF+PV+E V AEPECTFFEVYQ  E PGTI+W EN
+Sbjct  1    MATFHGISIQMTVTLKPEDVRTFWDAFRPVFEKVTAEPECTFFEVYQS-EEPGTISWTEN  59
+
+Query  363  W  361
+            W
+Sbjct  60   W  60
+
+
+
+
+>putative quinol monooxygenase [Penicillium angulare]
+Sequence ID: XP_056773118.1 Length: 111
+Range 1: 1 to 61
+
+Score:88.2 bits(217), Expect:5e-18, 
+Method:Compositional matrix adjust., 
+Identities:38/61(62%), Positives:49/61(80%), Gaps:0/61(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M S  GISLH+T+YIDP+ +  F+E  KPVY+ V+AEPEC FFE+YQDP+  GT++WVEN
+Sbjct  1    MTSNPGISLHVTIYIDPSNVEKFFELMKPVYDAVVAEPECRFFEIYQDPKELGTLSWVEN  60
+
+Query  363  W  361
+            W
+Sbjct  61   W  61
+
+
+
+
+>putative quinol monooxygenase [Penicillium psychrofluorescens]
+Sequence ID: XP_073635244.1 Length: 111
+Range 1: 1 to 63
+
+Score:87.8 bits(216), Expect:6e-18, 
+Method:Compositional matrix adjust., 
+Identities:38/63(60%), Positives:48/63(76%), Gaps:0/63(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M S  G SLH+T+YIDP  +  F+E FKPVY+ V+AEPEC FFEVYQ P++PGT+ WVE+
+Sbjct  1    MGSEPGFSLHVTIYIDPQNVTKFFEHFKPVYDAVVAEPECRFFEVYQSPDDPGTLHWVED  60
+
+Query  363  WCV  355
+            W  
+Sbjct  61   WVA  63
+
+
+
+
+Range 2: 71 to 111
+
+Score:47.8 bits(112), Expect:0.005, 
+Method:Compositional matrix adjust., 
+Identities:21/41(51%), Positives:28/41(68%), Gaps:0/41(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPE  107
+             Q  K YY++Y A T P+++KPRE K+L R+GAPY   K E
+Sbjct  71   TQITKDYYKDYLAATEPMFVKPREFKILTRLGAPYYTAKKE  111
+
+
+
+
+>putative quinol monooxygenase [Aspergillus niger CBS 101883]
+Sequence ID: XP_025460554.1 Length: 118
+Range 1: 7 to 64
+
+Score:87.8 bits(216), Expect:8e-18, 
+Method:Compositional matrix adjust., 
+Identities:37/58(64%), Positives:46/58(79%), Gaps:0/58(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCV  355
+             ISL +TV++ P  LP FWEAF+P Y+ V AEPECTFFE+YQ P++PGTI+WVENW  
+Sbjct  7    SISLQVTVHLKPEDLPKFWEAFEPTYKAVTAEPECTFFELYQAPDSPGTISWVENWSA  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:64.7 bits(156), Expect:4e-09, 
+Method:Compositional matrix adjust., 
+Identities:29/45(64%), Positives:36/45(80%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVGAP+  VK  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGAPFTMVKKTNGGL  116
+
+
+
+
+>uncharacterized protein TSTA_000770 [Talaromyces stipitatus ATCC 10500]
+Sequence ID: XP_002487659.1 Length: 116
+Range 1: 2 to 61
+
+Score:87.8 bits(216), Expect:8e-18, 
+Method:Compositional matrix adjust., 
+Identities:39/60(65%), Positives:46/60(76%), Gaps:0/60(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV+I P  +P F+EA +PVYE VIAEPECTFFE Y+DPE PG I+WVENW 
+Sbjct  2    SSESISLQVTVWISPGNVPKFFEALRPVYEKVIAEPECTFFEYYEDPEEPGRISWVENWS  61
+
+
+
+
+Range 2: 71 to 114
+
+Score:58.9 bits(141), Expect:5e-07, 
+Method:Compositional matrix adjust., 
+Identities:27/44(61%), Positives:33/44(75%), Gaps:0/44(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            Q  K YY EYFA T P+++KPRE KVL RVGAP+  VK +NGG+
+Sbjct  71   QMPKEYYHEYFAITEPMFIKPREFKVLRRVGAPFTMVKEKNGGL  114
+
+
+
+
+>putative quinol monooxygenase [Aspergillus pseudotamarii]
+Sequence ID: XP_031917932.1 Length: 118
+Range 1: 6 to 64
+
+Score:87.4 bits(215), Expect:1e-17, 
+Method:Compositional matrix adjust., 
+Identities:36/59(61%), Positives:46/59(77%), Gaps:0/59(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCV  355
+              ISL +T++++P  LP FW A KP YE VI EPECTFFE+YQ+P++PGTI+WVENW  
+Sbjct  6    ESISLQVTIHLNPEDLPKFWTAMKPAYEAVIGEPECTFFELYQEPDSPGTISWVENWSA  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:62.4 bits(150), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:28/45(62%), Positives:34/45(75%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY +YFA T PL++KPRE K+L RVG P+V VK  NGG+
+Sbjct  72   VQLKKPYYHDYFAVTEPLFVKPREVKLLKRVGEPFVMVKKANGGL  116
+
+
+
+
+>putative quinol monooxygenase [Penicillium longicatenatum]
+Sequence ID: XP_056973289.1 Length: 65
+Range 1: 1 to 62
+
+Score:85.5 bits(210), Expect:1e-17, 
+Method:Compositional matrix adjust., 
+Identities:40/64(63%), Positives:49/64(76%), Gaps:2/64(3%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MAS    SLH+ VYIDP+ +  F E FKPVY+ V+ EPEC FFE+YQDP +PGT+TWVEN
+Sbjct  1    MAS--SFSLHVKVYIDPSNVEKFLEHFKPVYDAVVKEPECRFFELYQDPADPGTLTWVEN  58
+
+Query  363  WCVV  352
+            W V+
+Sbjct  59   WHVL  62
+
+
+
+
+>putative quinol monooxygenase [Penicillium citrinum]
+Sequence ID: XP_056504449.1 Length: 112
+Range 1: 7 to 64
+
+Score:86.7 bits(213), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/58(66%), Positives:45/58(77%), Gaps:0/58(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCV  355
+            G S H+TV+IDPA +P F+E FK VY+ VIAEPEC FFEVYQ P +PGT+ WVENW  
+Sbjct  7    GTSFHVTVHIDPANVPRFFELFKRVYDAVIAEPECRFFEVYQSPNDPGTLHWVENWAA  64
+
+
+
+
+>uncharacterized protein JN550_003004 [Neoarthrinium moseri]
+Sequence ID: XP_049174839.1 Length: 110
+Range 1: 4 to 64
+
+Score:86.7 bits(213), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:36/61(59%), Positives:46/61(75%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S +G+SL + +Y+ P  LP F+E FKP Y+ +IAEPECTFFE+YQ  E PGT+ WVENW 
+Sbjct  4    SSKGVSLQVKIYLKPEDLPKFFEHFKPAYDQIIAEPECTFFEMYQSQEEPGTLFWVENWS  63
+
+Query  357  V  355
+            V
+Sbjct  64   V  64
+
+
+
+
+>putative quinol monooxygenase [Penicillium alfredii]
+Sequence ID: XP_056509407.1 Length: 110
+Range 1: 1 to 66
+
+Score:78.2 bits(191), Expect:4e-17, 
+Method:Compositional matrix adjust., 
+Identities:35/66(53%), Positives:45/66(68%), Gaps:0/66(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M+S  G SL +TVY++P  +P F E  KP Y+ V+AEPEC FFEVYQ  E PGT+ WVE+
+Sbjct  1    MSSTPGFSLQVTVYLNPDDVPKFLEHIKPAYDAVVAEPECQFFEVYQLQEEPGTLHWVED  60
+
+Query  363  WCVVAN  346
+            W    +
+Sbjct  61   WNATTD  66
+
+
+
+
+Range 2: 72 to 109
+
+Score:40.4 bits(93), Expect:4e-17, 
+Method:Compositional matrix adjust., 
+Identities:16/38(42%), Positives:26/38(68%), Gaps:0/38(0%)
+
+Query  226  QANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVK  113
+            Q  KPYY++Y A T  +++KPRE K+ +R+G+ +   K
+Sbjct  72   QITKPYYKDYLAATESMFVKPREFKIYNRLGSSFYTAK  109
+
+
+
+
+>hypothetical protein An07g01450 [Aspergillus niger]
+Sequence ID: XP_001391232.3 Length: 299
+Range 1: 178 to 238
+
+Score:89.7 bits(221), Expect:6e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/61(62%), Positives:47/61(77%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  LP FWEAF+P Y+ V AEPECTFFE+YQ P++PGTI+WVENW 
+Sbjct  178  SSESISLQVTVHLKPEDLPKFWEAFEPTYKAVTAEPECTFFELYQAPDSPGTISWVENWS  237
+
+Query  357  V  355
+             
+Sbjct  238  A  238
+
+
+
+
+Range 2: 246 to 290
+
+Score:65.5 bits(158), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:29/45(64%), Positives:36/45(80%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVGAP+  VK  NGG+
+Sbjct  246  VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGAPFTMVKKTNGGL  290
+
+
+
+
+>putative quinol monooxygenase [Aspergillus luchuensis]
+Sequence ID: XP_041538718.1 Length: 118
+Range 1: 4 to 64
+
+Score:84.0 bits(206), Expect:2e-16, 
+Method:Compositional matrix adjust., 
+Identities:36/61(59%), Positives:46/61(75%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  +P FW AF+P Y+ VIAEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDVPKFWAAFEPAYKAVIAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:63.5 bits(153), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:28/45(62%), Positives:35/45(77%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVG P+  VK  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGTPFTMVKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus karnatakaensis]
+Sequence ID: XP_073576651.1 Length: 110
+Range 1: 2 to 61
+
+Score:73.9 bits(180), Expect:2e-16, 
+Method:Compositional matrix adjust., 
+Identities:30/60(50%), Positives:40/60(66%), Gaps:0/60(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            +F G S+HMTV+I P  +  FW+ F+PV   +  EP+  FFE YQ P+ PG I+WVENW 
+Sbjct  2    AFHGTSIHMTVFIKPETVERFWDLFRPVLAKIKEEPDLLFFEAYQSPDEPGVISWVENWS  61
+
+
+
+
+Range 2: 59 to 108
+
+Score:41.6 bits(96), Expect:2e-16, 
+Method:Compositional matrix adjust., 
+Identities:26/67(39%), Positives:31/67(46%), Gaps:17/67(25%)
+
+Query  313  DRSKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVG  134
+            + SKPK WL+                   Q NKPYY EY A T   Y KP E K+ +RVG
+Sbjct  59   NWSKPKDWLLAN-----------------QVNKPYYNEYRALTGEFYTKPMEIKIYERVG  101
+
+Query  133  APYVAVK  113
+              +  VK
+Sbjct  102  PEFTYVK  108
+
+
+
+
+>putative quinol monooxygenase [Aspergillus neoniger CBS 115656]
+Sequence ID: XP_025476430.1 Length: 118
+Range 1: 4 to 64
+
+Score:82.4 bits(202), Expect:7e-16, 
+Method:Compositional matrix adjust., 
+Identities:35/61(57%), Positives:46/61(75%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV+++P  +P FW AF+P Y+ V AEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLNPEDVPKFWAAFEPAYKAVTAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:63.2 bits(152), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:28/45(62%), Positives:35/45(77%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVG P+  VK  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGTPFTMVKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus karnatakaensis]
+Sequence ID: XP_073566350.1 Length: 122
+Range 1: 10 to 67
+
+Score:82.8 bits(203), Expect:7e-16, 
+Method:Compositional matrix adjust., 
+Identities:33/58(57%), Positives:46/58(79%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            RG +LH++++I P  +P F+EAF+P Y+ V AEPECT FEVYQDP +PG ++WVE+W 
+Sbjct  10   RGFALHVSIFIAPENVPKFFEAFEPAYKKVAAEPECTLFEVYQDPNSPGELSWVEHWT  67
+
+
+
+
+Range 2: 76 to 120
+
+Score:55.8 bits(133), Expect:7e-06, 
+Method:Compositional matrix adjust., 
+Identities:27/45(60%), Positives:31/45(68%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ N+ YY  Y A T P++LKPRE K+L RVGAPY  VK  NG I
+Sbjct  76   VQVNRDYYAPYLAVTEPMFLKPREFKILHRVGAPYSVVKKTNGEI  120
+
+
+
+
+>putative quinol monooxygenase [Aspergillus costaricaensis CBS 115574]
+Sequence ID: XP_025540647.1 Length: 118
+Range 1: 4 to 64
+
+Score:82.0 bits(201), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/61(57%), Positives:45/61(73%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  +P FW AF+P Y+ V AEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDVPKFWAAFEPAYKAVTAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:62.4 bits(150), Expect:2e-08, 
+Method:Compositional matrix adjust., 
+Identities:27/45(60%), Positives:35/45(77%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVG P+  +K  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGTPFTMMKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus piperis CBS 112811]
+Sequence ID: XP_025521055.1 Length: 120
+Range 1: 4 to 64
+
+Score:82.0 bits(201), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/61(57%), Positives:45/61(73%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  +P FW AF+P Y+ V AEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDVPKFWAAFEPAYKAVTAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:63.5 bits(153), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:28/45(62%), Positives:35/45(77%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVG P+  VK  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGTPFTMVKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus vadensis CBS 113365]
+Sequence ID: XP_025561178.1 Length: 118
+Range 1: 4 to 64
+
+Score:82.0 bits(201), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/61(57%), Positives:45/61(73%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  +P FW AF+P Y+ V AEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDVPKFWAAFEPAYKAVTAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:64.7 bits(156), Expect:3e-09, 
+Method:Compositional matrix adjust., 
+Identities:29/45(64%), Positives:36/45(80%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVGAP+  VK  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGAPFTMVKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus eucalypticola CBS 122712]
+Sequence ID: XP_025382242.1 Length: 118
+Range 1: 4 to 64
+
+Score:82.0 bits(201), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/61(57%), Positives:45/61(73%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  +P FW AF+P Y+ V AEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDVPKFWAAFEPAYKAVTAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:63.5 bits(153), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:28/45(62%), Positives:35/45(77%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY++YFA T PL++KPREAK+L RVG P+  VK  NGG+
+Sbjct  72   VQLVKPYYRDYFAATEPLFIKPREAKLLKRVGTPFTMVKKTNGGL  116
+
+
+
+
+>uncharacterized protein F5B22DRAFT_660329 [Xylaria bambusicola]
+Sequence ID: XP_047826648.1 Length: 113
+Range 1: 1 to 62
+
+Score:82.0 bits(201), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:37/62(60%), Positives:47/62(75%), Gaps:0/62(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            MA   G+SLH+TVY+ P  + +F+ AFKPV++ VIAEPEC FFEVYQ P  PG I+WVE+
+Sbjct  1    MAFPHGMSLHVTVYVAPENVDSFFAAFKPVFDKVIAEPECLFFEVYQIPNTPGKISWVED  60
+
+Query  363  WC  358
+            W 
+Sbjct  61   WS  62
+
+
+
+
+>uncharacterized protein PG985_010916 [Apiospora marii]
+Sequence ID: XP_066681365.1 Length: 136
+Range 1: 22 to 80
+
+Score:82.4 bits(202), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:37/59(63%), Positives:44/59(74%), Gaps:0/59(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            S  G SLH+TV+I P   P F  A +PVYE VI EPEC FFE+Y+ P++PGTITWVENW
+Sbjct  22   SVNGCSLHVTVHIAPENWPQFKAAIQPVYEKVIREPECVFFEIYRSPDDPGTITWVENW  80
+
+
+
+
+>putative quinol monooxygenase [Aspergillus tubingensis]
+Sequence ID: XP_035358985.1 Length: 118
+Range 1: 4 to 64
+
+Score:82.0 bits(201), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/61(57%), Positives:45/61(73%), Gaps:0/61(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S   ISL +TV++ P  +P FW AF+P Y+ V AEPECTFFE+YQ  ++PGTI+WVENW 
+Sbjct  4    SSESISLQVTVHLKPEDVPKFWAAFEPAYKAVTAEPECTFFELYQSLDSPGTISWVENWS  63
+
+Query  357  V  355
+             
+Sbjct  64   A  64
+
+
+
+
+Range 2: 72 to 116
+
+Score:63.5 bits(153), Expect:9e-09, 
+Method:Compositional matrix adjust., 
+Identities:28/45(62%), Positives:34/45(75%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY +YFA T PL++KPREAK+L RVG P+  VK  NGG+
+Sbjct  72   VQLVKPYYHDYFAATEPLFIKPREAKLLKRVGTPFTMVKKTNGGL  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus pseudodeflectus]
+Sequence ID: XP_070897510.1 Length: 120
+Range 1: 9 to 65
+
+Score:81.6 bits(200), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/57(63%), Positives:43/57(75%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            G+SL +TV+I    +P F+EAF P YE V AEPECTFFEVYQ  ENPG ++WVENW 
+Sbjct  9    GLSLQVTVFIAEENIPKFFEAFLPAYEEVTAEPECTFFEVYQSLENPGELSWVENWS  65
+
+
+
+
+Range 2: 74 to 118
+
+Score:53.9 bits(128), Expect:3e-05, 
+Method:Compositional matrix adjust., 
+Identities:26/45(58%), Positives:31/45(68%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  K YY  Y A T P+++KPR  KV+ RVGAPY  VK ENGG+
+Sbjct  74   VQLKKEYYAPYIAVTEPMFVKPRVIKVVKRVGAPYTTVKQENGGL  118
+
+
+
+
+>uncharacterized protein TRUGW13939_08912 [Talaromyces rugulosus]
+Sequence ID: XP_035347930.1 Length: 507
+Range 1: 1 to 65
+
+Score:87.4 bits(215), Expect:2e-15, 
+Method:Compositional matrix adjust., 
+Identities:39/65(60%), Positives:46/65(70%), Gaps:0/65(0%)
+
+Query  552  ICNMASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITW  373
+            +   +   GISL +TV I P  +P F+E FKPVYE VI EPECTFFEVY  PENPG ++W
+Sbjct  1    MATTSQLPGISLQVTVTIAPENVPKFFELFKPVYEKVIEEPECTFFEVYISPENPGVLSW  60
+
+Query  372  VENWC  358
+            VENW 
+Sbjct  61   VENWT  65
+
+
+
+
+>putative quinol monooxygenase [Aspergillus karnatakaensis]
+Sequence ID: XP_073574768.1 Length: 158
+Range 1: 7 to 63
+
+Score:59.7 bits(143), Expect:2e-14, 
+Method:Compositional matrix adjust., 
+Identities:25/57(44%), Positives:36/57(63%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            GISL +TVY+    + TF++A   V+  + +EP CT FEVYQ  E+ G I  ++NW 
+Sbjct  7    GISLQVTVYLAEKDIDTFFDALGSVFNRIASEPYCTLFEVYQSIEDKGQILMLKNWS  63
+
+
+
+
+Range 2: 63 to 116
+
+Score:50.1 bits(118), Expect:2e-14, 
+Method:Compositional matrix adjust., 
+Identities:26/71(37%), Positives:36/71(50%), Gaps:17/71(23%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            S  +KWL EVG+                  +PY  EY A   PL+++P+E K+LDR G  
+Sbjct  63   SSSRKWLTEVGM-----------------RRPYLDEYHAIVEPLFIRPKEVKILDRKGGK  105
+
+Query  127  YVAVKPENGGI  95
+            +  VK +NG I
+Sbjct  106  WSIVKIKNGQI  116
+
+
+
+
+>uncharacterized protein B0H65DRAFT_525811 [Neurospora tetraspora]
+Sequence ID: XP_062682316.1 Length: 121
+Range 1: 11 to 71
+
+Score:79.0 bits(193), Expect:2e-14, 
+Method:Compositional matrix adjust., 
+Identities:32/61(52%), Positives:47/61(77%), Gaps:0/61(0%)
+
+Query  546  NMASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVE  367
+            N+    G +LH+T+YIDP  +  F+EA++PVY+  ++E ECTFF VYQ+PENPG I+W+E
+Sbjct  11   NIPESEGCALHVTIYIDPNNVKAFFEAYRPVYDGCVSEKECTFFSVYQNPENPGQISWIE  70
+
+Query  366  N  364
+            +
+Sbjct  71   H  71
+
+
+
+
+>putative quinol monooxygenase [Aspergillus versicolor CBS 583.65]
+Sequence ID: XP_040673015.1 Length: 119
+Range 1: 8 to 65
+
+Score:79.0 bits(193), Expect:2e-14, 
+Method:Compositional matrix adjust., 
+Identities:34/58(59%), Positives:43/58(74%), Gaps:0/58(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCV  355
+            GIS H TV+I    +  F+EA +PV++ +IAEPECTFFE+YQ PEN G I+WVENW  
+Sbjct  8    GISFHATVFIAEEDVDKFFEACRPVFDKIIAEPECTFFEIYQSPENSGEISWVENWSA  65
+
+
+
+
+Range 2: 73 to 117
+
+Score:52.4 bits(124), Expect:1e-04, 
+Method:Compositional matrix adjust., 
+Identities:25/45(56%), Positives:30/45(66%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  K YY  YF  T P+Y+KPR  K+++RVG PY  VK ENGG 
+Sbjct  73   VQVKKDYYIPYFQATEPMYVKPRVMKLVNRVGPPYTMVKKENGGF  117
+
+
+
+
+>putative quinol monooxygenase [Aspergillus lucknowensis]
+Sequence ID: XP_070881522.1 Length: 118
+Range 1: 9 to 65
+
+Score:78.6 bits(192), Expect:2e-14, 
+Method:Compositional matrix adjust., 
+Identities:33/57(58%), Positives:42/57(73%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            G+S+H+TV I    +P F+E F+  +E V AEPECTFFEVYQ  ENPG ++WVENW 
+Sbjct  9    GLSVHITVVIAEENIPKFFEVFRQAFEKVTAEPECTFFEVYQSLENPGEVSWVENWS  65
+
+
+
+
+Range 2: 74 to 118
+
+Score:48.5 bits(114), Expect:0.002, 
+Method:Compositional matrix adjust., 
+Identities:25/45(56%), Positives:28/45(62%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  K YY+ Y   T  + LKPR  KV  RVGAP+V VK ENGG 
+Sbjct  74   VQTKKAYYEPYVRATEAMLLKPRVVKVSRRVGAPFVKVKKENGGF  118
+
+
+
+
+>uncharacterized protein F5B22DRAFT_230195 [Xylaria bambusicola]
+Sequence ID: XP_047829801.1 Length: 150
+Range 1: 28 to 97
+
+Score:79.3 bits(194), Expect:3e-14, 
+Method:Compositional matrix adjust., 
+Identities:37/70(53%), Positives:45/70(64%), Gaps:0/70(0%)
+
+Query  567  SHTLLICNMASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENP  388
+            S   L   M    G SLH+TVYI P  +  F  AFKPV+  V+AEPEC FFE+YQ P+ P
+Sbjct  28   SSPALPRKMPLTSGWSLHVTVYIAPDNVDRFLAAFKPVFNKVVAEPECLFFEMYQSPQEP  87
+
+Query  387  GTITWVENWC  358
+            G ++WVENW 
+Sbjct  88   GKLSWVENWS  97
+
+
+
+
+>putative quinol monooxygenase [Aspergillus stella-maris]
+Sequence ID: XP_073629265.1 Length: 143
+Range 1: 10 to 65
+
+Score:57.8 bits(138), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:25/56(45%), Positives:34/56(60%), Gaps:0/56(0%)
+
+Query  525  ISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            ISL +TVY+    L TF+ A   V+  + +EP CT FEVYQ  E+ G I  ++NW 
+Sbjct  10   ISLQVTVYLREKDLDTFFAALGSVFNQIASEPYCTLFEVYQSQEDKGQILMLKNWS  65
+
+
+
+
+Range 2: 65 to 118
+
+Score:48.5 bits(114), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:24/71(34%), Positives:37/71(52%), Gaps:17/71(23%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            S  ++WLV+VG+                  +PY  EY A   PL+++P++ K+LDR+G  
+Sbjct  65   SASREWLVDVGM-----------------RRPYLDEYHAIVEPLFIRPKDIKILDRLGGK  107
+
+Query  127  YVAVKPENGGI  95
+            +  VK  NG I
+Sbjct  108  WSIVKTNNGQI  118
+
+
+
+
+>uncharacterized protein BDR25DRAFT_303506 [Lindgomyces ingoldianus]
+Sequence ID: XP_033547749.1 Length: 118
+Range 1: 10 to 74
+
+Score:73.2 bits(178), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:35/65(54%), Positives:42/65(64%), Gaps:0/65(0%)
+
+Query  525  ISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVVAN  346
+            +SLH+T+ I P  +  F EA KP Y+ VIAEPECTFFEVYQ  E PG   +VENW     
+Sbjct  10   LSLHVTITIAPENVTKFLEALKPAYDAVIAEPECTFFEVYQSAEEPGVFKFVENWKATRE  69
+
+Query  345  MMKNL  331
+             M N+
+Sbjct  70   WMINV  74
+
+
+
+
+Range 2: 74 to 118
+
+Score:33.1 bits(74), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:18/45(40%), Positives:25/45(55%), Gaps:1/45(2%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRV-GAPYVAVKPENGG  98
+            VQ  K YY+ Y   T P+Y+KPRE ++ D + G  +V V  E   
+Sbjct  74   VQFKKDYYKPYLTITEPIYIKPREHEIYDCMPGKDWVYVSKEMAA  118
+
+
+
+
+>putative quinol monooxygenase [Aspergillus mulundensis]
+Sequence ID: XP_026602967.1 Length: 131
+Range 1: 7 to 63
+
+Score:60.5 bits(145), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:25/57(44%), Positives:37/57(64%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            G+SL +TVY++P  +PTF +A   VYE ++ E  CT FE++Q  E+ G I   +NW 
+Sbjct  7    GVSLQVTVYLEPKDVPTFLDALWSVYEKILEEENCTLFEIHQSIEDKGQILMFKNWS  63
+
+
+
+
+Range 2: 63 to 116
+
+Score:45.4 bits(106), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:21/71(30%), Positives:37/71(52%), Gaps:17/71(23%)
+
+Query  307  SKPKKWLVEVGLMINEEHSAGSDVG*VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAP  128
+            S  ++W+ EVG+                  +PY +EY A+T PL+++P++  + +R+G  
+Sbjct  63   SASREWVTEVGM-----------------TRPYLEEYHAKTEPLFIRPKQVVIQERLGGK  105
+
+Query  127  YVAVKPENGGI  95
+            +  VK  NG I
+Sbjct  106  FSVVKKSNGQI  116
+
+
+
+
+>putative quinol monooxygenase [Aspergillus multicolor]
+Sequence ID: XP_073578193.1 Length: 130
+Range 1: 10 to 75
+
+Score:76.3 bits(186), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:30/66(45%), Positives:44/66(66%), Gaps:0/66(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVVA  349
+             IS+H+TVYI   K+P F +A +  ++ V  EPECT F++YQ P+NPG I+WVE+W    
+Sbjct  10   SISIHITVYIRDEKIPAFLDALRLTFDKVTQEPECTLFQIYQSPQNPGEISWVEHWSASL  69
+
+Query  348  NMMKNL  331
+              + N+
+Sbjct  70   EYLTNV  75
+
+
+
+
+>Dimeric alpha+beta barrel [Glarea lozoyensis ATCC 20868]
+Sequence ID: XP_008078675.1 Length: 120
+Range 1: 10 to 65
+
+Score:75.5 bits(184), Expect:3e-13, 
+Method:Compositional matrix adjust., 
+Identities:34/56(61%), Positives:40/56(71%), Gaps:0/56(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            G SL +T+ IDP+ +P F   F P+YE V AEPECTFFEV+ DPE PG I WVE W
+Sbjct  10   GFSLEVTITIDPSNIPKFLSLFHPIYELVTAEPECTFFEVFIDPEKPGVIHWVEGW  65
+
+
+
+
+>putative quinol monooxygenase [Aspergillus mulundensis]
+Sequence ID: XP_026604877.1 Length: 119
+Range 1: 11 to 68
+
+Score:75.5 bits(184), Expect:4e-13, 
+Method:Compositional matrix adjust., 
+Identities:30/58(52%), Positives:42/58(72%), Gaps:0/58(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCV  355
+            GIS+H+TV+I   ++P F  AF+  ++ V  EPECT F+VYQ P+NPG I+WVE+W  
+Sbjct  11   GISVHITVHIRAEEIPAFLHAFRSTFDAVANEPECTLFQVYQSPQNPGEISWVEHWSA  68
+
+
+
+
+>uncharacterized protein N0V89_002820 [Didymosphaeria variabile]
+Sequence ID: XP_056075099.1 Length: 120
+Range 1: 12 to 76
+
+Score:73.9 bits(180), Expect:5e-13, 
+Method:Compositional matrix adjust., 
+Identities:33/65(51%), Positives:43/65(66%), Gaps:0/65(0%)
+
+Query  525  ISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVVAN  346
+            ISLH+  +IDP+ +  F +A KP Y+ V AEPEC FFEVYQ P+ PG I +VENW     
+Sbjct  12   ISLHVIFHIDPSNISAFLKALKPAYDAVTAEPECVFFEVYQSPDTPGRIKFVENWNASVE  71
+
+Query  345  MMKNL  331
+             + N+
+Sbjct  72   WLMNV  76
+
+
+
+
+Range 2: 76 to 106
+
+Score:30.8 bits(68), Expect:5e-13, 
+Method:Compositional matrix adjust., 
+Identities:15/31(48%), Positives:20/31(64%), Gaps:0/31(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRV  137
+            VQ  K YY+EY   T P++LKP E +V  R+
+Sbjct  76   VQIPKEYYKEYQTTTKPMWLKPVEFEVFQRM  106
+
+
+
+
+>uncharacterized protein ALTATR162_LOCUS7272 [Alternaria atra]
+Sequence ID: XP_043170835.1 Length: 121
+Range 1: 10 to 81
+
+Score:68.9 bits(167), Expect:5e-13, 
+Method:Compositional matrix adjust., 
+Identities:30/72(42%), Positives:43/72(59%), Gaps:0/72(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVVA  349
+            G S+H+ V + P  +P F+   KP Y+   AEPEC FFE+YQ+P  PG I +VENW    
+Sbjct  10   GASVHIKVTVAPESVPKFFSLIKPAYDAATAEPECIFFEIYQNPAIPGEIKYVENWNQSV  69
+
+Query  348  NMMKNLTDWSPW  313
+              ++N+    P+
+Sbjct  70   EWLRNVQFHKPY  81
+
+
+
+
+Range 2: 75 to 116
+
+Score:35.8 bits(81), Expect:5e-13, 
+Method:Compositional matrix adjust., 
+Identities:17/42(40%), Positives:29/42(69%), Gaps:1/42(2%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRV-GAPYVAVKPE  107
+            VQ +KPYY+ YF  +  L++KP++ ++ +R+ G  +V VK E
+Sbjct  75   VQFHKPYYKPYFEESEALFIKPKKFEIWERMPGNDWVTVKNE  116
+
+
+
+
+>uncharacterized protein JDV02_006580 [Purpureocillium takamizusanense]
+Sequence ID: XP_047843981.1 Length: 110
+Range 1: 7 to 71
+
+Score:74.7 bits(182), Expect:6e-13, 
+Method:Compositional matrix adjust., 
+Identities:31/65(48%), Positives:43/65(66%), Gaps:0/65(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWCVV  352
+            RG+S+H++++I P  +  F+EAFKPVYE  +AEPEC F E Y   ++PG I  VENW   
+Sbjct  7    RGLSVHISLFIAPENVSRFFEAFKPVYEKTLAEPECLFIEAYLASDDPGHIRLVENWDAS  66
+
+Query  351  ANMMK  337
+               +K
+Sbjct  67   VEFLK  71
+
+
+
+
+>putative quinol monooxygenase [Aspergillus caelatus]
+Sequence ID: XP_031932132.1 Length: 127
+Range 1: 7 to 58
+
+Score:74.7 bits(182), Expect:7e-13, 
+Method:Compositional matrix adjust., 
+Identities:30/52(58%), Positives:42/52(80%), Gaps:0/52(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITW  373
+             +SL +T++++P  LP FW A KP YE V AEPECTFFE+YQ+P++PGTI++
+Sbjct  7    SLSLQVTIHLNPEDLPKFWTAMKPAYEAVTAEPECTFFELYQEPDSPGTISY  58
+
+
+
+
+Range 2: 81 to 125
+
+Score:60.1 bits(144), Expect:2e-07, 
+Method:Compositional matrix adjust., 
+Identities:27/45(60%), Positives:33/45(73%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  KPYY +Y A T PL++KPRE K+L RVG P+V VK  NGG+
+Sbjct  81   VQLKKPYYHDYLAVTEPLFVKPREVKLLKRVGEPFVMVKKANGGL  125
+
+
+
+
+>uncharacterized protein F4812DRAFT_459144 [Daldinia caldariorum]
+Sequence ID: XP_047790175.1 Length: 204
+Range 1: 92 to 151
+
+Score:76.6 bits(187), Expect:1e-12, 
+Method:Compositional matrix adjust., 
+Identities:33/60(55%), Positives:43/60(71%), Gaps:0/60(0%)
+
+Query  537  SFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            S +G SLH+TV+I P  +  F  +FKPV++ V AEPEC FFEVY+  E PG ++WVENW 
+Sbjct  92   SSKGFSLHVTVHIAPENVEKFLASFKPVFDVVTAEPECLFFEVYKSAEEPGKLSWVENWS  151
+
+
+
+
+>uncharacterized protein LTR77_000477 [Saxophila tyrrhenica]
+Sequence ID: XP_064663977.1 Length: 121
+Range 1: 6 to 66
+
+Score:73.9 bits(180), Expect:1e-12, 
+Method:Compositional matrix adjust., 
+Identities:28/61(46%), Positives:43/61(70%), Gaps:0/61(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            +      S+ +TVY  P+ LP FWEAFKP+++ V+ EP+  +FEV++DP  PG ++W+EN
+Sbjct  6    LPDLERFSMQVTVYFAPSDLPKFWEAFKPIFDVVVNEPKIVYFEVFEDPAEPGKVSWIEN  65
+
+Query  363  W  361
+            W
+Sbjct  66   W  66
+
+
+
+
+>antibiotic biosynthesis monooxygenase domain-containing protein [Pochonia chlamydosporia 170]
+Sequence ID: XP_018137254.1 Length: 117
+Range 1: 1 to 71
+
+Score:73.6 bits(179), Expect:2e-12, 
+Method:Compositional matrix adjust., 
+Identities:34/71(48%), Positives:43/71(60%), Gaps:0/71(0%)
+
+Query  543  MASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVEN  364
+            M+    IS+H+ + +DPA   T+  A KPV+  VIAEP  TFFEVYQD +NPG    VEN
+Sbjct  1    MSDSTQISVHIKITVDPAHAETYLNALKPVFTAVIAEPRNTFFEVYQDEQNPGVFKLVEN  60
+
+Query  363  WCVVANMMKNL  331
+            W      MK +
+Sbjct  61   WTASVEYMKEV  71
+
+
+
+
+>uncharacterized protein GL218_05834 [Daldinia childiae]
+Sequence ID: XP_033434901.1 Length: 135
+Range 1: 10 to 82
+
+Score:73.9 bits(180), Expect:2e-12, 
+Method:Compositional matrix adjust., 
+Identities:35/73(48%), Positives:46/73(63%), Gaps:0/73(0%)
+
+Query  576  IHNSHTLLICNMASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDP  397
+            I NS  +        +GISLH+TV+I P  +  F  AFK +++ V AEPEC FFEVY+  
+Sbjct  10   IDNSTAITSEATPPSKGISLHVTVHIAPENVERFLVAFKAIFDVVAAEPECLFFEVYKSV  69
+
+Query  396  ENPGTITWVENWC  358
+            E PG +TW+ENW 
+Sbjct  70   EEPGKLTWIENWS  82
+
+
+
+
+>uncharacterized protein F5Y00DRAFT_219801 [Daldinia vernicosa]
+Sequence ID: XP_047859886.1 Length: 190
+Range 1: 84 to 141
+
+Score:75.1 bits(183), Expect:3e-12, 
+Method:Compositional matrix adjust., 
+Identities:31/58(53%), Positives:42/58(72%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            +GISLH+TV+I P  +  F  AFK +++ V AEPEC FFEVY+  E PG ++W+ENW 
+Sbjct  84   KGISLHITVHIAPENVERFLVAFKAIFDSVAAEPECLFFEVYKSVEEPGKLSWIENWS  141
+
+
+
+
+>putative quinol monooxygenase [Aspergillus terreus NIH2624]
+Sequence ID: XP_001217617.1 Length: 111
+Range 1: 1 to 56
+
+Score:72.8 bits(177), Expect:3e-12, 
+Method:Compositional matrix adjust., 
+Identities:33/56(59%), Positives:40/56(71%), Gaps:0/56(0%)
+
+Query  525  ISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            +SL +TV+ID   +   +E F PVY  VI+EPECTFFEVYQ  ENPG + WVENW 
+Sbjct  1    MSLQVTVFIDEENVSESFEEFLPVYGKVISEPECTFFEVYQSLENPGELLWVENWS  56
+
+
+
+
+Range 2: 65 to 109
+
+Score:55.5 bits(132), Expect:9e-06, 
+Method:Compositional matrix adjust., 
+Identities:25/45(56%), Positives:31/45(68%), Gaps:0/45(0%)
+
+Query  229  VQANKPYYQEYFARTVPLYLKPREAKVLDRVGAPYVAVKPENGGI  95
+            VQ  K YY+ Y   T P+++KPR  KVL R+GAPY  VK ENGG+
+Sbjct  65   VQLKKEYYERYIRVTEPMFIKPRMIKVLKRLGAPYTMVKKENGGV  109
+
+
+
+
+>uncharacterized protein BU26DRAFT_521331 [Trematosphaeria pertusa]
+Sequence ID: XP_033681955.1 Length: 117
+Range 1: 1 to 73
+
+Score:72.4 bits(176), Expect:4e-12, 
+Method:Compositional matrix adjust., 
+Identities:36/73(49%), Positives:44/73(60%), Gaps:2/73(2%)
+
+Query  543  MASFRG--ISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWV  370
+            MAS+ G   SLH+ + IDP+    F EA KP Y+ V AEPEC FFEVY D + PG   +V
+Sbjct  1    MASYTGPSFSLHVKITIDPSNSDAFLEALKPAYDAVCAEPECIFFEVYHDSKQPGVFKFV  60
+
+Query  369  ENWCVVANMMKNL  331
+            ENW      M N+
+Sbjct  61   ENWNASVEWMMNV  73
+
+
+
+
+>uncharacterized protein F4813DRAFT_394897 [Daldinia decipiens]
+Sequence ID: XP_049104720.1 Length: 158
+Range 1: 74 to 131
+
+Score:73.6 bits(179), Expect:5e-12, 
+Method:Compositional matrix adjust., 
+Identities:31/58(53%), Positives:42/58(72%), Gaps:0/58(0%)
+
+Query  531  RGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            +GISLH+TVYI P  +  F  AFK +++ V AEPEC FFEV++  E PG ++W+ENW 
+Sbjct  74   KGISLHVTVYIAPENVGRFLVAFKTIFDVVAAEPECLFFEVFKSVEEPGKLSWIENWS  131
+
+
+
+
+>uncharacterized protein TRIVIDRAFT_52840 [Trichoderma virens Gv29-8]
+Sequence ID: XP_013955831.1 Length: 117
+Range 1: 10 to 66
+
+Score:72.4 bits(176), Expect:5e-12, 
+Method:Compositional matrix adjust., 
+Identities:31/57(54%), Positives:41/57(71%), Gaps:0/57(0%)
+
+Query  528  GISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENWC  358
+            G SLH+T+ IDPA +  F  AF+PVY+ V+AEP+CT+FEV+   E PG   +VENW 
+Sbjct  10   GFSLHVTITIDPANISAFLAAFRPVYDAVVAEPDCTYFEVFHSLEEPGVFRFVENWS  66
+
+
+
+
+>uncharacterized protein GGS22DRAFT_171867 [Annulohypoxylon maeteangense]
+Sequence ID: XP_047815617.1 Length: 197
+Range 1: 87 to 146
+
+Score:74.3 bits(181), Expect:5e-12, 
+Method:Compositional matrix adjust., 
+Identities:32/60(53%), Positives:43/60(71%), Gaps:0/60(0%)
+
+Query  540  ASFRGISLHMTVYIDPAKLPTFWEAFKPVYEHVIAEPECTFFEVYQDPENPGTITWVENW  361
+            +SF+G S+H+TV+I P  +  F   FK V++ V AEP+C FFEVY+  E PG I+WVENW
+Sbjct  87   SSFKGTSVHVTVHIAPENVEKFLAVFKEVFDVVAAEPDCLFFEVYRSAEEPGKISWVENW  146
+
+
+
+
+
+
+
+		
+
+

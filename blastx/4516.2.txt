@@ -1,0 +1,961 @@
+RID: H8DS16M0016	
+Job Title:AFUBlnc_4516.2				
+Program: BLASTX 
+Database: refseq_protein NCBI Protein Reference Sequences
+Query #1: AFUBlnc_4516.2 Query ID: lcl|Query_2455877 Length: 645
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+uncharacterized protein AFUA_5G12750 [Aspergillus fumigatus...    Aspergillus ... NA              330879     125    225   49%   2e-29 100.00 472        XP_077661015.1   
+uncharacterized protein Aud_001617 [Aspergillus udagawae]         Aspergillus ... NA              91492      112    209   49%   1e-24 88.14  472        XP_043143044.1   
+uncharacterized protein NFIA_074450 [Aspergillus fischeri NRRL... Aspergillus ... NA              331117     108    189   46%   1e-23 84.75  453        XP_001259422.1   
+uncharacterized protein ALT_7906 [Aspergillus lentulus]           Aspergillus ... NA              293939     105    203   49%   2e-22 84.75  472        XP_033411693.2   
+uncharacterized protein CDV56_101264 [Aspergillus thermomutatus]  Aspergillus ... NA              41047      94.4   165   49%   2e-18 67.69  468        XP_026617467.1   
+uncharacterized protein BO80DRAFT_403971 [Aspergillus ibericus... Aspergillus ... NA              1448316    65.9   110   49%   3e-15 53.33  466        XP_025576789.1   
+uncharacterized protein ASPGLDRAFT_41136 [Aspergillus glaucus...  Aspergillus ... NA              1160497    56.6   109   47%   1e-14 49.09  467        XP_022405856.1   
+uncharacterized protein Asppvi_010755 [Aspergillus...             Aspergillus ... NA              1517512    55.8   105   47%   2e-13 57.45  484        XP_043162528.1   
+uncharacterized protein N7519_003635 [Penicillium mononematosum]  Penicillium ... NA              268346     52.8   101   47%   2e-12 51.06  433        XP_057151615.1   
+uncharacterized protein N7518_002264 [Penicillium psychrosexuale] Penicillium ... NA              1002107    52.4   100   47%   6e-12 51.06  471        XP_057044642.1   
+uncharacterized protein N7447_009248 [Penicillium robsamsonii]    Penicillium ... NA              1792511    49.3   97.4  47%   4e-11 45.45  471        XP_057083052.1   
+uncharacterized protein N7489_000603 [Penicillium chrysogenum]    Penicillium ... NA              5076       52.8   96.3  47%   7e-11 55.32  471        XP_056570660.1   
+uncharacterized protein N7525_006792 [Penicillium rubens]         Penicillium ... NA              1108849    52.0   95.9  47%   1e-10 55.32  471        XP_002567344.1   
+uncharacterized protein AFUA_6G14450 [Aspergillus fumigatus...    Aspergillus ... NA              330879     48.5   95.5  47%   1e-10 52.17  307        XP_751319.1      
+uncharacterized protein Aspvir_000562 [Aspergillus viridinutans]  Aspergillus ... NA              75553      67.0   67.0  28%   8e-10 58.06  175        XP_043121632.1   
+uncharacterized protein NFIA_060320 [Aspergillus fischeri NRRL... Aspergillus ... NA              331117     47.8   92.8  47%   9e-10 46.81  481        XP_001258573.1   
+2,3-butanediol dehydrogenase [Penicillium roqueforti]             Penicillium ... NA              5082       44.7   88.6  47%   1e-08 43.64  531        XP_038933446.1   
+uncharacterized protein N7517_010955 [Penicillium concentricum]   Penicillium ... NA              293559     45.4   87.4  47%   3e-08 46.81  471        XP_056574493.1   
+uncharacterized protein N7519_011639 [Penicillium mononematosum]  Penicillium ... NA              268346     52.4   87.0  45%   4e-08 39.68  481        XP_057146294.1   
+uncharacterized protein N7518_001806 [Penicillium psychrosexuale] Penicillium ... NA              1002107    48.9   83.2  48%   6e-07 36.36  473        XP_057044184.1   
+LysM peptidoglycan-binding domain-containing protein...           Penicillium ... NA              60172      44.3   80.9  48%   3e-06 30.51  891        XP_065461873.1   
+uncharacterized protein N7489_008318 [Penicillium chrysogenum]    Penicillium ... NA              5076       45.8   79.3  41%   8e-06 52.38  531        XP_056567783.1   
+uncharacterized protein N7462_011487 [Penicillium...              Penicillium ... NA              303699     57.0   57.0  29%   2e-05 45.31  479        XP_056927940.1   
+uncharacterized protein N7518_010147 [Penicillium psychrosexuale] Penicillium ... NA              1002107    44.7   77.8  48%   2e-05 39.34  423        XP_057037209.1   
+uncharacterized protein BDW43DRAFT_313248 [Aspergillus alliaceus] Aspergillus ... NA              209559     53.5   53.5  22%   2e-05 56.25  109        XP_031898003.1   
+uncharacterized protein P174DRAFT_416783 [Aspergillus...          Aspergillus ... NA              1392255    52.0   52.0  17%   6e-05 62.16  99         XP_024687679.1   
+uncharacterized protein N7457_001553 [Penicillium paradoxum]      Penicillium ... NA              176176     53.5   53.5  22%   3e-04 52.08  352        XP_057036502.1   
+uncharacterized protein N7447_003545 [Penicillium robsamsonii]    Penicillium ... NA              1792511    40.8   73.2  41%   5e-04 47.62  200        XP_057087161.1   
+uncharacterized protein N7516_005401 [Penicillium verrucosum]     Penicillium ... NA              60171      40.0   72.4  46%   8e-04 43.48  473        XP_057080004.1   
+uncharacterized protein BO94DRAFT_566707 [Aspergillus...          Aspergillus ... NA              1450535    52.0   52.0  21%   8e-04 54.35  455        XP_025466518.1   
+uncharacterized protein N7455_003733 [Penicillium solitum]        Penicillium ... NA              60172      38.5   71.6  47%   0.001 36.36  573        XP_065462111.1   
+uncharacterized protein N7525_002416 [Penicillium rubens]         Penicillium ... NA              1108849    45.8   70.5  26%   0.004 52.38  457        XP_061071532.1   
+uncharacterized protein LCP9604111_1237 [Penicillium roqueforti]  Penicillium ... NA              5082       48.5   48.5  27%   0.012 35.59  453        XP_038933785.1   
+uncharacterized protein N7500_008991 [Penicillium coprophilum]    Penicillium ... NA              36646      48.5   48.5  21%   0.013 46.81  471        XP_056530507.1   
+uncharacterized protein ASPGLDRAFT_58231 [Aspergillus glaucus...  Aspergillus ... NA              1160497    47.4   47.4  27%   0.029 43.55  469        XP_022400511.1   
+
+
+Alignments:
+
+>uncharacterized protein AFUA_5G12750 [Aspergillus fumigatus Af293]
+Sequence ID: XP_077661015.1 Length: 472
+Range 1: 1 to 59
+
+Score:125 bits(313), Expect:2e-29, 
+Method:Compositional matrix adjust., 
+Identities:59/59(100%), Positives:59/59(100%), Gaps:0/59(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  140
+            MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV
+Sbjct  1    MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  59
+
+
+
+
+Range 2: 64 to 125
+
+Score:100 bits(249), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:50/62(81%), Positives:53/62(85%), Gaps:2/62(3%)
+
+Query  182  DADIVQH--VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV  9
+            D+D+ +H  V      TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV
+Sbjct  64   DSDMNEHYHVGNELGLTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV  123
+
+Query  8    VL  3
+            VL
+Sbjct  124  VL  125
+
+
+
+
+>uncharacterized protein Aud_001617 [Aspergillus udagawae]
+Sequence ID: XP_043143044.1 Length: 472
+Range 1: 1 to 59
+
+Score:112 bits(279), Expect:1e-24, 
+Method:Compositional matrix adjust., 
+Identities:52/59(88%), Positives:55/59(93%), Gaps:0/59(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  140
+            MESAR LVERPVPHLNQSRGTT+ S+SGE ISARFLHEWIGFPRQ+LTLCNTLSLD NV
+Sbjct  1    MESARELVERPVPHLNQSRGTTNASISGEDISARFLHEWIGFPRQVLTLCNTLSLDANV  59
+
+
+
+
+Range 2: 64 to 125
+
+Score:97.4 bits(241), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:48/62(77%), Positives:52/62(83%), Gaps:2/62(3%)
+
+Query  182  DADIVQH--VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV  9
+            D+D+ +H  V      TGRFNK+VCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVP VV
+Sbjct  64   DSDMNEHYHVGNELGLTGRFNKHVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPGVV  123
+
+Query  8    VL  3
+            VL
+Sbjct  124  VL  125
+
+
+
+
+>uncharacterized protein NFIA_074450 [Aspergillus fischeri NRRL 181]
+Sequence ID: XP_001259422.1 Length: 453
+Range 1: 1 to 59
+
+Score:108 bits(270), Expect:1e-23, 
+Method:Compositional matrix adjust., 
+Identities:50/59(85%), Positives:53/59(89%), Gaps:0/59(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  140
+            MESAR LVERP+PHL QSRGTT  S+SGE ISARFLHEWIGFPRQ+LTLCNTLSLD NV
+Sbjct  1    MESARELVERPIPHLKQSRGTTDDSMSGEDISARFLHEWIGFPRQVLTLCNTLSLDANV  59
+
+
+
+
+Range 2: 64 to 120
+
+Score:81.3 bits(199), Expect:8e-14, 
+Method:Compositional matrix adjust., 
+Identities:40/57(70%), Positives:46/57(80%), Gaps:2/57(3%)
+
+Query  182  DADIVQH--VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVP  18
+            D+D+ +H  V      TGRFNK+VCDPVAKVLSVTEHAHLTFGDFQAAVHTQ ++ P
+Sbjct  64   DSDMNEHYYVGNELGLTGRFNKHVCDPVAKVLSVTEHAHLTFGDFQAAVHTQFNEGP  120
+
+
+
+
+>uncharacterized protein ALT_7906 [Aspergillus lentulus]
+Sequence ID: XP_033411693.2 Length: 472
+Range 1: 1 to 59
+
+Score:105 bits(263), Expect:2e-22, 
+Method:Compositional matrix adjust., 
+Identities:50/59(85%), Positives:53/59(89%), Gaps:0/59(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  140
+            MESAR LVERPVPHL QSRGTT+ S+SGE ISARFLHEWIGFP Q+LTLCNTLSLD NV
+Sbjct  1    MESARELVERPVPHLTQSRGTTNVSISGEDISARFLHEWIGFPSQVLTLCNTLSLDANV  59
+
+
+
+
+Range 2: 64 to 125
+
+Score:97.8 bits(242), Expect:1e-19, 
+Method:Compositional matrix adjust., 
+Identities:48/62(77%), Positives:52/62(83%), Gaps:2/62(3%)
+
+Query  182  DADIVQH--VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV  9
+            D+D+ +H  V      TGRFNK+VCDPVAKVLS TEHAHLTFGDFQAAVHTQCSDVPDVV
+Sbjct  64   DSDMNEHYHVGNELGLTGRFNKHVCDPVAKVLSETEHAHLTFGDFQAAVHTQCSDVPDVV  123
+
+Query  8    VL  3
+            VL
+Sbjct  124  VL  125
+
+
+
+
+>uncharacterized protein CDV56_101264 [Aspergillus thermomutatus]
+Sequence ID: XP_026617467.1 Length: 468
+Range 1: 1 to 65
+
+Score:94.4 bits(233), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:44/65(68%), Positives:56/65(86%), Gaps:2/65(3%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLD--VN  143
+            ME AR+L+ERP+P L QSRGTT+ S+SGE ISARFLHEW+ FP+Q+LTLCN+L+LD  V+
+Sbjct  1    MEPARMLIERPIPRLKQSRGTTNVSLSGEDISARFLHEWLDFPQQVLTLCNSLNLDEKVS  60
+
+Query  142  VLEDS  128
+            V +DS
+Sbjct  61   VTDDS  65
+
+
+
+
+Range 2: 64 to 125
+
+Score:71.2 bits(173), Expect:3e-10, 
+Method:Compositional matrix adjust., 
+Identities:36/62(58%), Positives:43/62(69%), Gaps:2/62(3%)
+
+Query  182  DADIVQH--VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV  9
+            D+D  +H  V  +    GRF K++CD VAKVLSVTE AHLTFGDFQA   T   DVPD+V
+Sbjct  64   DSDANEHFLVGSKLGLAGRFYKHMCDAVAKVLSVTELAHLTFGDFQATARTDSRDVPDIV  123
+
+Query  8    VL  3
+            +L
+Sbjct  124  LL  125
+
+
+
+
+>uncharacterized protein BO80DRAFT_403971 [Aspergillus ibericus CBS 121593]
+Sequence ID: XP_025576789.1 Length: 466
+Range 1: 1 to 60
+
+Score:65.9 bits(159), Expect:3e-15, 
+Method:Compositional matrix adjust., 
+Identities:32/60(53%), Positives:39/60(65%), Gaps:0/60(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNVL  137
+            MESA  L+ RP+P +N+  GT  PSVS E+ISARFLHEW GF   +   CN L L   +L
+Sbjct  1    MESASDLIARPLPPINKLNGTNHPSVSRESISARFLHEWEGFETDVRQACNELDLSQMIL  60
+
+
+
+
+Range 2: 77 to 122
+
+Score:45.1 bits(105), Expect:3e-15, 
+Method:Compositional matrix adjust., 
+Identities:21/46(46%), Positives:30/46(65%), Gaps:0/46(0%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF K+V D V K LSVT+ + + FGD+Q        ++PDV++L
+Sbjct  77   TGRFAKHVGDAVMKALSVTDLSDVKFGDYQTITPHDPDNIPDVILL  122
+
+
+
+
+>uncharacterized protein ASPGLDRAFT_41136 [Aspergillus glaucus CBS 516.65]
+Sequence ID: XP_022405856.1 Length: 467
+Range 1: 1 to 55
+
+Score:56.6 bits(135), Expect:1e-14, 
+Method:Compositional matrix adjust., 
+Identities:27/55(49%), Positives:35/55(63%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            MESA  L+ RP+P LN+  GTT PS S E +SARF +EW  F   ++  C +L L
+Sbjct  1    MESALELISRPLPPLNKLGGTTYPSRSNENVSARFFYEWENFESDVIQACASLDL  55
+
+
+
+
+Range 2: 77 to 122
+
+Score:52.8 bits(125), Expect:1e-14, 
+Method:Compositional matrix adjust., 
+Identities:25/46(54%), Positives:32/46(69%), Gaps:0/46(0%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF+K+VCD V K LSVT  +++ FGD+QA        VPDVV+L
+Sbjct  77   TGRFSKHVCDAVMKALSVTHLSNMKFGDYQALPPHDAEKVPDVVML  122
+
+
+
+
+>uncharacterized protein Asppvi_010755 [Aspergillus pseudoviridinutans]
+Sequence ID: XP_043162528.1 Length: 484
+Range 1: 88 to 134
+
+Score:55.8 bits(133), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:27/47(57%), Positives:32/47(68%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQ-AAVHTQCSDVPDVVVL  3
+            TGRF K VCDPVAKV + T  AHL FGD+Q +A  T  S VPD+ + 
+Sbjct  88   TGRFTKNVCDPVAKVFATTRLAHLKFGDYQSSAGPTDTSQVPDITMF  134
+
+
+
+
+Range 2: 10 to 65
+
+Score:49.3 bits(116), Expect:2e-13, 
+Method:Compositional matrix adjust., 
+Identities:26/56(46%), Positives:31/56(55%), Gaps:0/56(0%)
+
+Query  319  TMESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            TMESA  ++ RP P L Q  GT   S S E IS RF HEW  F   +L  C ++ L
+Sbjct  10   TMESAAEVILRPPPPLTQINGTRHVSNSSEVISLRFFHEWESFAPDVLEACASVDL  65
+
+
+
+
+>uncharacterized protein N7519_003635 [Penicillium mononematosum]
+Sequence ID: XP_057151615.1 Length: 433
+Range 1: 78 to 124
+
+Score:52.8 bits(125), Expect:2e-12, 
+Method:Compositional matrix adjust., 
+Identities:24/47(51%), Positives:33/47(70%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVH-TQCSDVPDVVVL  3
+            TGRF+K VCDPV+KV + T  +HL FGD+Q++   T  S VPD+ + 
+Sbjct  78   TGRFSKNVCDPVSKVFATTGLSHLKFGDYQSSAGPTDTSQVPDITMF  124
+
+
+
+
+Range 2: 1 to 55
+
+Score:48.5 bits(114), Expect:2e-12, 
+Method:Compositional matrix adjust., 
+Identities:25/55(45%), Positives:32/55(58%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RPVP L Q  GT   S S E IS RF HEW  F + +L   ++L L
+Sbjct  1    METAVDVILRPVPPLTQIHGTRYVSNSSEVISLRFFHEWQSFKQDVLEASDSLDL  55
+
+
+
+
+>uncharacterized protein N7518_002264 [Penicillium psychrosexuale]
+Sequence ID: XP_057044642.1 Length: 471
+Range 1: 78 to 124
+
+Score:52.4 bits(124), Expect:6e-12, 
+Method:Compositional matrix adjust., 
+Identities:24/47(51%), Positives:33/47(70%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVH-TQCSDVPDVVVL  3
+            TGRF+K VCDPV+KV + T  +HL FGD+Q++   T  S VPD+ + 
+Sbjct  78   TGRFSKNVCDPVSKVFATTCLSHLKFGDYQSSARPTDTSQVPDITMF  124
+
+
+
+
+Range 2: 1 to 55
+
+Score:48.1 bits(113), Expect:6e-12, 
+Method:Compositional matrix adjust., 
+Identities:25/55(45%), Positives:32/55(58%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RPVP L Q  GT   S S E IS RF HEW  F + +L   ++L L
+Sbjct  1    METAAEVILRPVPPLIQINGTRYVSNSSEVISLRFFHEWQSFKQDVLEASDSLDL  55
+
+
+
+
+>uncharacterized protein N7447_009248 [Penicillium robsamsonii]
+Sequence ID: XP_057083052.1 Length: 471
+Range 1: 1 to 55
+
+Score:49.3 bits(116), Expect:4e-11, 
+Method:Compositional matrix adjust., 
+Identities:25/55(45%), Positives:32/55(58%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  +++RPVP L Q  GT   S S E IS RF HEW  F + +L    +L L
+Sbjct  1    METAADVIQRPVPPLTQINGTRYVSNSSEVISLRFFHEWQSFDQDVLEASYSLDL  55
+
+
+
+
+Range 2: 78 to 124
+
+Score:48.1 bits(113), Expect:4e-11, 
+Method:Compositional matrix adjust., 
+Identities:25/47(53%), Positives:32/47(68%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQ-AAVHTQCSDVPDVVVL  3
+            TGRF K VCDPV+KV + T  +HL FGD+Q +A  T  S VPD+ + 
+Sbjct  78   TGRFCKNVCDPVSKVFANTCLSHLKFGDYQSSAGPTDTSQVPDITMF  124
+
+
+
+
+>uncharacterized protein N7489_000603 [Penicillium chrysogenum]
+Sequence ID: XP_056570660.1 Length: 471
+Range 1: 78 to 124
+
+Score:52.8 bits(125), Expect:7e-11, 
+Method:Compositional matrix adjust., 
+Identities:26/47(55%), Positives:34/47(72%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQ-AAVHTQCSDVPDVVVL  3
+            TGRF+K VCDPV+KVL+ T  +HL FGD+Q +A  T  S VPD+ + 
+Sbjct  78   TGRFSKNVCDPVSKVLATTCLSHLKFGDYQSSAGPTDTSQVPDITMF  124
+
+
+
+
+Range 2: 1 to 55
+
+Score:43.5 bits(101), Expect:7e-11, 
+Method:Compositional matrix adjust., 
+Identities:22/55(40%), Positives:30/55(54%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RP+P L Q  G    S S E IS R  HEW  F + +L   ++L L
+Sbjct  1    METAVEVILRPIPPLTQINGMRYVSNSSEVISLRLFHEWQSFKQDVLEASDSLDL  55
+
+
+
+
+>uncharacterized protein N7525_006792 [Penicillium rubens]
+Sequence ID: XP_002567344.1 Length: 471
+Range 1: 78 to 124
+
+Score:52.0 bits(123), Expect:1e-10, 
+Method:Compositional matrix adjust., 
+Identities:26/47(55%), Positives:34/47(72%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQ-AAVHTQCSDVPDVVVL  3
+            TGRF+K VCDPV+KVL+ T  +HL FGD+Q +A  T  S VPD+ + 
+Sbjct  78   TGRFSKNVCDPVSKVLATTCLSHLKFGDYQSSAGPTDTSHVPDITMF  124
+
+
+
+
+Range 2: 1 to 55
+
+Score:43.9 bits(102), Expect:1e-10, 
+Method:Compositional matrix adjust., 
+Identities:23/55(42%), Positives:30/55(54%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RPVP L Q  G    S S E IS R  HEW  F + +L   ++L L
+Sbjct  1    METAVEVILRPVPPLTQINGMRYVSNSSEVISLRLFHEWQSFKQDVLEASDSLDL  55
+
+
+
+
+>uncharacterized protein AFUA_6G14450 [Aspergillus fumigatus Af293]
+Sequence ID: XP_751319.1 Length: 307
+Range 1: 79 to 124
+
+Score:48.5 bits(114), Expect:1e-10, 
+Method:Compositional matrix adjust., 
+Identities:24/46(52%), Positives:31/46(67%), Gaps:1/46(2%)
+
+Query  137  GRFNKYVCDPVAKVLSVTEHAHLTFGDFQ-AAVHTQCSDVPDVVVL  3
+            GRF+K VCDPV+KV + T  +HL FGD+Q AA  T  S VP + + 
+Sbjct  79   GRFSKNVCDPVSKVFATTCLSHLKFGDYQSAAGPTDTSQVPGITMF  124
+
+
+
+
+Range 2: 1 to 55
+
+Score:47.0 bits(110), Expect:1e-10, 
+Method:Compositional matrix adjust., 
+Identities:25/55(45%), Positives:31/55(56%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RPVP L Q  GT   S S E IS RF HEW  F + +L    +L L
+Sbjct  1    METAAEVILRPVPPLTQVNGTRYVSNSSEVISLRFFHEWQSFKQDVLEASASLDL  55
+
+
+
+
+>uncharacterized protein Aspvir_000562 [Aspergillus viridinutans]
+Sequence ID: XP_043121632.1 Length: 175
+Range 1: 63 to 123
+
+Score:67.0 bits(162), Expect:8e-10, 
+Method:Compositional matrix adjust., 
+Identities:36/62(58%), Positives:43/62(69%), Gaps:3/62(4%)
+
+Query  182  DADIVQH--VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVV  9
+            D+D  +H  V  +    GRF+K++CD VAK LSVTE A L FGDFQA  HT  SDVPDVV
+Sbjct  63   DSDDNEHFRVGSKLGLVGRFHKHICDAVAKALSVTELARLAFGDFQATAHTD-SDVPDVV  121
+
+Query  8    VL  3
+            +L
+Sbjct  122  LL  123
+
+
+
+
+>uncharacterized protein NFIA_060320 [Aspergillus fischeri NRRL 181]
+Sequence ID: XP_001258573.1 Length: 481
+Range 1: 88 to 134
+
+Score:47.8 bits(112), Expect:9e-10, 
+Method:Compositional matrix adjust., 
+Identities:22/47(47%), Positives:32/47(68%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVH-TQCSDVPDVVVL  3
+             GRF+K VCDPV+KV + T  ++L FGD+Q++   T  S VPD+ + 
+Sbjct  88   NGRFSKNVCDPVSKVFATTCLSYLKFGDYQSSAGPTDTSQVPDITMF  134
+
+
+
+
+Range 2: 11 to 65
+
+Score:45.1 bits(105), Expect:9e-10, 
+Method:Compositional matrix adjust., 
+Identities:25/55(45%), Positives:30/55(54%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  +  RPVP L Q  GT   S S E IS RF HEW  F + +L    +L L
+Sbjct  11   METAAEVNLRPVPPLTQINGTRYVSDSSEVISLRFFHEWKTFKQDVLEASASLDL  65
+
+
+
+
+>2,3-butanediol dehydrogenase [Penicillium roqueforti]
+Sequence ID: XP_038933446.1 Length: 531
+Range 1: 375 to 429
+
+Score:44.7 bits(104), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:24/55(44%), Positives:31/55(56%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RPVP L Q   T   S S E IS RF HEW  F + +L   ++L L
+Sbjct  375  METAAEVILRPVPPLIQINDTRYVSNSSEVISLRFFHEWQSFKQDVLEASDSLDL  429
+
+
+
+
+Range 2: 452 to 498
+
+Score:43.9 bits(102), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:22/47(47%), Positives:31/47(65%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVH-TQCSDVPDVVVL  3
+            TGRF+K V DPV+KV + T  +HL FGD+Q++   T  S VP + + 
+Sbjct  452  TGRFSKNVYDPVSKVFATTCLSHLKFGDYQSSAGPTDTSQVPHITMF  498
+
+
+
+
+>uncharacterized protein N7517_010955 [Penicillium concentricum]
+Sequence ID: XP_056574493.1 Length: 471
+Range 1: 78 to 124
+
+Score:45.4 bits(106), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:22/47(47%), Positives:31/47(65%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVH-TQCSDVPDVVVL  3
+            TGRF+K VCDPV+KV + T  +HL F D+Q++   T  S VP+  + 
+Sbjct  78   TGRFSKNVCDPVSKVFATTCLSHLKFSDYQSSAGPTGTSQVPEFTMF  124
+
+
+
+
+Range 2: 1 to 55
+
+Score:42.0 bits(97), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:22/55(40%), Positives:30/55(54%), Gaps:0/55(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSL  152
+            ME+A  ++ RPVP + Q   T   S S E IS R  HEW  F + +L   ++L L
+Sbjct  1    METAAEVILRPVPPITQINSTRCVSNSSEIISLRVFHEWQSFKQDVLEASDSLDL  55
+
+
+
+
+>uncharacterized protein N7519_011639 [Penicillium mononematosum]
+Sequence ID: XP_057146294.1 Length: 481
+Range 1: 6 to 68
+
+Score:52.4 bits(124), Expect:4e-08, 
+Method:Compositional matrix adjust., 
+Identities:25/63(40%), Positives:38/63(60%), Gaps:0/63(0%)
+
+Query  328  YPPTMESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLD  149
+            +P  ME AR+ + RP+PHL QS GT  PSVS + I+  ++ +W  F  + + L  +  LD
+Sbjct  6    HPNKMEPARLQLARPLPHLIQSYGTMHPSVSNDRIALAYMGQWNSFLEEAMNLFRSTPLD  65
+
+Query  148  VNV  140
+             +V
+Sbjct  66   HDV  68
+
+
+
+
+Range 2: 82 to 120
+
+Score:34.7 bits(78), Expect:4e-08, 
+Method:Compositional matrix adjust., 
+Identities:15/39(38%), Positives:21/39(53%), Gaps:0/39(0%)
+
+Query  152  RCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHT  36
+            R   +GRF + +CDPV + L       + FGD QA + T
+Sbjct  82   RLGLSGRFVRNLCDPVTEALRPLSQKPVRFGDIQALIPT  120
+
+
+
+
+>uncharacterized protein N7518_001806 [Penicillium psychrosexuale]
+Sequence ID: XP_057044184.1 Length: 473
+Range 1: 1 to 66
+
+Score:48.9 bits(115), Expect:6e-07, 
+Method:Compositional matrix adjust., 
+Identities:24/66(36%), Positives:41/66(62%), Gaps:1/66(1%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNVL  137
+            M++A  ++  P+P L Q+RGT+ PSVS E +  RF+H+W  F +++ +   +L L+  + 
+Sbjct  1    MQTAGQVLASPLPLLRQARGTSHPSVSTEWLHQRFIHQWTTFDQEIRSALASLDLNFQIA  60
+
+Query  136  E-DSTN  122
+              DS N
+Sbjct  61   HIDSPN  66
+
+
+
+
+Range 2: 79 to 123
+
+Score:34.3 bits(77), Expect:6e-07, 
+Method:Compositional matrix adjust., 
+Identities:16/45(36%), Positives:22/45(48%), Gaps:0/45(0%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVV  6
+            +GRF   VC+PVA +L       +  GD QA        +PDV +
+Sbjct  79   SGRFVNNVCEPVANILVRASQPAMVMGDIQAFEAPTSDVIPDVSI  123
+
+
+
+
+>LysM peptidoglycan-binding domain-containing protein [Penicillium solitum]
+Sequence ID: XP_065461873.1 Length: 891
+Range 1: 1 to 59
+
+Score:44.3 bits(103), Expect:3e-06, 
+Method:Compositional matrix adjust., 
+Identities:18/59(31%), Positives:37/59(62%), Gaps:0/59(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  140
+            M++A  ++  P+P +  + GT+ PSVS E ++ RF+H+W  F +++ +   +L L+  +
+Sbjct  1    MQTAGHVLASPLPLIRHASGTSHPSVSHEWLNQRFIHQWTTFDQEIRSALESLDLNFQI  59
+
+
+
+
+Range 2: 79 to 123
+
+Score:36.6 bits(83), Expect:3e-06, 
+Method:Composition-based stats., 
+Identities:17/45(38%), Positives:24/45(53%), Gaps:0/45(0%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVV  6
+            +GRF   VC+PVAK+L       L  GD QA      + +PD+ +
+Sbjct  79   SGRFVNNVCEPVAKILVHASQPALVMGDIQAFRGPTSNVIPDISI  123
+
+
+
+
+>uncharacterized protein N7489_008318 [Penicillium chrysogenum]
+Sequence ID: XP_056567783.1 Length: 531
+Range 1: 88 to 129
+
+Score:45.8 bits(107), Expect:8e-06, 
+Method:Compositional matrix adjust., 
+Identities:22/42(52%), Positives:26/42(61%), Gaps:0/42(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGF  191
+            ME+A  L+ RP+P L Q  GT  PS S  +ISAR  HEW  F
+Sbjct  88   METASDLLARPLPILTQEIGTYDPSNSRSSISARLFHEWTSF  129
+
+
+
+
+Range 2: 165 to 208
+
+Score:33.5 bits(75), Expect:8e-06, 
+Method:Compositional matrix adjust., 
+Identities:20/46(43%), Positives:30/46(65%), Gaps:2/46(4%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF+K+VCD V+ +   +   +L FGD Q A+  +   +PDVV+L
+Sbjct  165  TGRFDKHVCDAVS-LACKSAGLNLQFGDRQVAL-PRTDVIPDVVLL  208
+
+
+
+
+>uncharacterized protein N7462_011487 [Penicillium macrosclerotiorum]
+Sequence ID: XP_056927940.1 Length: 479
+Range 1: 1 to 64
+
+Score:57.0 bits(136), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:29/64(45%), Positives:41/64(64%), Gaps:1/64(1%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV-  140
+            ME+ R+L+ R +PHL +  GTT PSVSGE + A ++H W  F  Q+   CN+LS   ++ 
+Sbjct  1    MENPRMLLARSLPHLIKIGGTTEPSVSGERLCASYMHLWPDFLAQVRAACNSLSFTSDIS  60
+
+Query  139  LEDS  128
+            L DS
+Sbjct  61   LTDS  64
+
+
+
+
+>uncharacterized protein N7518_010147 [Penicillium psychrosexuale]
+Sequence ID: XP_057037209.1 Length: 423
+Range 1: 4 to 64
+
+Score:44.7 bits(104), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:24/61(39%), Positives:34/61(55%), Gaps:3/61(4%)
+
+Query  325  PP---TMESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLS  155
+            PP   +ME+A  L+ RP+P L +  GTT+PS S   IS    HEW  F  ++L    ++ 
+Sbjct  4    PPQNVSMETASDLLARPLPMLTRENGTTNPSDSRTWISTSLFHEWTSFNDEVLRTIQSID  63
+
+Query  154  L  152
+            L
+Sbjct  64   L  64
+
+
+
+
+Range 2: 87 to 130
+
+Score:33.1 bits(74), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:22/46(48%), Positives:26/46(56%), Gaps:2/46(4%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF K+VCD V+        A L FGD QA V      +PDVV+L
+Sbjct  87   TGRFTKHVCDAVSLACKSAGLA-LQFGDRQAEV-ISTDVIPDVVLL  130
+
+
+
+
+>uncharacterized protein BDW43DRAFT_313248 [Aspergillus alliaceus]
+Sequence ID: XP_031898003.1 Length: 109
+Range 1: 14 to 61
+
+Score:53.5 bits(127), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:27/48(56%), Positives:36/48(75%), Gaps:1/48(2%)
+
+Query  143  CTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCS-DVPDVVVL  3
+             TGRF K+ CDPV KVL+ T+ ++LTFGD+ AA  +  S +VPDVV+L
+Sbjct  14   LTGRFVKHFCDPVIKVLATTQLSNLTFGDYHAADPSDASRNVPDVVML  61
+
+
+
+
+>uncharacterized protein P174DRAFT_416783 [Aspergillus novofumigatus IBT 16806]
+Sequence ID: XP_024687679.1 Length: 99
+Range 1: 1 to 37
+
+Score:52.0 bits(123), Expect:6e-05, 
+Method:Compositional matrix adjust., 
+Identities:23/37(62%), Positives:28/37(75%), Gaps:0/37(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLH  206
+            ME  R+L+ERP+P L Q RGTT+ S SGE ISARF+ 
+Sbjct  1    MEPVRMLIERPIPRLKQYRGTTNLSASGEGISARFIR  37
+
+
+
+
+>uncharacterized protein N7457_001553 [Penicillium paradoxum]
+Sequence ID: XP_057036502.1 Length: 352
+Range 1: 77 to 124
+
+Score:53.5 bits(127), Expect:3e-04, 
+Method:Compositional matrix adjust., 
+Identities:25/48(52%), Positives:33/48(68%), Gaps:1/48(2%)
+
+Query  143  CTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQ-AAVHTQCSDVPDVVVL  3
+             TGRF+K VCDPV+KV + T  +HL FGD+Q +A  T  S VPD+ + 
+Sbjct  77   LTGRFSKNVCDPVSKVFATTGLSHLKFGDYQSSAGPTDTSQVPDITMF  124
+
+
+
+
+>uncharacterized protein N7447_003545 [Penicillium robsamsonii]
+Sequence ID: XP_057087161.1 Length: 200
+Range 1: 23 to 64
+
+Score:40.8 bits(94), Expect:5e-04, 
+Method:Compositional matrix adjust., 
+Identities:20/42(48%), Positives:24/42(57%), Gaps:0/42(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGF  191
+            +E+A  L+ RP+P L Q  GT  PS S   IS R  HEW  F
+Sbjct  23   IETASDLLARPLPILTQEIGTHHPSNSRSFISVRLFHEWTSF  64
+
+
+
+
+Range 2: 100 to 143
+
+Score:32.3 bits(72), Expect:5e-04, 
+Method:Compositional matrix adjust., 
+Identities:21/46(46%), Positives:27/46(58%), Gaps:2/46(4%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF+K+VCD V+          L FGD QAA+      +PDVV+L
+Sbjct  100  TGRFDKHVCDAVSLACKYA-GLPLQFGDRQAAL-PPTDVIPDVVLL  143
+
+
+
+
+>uncharacterized protein N7516_005401 [Penicillium verrucosum]
+Sequence ID: XP_057080004.1 Length: 473
+Range 1: 1 to 46
+
+Score:40.0 bits(92), Expect:8e-04, 
+Method:Compositional matrix adjust., 
+Identities:20/46(43%), Positives:24/46(52%), Gaps:0/46(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQM  179
+            ME A  L+ RP+P L Q  GT   S S   IS    HEW  F R++
+Sbjct  1    MEPASALLARPLPTLTQKNGTHCVSDSRTVISMTLFHEWTSFKREV  46
+
+
+
+
+Range 2: 71 to 121
+
+Score:32.3 bits(72), Expect:8e-04, 
+Method:Compositional matrix adjust., 
+Identities:21/53(40%), Positives:30/53(56%), Gaps:2/53(3%)
+
+Query  161  VEPRCQCTGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            V  +   TGRF+K+VCD V+   S +    L FGD QA + +     PD+V+L
+Sbjct  71   VGSKLGLTGRFSKHVCDAVSLACS-SAGLPLQFGDRQAGLPS-TEVTPDMVLL  121
+
+
+
+
+>uncharacterized protein BO94DRAFT_566707 [Aspergillus sclerotioniger CBS 115572]
+Sequence ID: XP_025466518.1 Length: 455
+Range 1: 78 to 123
+
+Score:52.0 bits(123), Expect:8e-04, 
+Method:Compositional matrix adjust., 
+Identities:25/46(54%), Positives:32/46(69%), Gaps:0/46(0%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF+K+V D V K LSVT  + L FGD+QA  + +   VPDVV+L
+Sbjct  78   TGRFSKHVSDAVTKALSVTHLSGLKFGDYQALPNREADSVPDVVML  123
+
+
+
+
+>uncharacterized protein N7455_003733 [Penicillium solitum]
+Sequence ID: XP_065462111.1 Length: 573
+Range 1: 150 to 204
+
+Score:38.5 bits(88), Expect:0.001, 
+Method:Compositional matrix adjust., 
+Identities:20/55(36%), Positives:27/55(49%), Gaps:0/55(0%)
+
+Query  313  ESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLD  149
+            E+A  L+ RP+P L Q  GT   S S   IS R  HEW  F   +  +   + L+
+Sbjct  150  ETASDLLARPLPILTQENGTHHQSNSRSIISVRLFHEWTSFKDNVRQIIQNIDLN  204
+
+
+
+
+Range 2: 220 to 263
+
+Score:33.1 bits(74), Expect:0.001, 
+Method:Compositional matrix adjust., 
+Identities:20/46(43%), Positives:29/46(63%), Gaps:2/46(4%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVHTQCSDVPDVVVL  3
+            TGRF+K+VCD V+ +   +    L FGD QAA+      +PD+V+L
+Sbjct  220  TGRFDKHVCDAVS-LACKSAGLPLKFGDRQAAL-PPTDVIPDIVLL  263
+
+
+
+
+>uncharacterized protein N7525_002416 [Penicillium rubens]
+Sequence ID: XP_061071532.1 Length: 457
+Range 1: 23 to 64
+
+Score:45.8 bits(107), Expect:0.004, 
+Method:Compositional matrix adjust., 
+Identities:22/42(52%), Positives:26/42(61%), Gaps:0/42(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGF  191
+            ME+A  L+ RP+P L Q  GT  PS S  +ISAR  HEW  F
+Sbjct  23   METASDLLARPLPILTQEIGTYDPSNSRSSISARLFHEWTSF  64
+
+
+
+
+Range 2: 100 to 112
+
+Score:24.6 bits(52), Expect:0.004, 
+Method:Compositional matrix adjust., 
+Identities:9/13(69%), Positives:12/13(92%), Gaps:0/13(0%)
+
+Query  140  TGRFNKYVCDPVA  102
+            TGRF+K+VCD V+
+Sbjct  100  TGRFDKHVCDAVS  112
+
+
+
+
+>uncharacterized protein LCP9604111_1237 [Penicillium roqueforti]
+Sequence ID: XP_038933785.1 Length: 453
+Range 1: 1 to 59
+
+Score:48.5 bits(114), Expect:0.012, 
+Method:Compositional matrix adjust., 
+Identities:21/59(36%), Positives:38/59(64%), Gaps:0/59(0%)
+
+Query  316  MESARVLVERPVPHLNQSRGTTSPSVSGEAISARFLHEWIGFPRQMLTLCNTLSLDVNV  140
+            M++A  ++  P+P L Q+RGT+ PSVS E +  RF+H+W  F +++ +   +L L+  +
+Sbjct  1    MQTAGQVLASPLPLLRQARGTSHPSVSTEWLHQRFIHQWTTFDQEIRSALASLDLNFQI  59
+
+
+
+
+>uncharacterized protein N7500_008991 [Penicillium coprophilum]
+Sequence ID: XP_056530507.1 Length: 471
+Range 1: 78 to 124
+
+Score:48.5 bits(114), Expect:0.013, 
+Method:Compositional matrix adjust., 
+Identities:22/47(47%), Positives:32/47(68%), Gaps:1/47(2%)
+
+Query  140  TGRFNKYVCDPVAKVLSVTEHAHLTFGDFQAAVH-TQCSDVPDVVVL  3
+            +GRF+K +CDPV+KV + T  +HL FGD+Q++   T  S VPD  + 
+Sbjct  78   SGRFSKNICDPVSKVFATTCLSHLKFGDYQSSTGPTDTSQVPDFTLF  124
+
+
+
+
+>uncharacterized protein ASPGLDRAFT_58231 [Aspergillus glaucus CBS 516.65]
+Sequence ID: XP_022400511.1 Length: 469
+Range 1: 64 to 125
+
+Score:47.4 bits(111), Expect:0.029, 
+Method:Compositional matrix adjust., 
+Identities:27/62(44%), Positives:39/62(62%), Gaps:3/62(4%)
+
+Query  182  DADIVQHVEPRCQ--CTGRFNKYVCDPVAKVLSVTEH-AHLTFGDFQAAVHTQCSDVPDV  12
+            D D+ +     C+   T RF K+VCD V+KV+SV    +HLTFG ++AAV T  + V D+
+Sbjct  64   DQDLSERFAIGCEPGLTTRFAKHVCDAVSKVMSVVPGLSHLTFGTYKAAVPTNSNKVLDI  123
+
+Query  11   VV  6
+            V+
+Sbjct  124  VL  125
+
+
+
+
+
+
+
+		
+
+
