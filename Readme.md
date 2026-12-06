@@ -58,7 +58,7 @@ The pipeline writes these combined tables directly into the selected root direct
 
 - `rnaz_candidates.tsv` — RNAz window scores and predictions.
 - `rscape_classification.tsv` — final outcome and interpretation per window.
-- `rscape_records.tsv` — detailed, machine-readable RNAz and R-scape results.
+- `rscape_records.tsv` — detailed, parsed RNAz and R-scape results.
 
 Per-target intermediate files and R-scape outputs are written under each target's `analysis/` directory.
 RNAz-negative windows are not sent to R-scape.
